@@ -1,2 +1,75 @@
 # MusicTune
 This is our interactive development ASG 2 project
+
+
+# Your Project overview
+Project Name: MusicTune
+
+Project idea: Music guessing game
+
+Overview: 
+This app provides a snippet of a song to allow the user to fill in the missing blanks of different songs which consists of different levels and many songs to choose from. The website also allow users to find out more about each genre. Users can easily navigate through the different pages with the navigations tab. Users would be able to test their music knowledge by playing the music quiz with varying difficulties. There will also be a page to promote Spotify and links for users to download the application. Users could also check the top charts of music.
+
+There will be a contact form to allow users to provide us feedback or any queries if they have. They can also rate our website.
+
+## Design Process
+-TBC
+ 
+## Feature ideas
+- Feature 1 - Interactive navigation tab at the home page for easy navigation around the website
+- Feature 2 - Promote Spotify, with links to download Spotify App on different platforms
+- Feature 3 - Links to different pages and sections at the footer of the page for access of the page after a user finishes scrolling through a page
+- Feature 4 - Dropdown navigation bar for different pages with same context
+- Feature 5 - Mobile responsive
+- Feature 6 - Contact form with captcha, and being able to give ratings of the website experience
+- Feature 7 - Top charts for music 
+- Feature 8 - Different levels of difficulty for greater challenge
+- Feature 9 - Lottie animations for loading pages
+- Feature 10 - Provide a link on every question to download Spotify on every quiz 
+
+### Existing Features
+- TBC
+
+### Features Left to Implement
+- TBC
+
+## Technologies Used
+
+In this section, you should mention all of the languages, frameworks, libraries, and any other tools that you have used to construct this project. For each, provide its name, a link to its official site and a short sentence of why it was used.
+
+- [JQuery](https://jquery.com)
+    - The project uses **JQuery** to simplify DOM manipulation.
+
+- [HTML]
+    - This project will use html to create the structure of the website.
+
+- [CSS]
+    - To beautify the website.
+
+-[JavaScript]
+    - Add interaction to our website
+    
+- [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
+    - Templates for designing our website
+
+- [API](will add links later on)
+    - Use API for our database to create, read, update and delete data
+
+- [Lottie](https://lottiefiles.com)
+    - This project uses lottie for simple loading animation pages
+
+## Testing
+-TBC
+
+
+## Credits
+-TBC
+
+### Content
+-TBC
+
+### Media
+-TBC
+
+### Acknowledgements
+-TBC
