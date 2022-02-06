@@ -52,8 +52,17 @@ In this section, you should mention all of the languages, frameworks, libraries,
 - [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
     - Templates for designing our website
 
-- [API](will add links later on)
+- [API]
     - Use API for our database to create, read, update and delete data
+    - RapidAPI(https://rapidapi.com/)
+      - Uses RapidAPI to use APIs it provides
+      - It also allows ease of use of the APIs provided on the platform
+  
+    - Spotify (https://rapidapi.com/Glavier/api/spotify23/)
+      - Uses the Spotify API provided by RapidAPI to get data of songs, artists, albums and more that are available on Spotify.
+  
+    - Spotfiy Charts(https://rapidapi.com/Glavier/api/spotfiy-charts/)
+      - Uses Spotfiy Charts API provided by RapidAPI to get the top charts of songs on Spotify
 
 - [Lottie](https://lottiefiles.com)
     - This project uses lottie for simple loading animation pages
