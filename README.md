@@ -16,7 +16,7 @@ There will be a contact form to allow users to provide us feedback or any querie
 -TBC
  
 ## Feature ideas
-- Feature 1 - Interactive navigation tab at the home page for easy navigation around the website
+- Feature 1 - Responsive navigation bar at the home page for easy navigation around the website
 - Feature 2 - Promote Spotify, with links to download Spotify App on different platforms
 - Feature 3 - Links to different pages and sections at the footer of the page for access of the page after a user finishes scrolling through a page
 - Feature 4 - Dropdown navigation bar for different pages with same context
