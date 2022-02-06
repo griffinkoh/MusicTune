@@ -38,16 +38,16 @@ There will be a contact form to allow users to provide us feedback or any querie
 In this section, you should mention all of the languages, frameworks, libraries, and any other tools that you have used to construct this project. For each, provide its name, a link to its official site and a short sentence of why it was used.
 
 - [JQuery](https://jquery.com)
-    - The project uses **JQuery** to simplify DOM manipulation.
+    - The project uses **JQuery** to simplify DOM manipulation
 
 - [HTML]
-    - This project will use html to create the structure of the website.
+    - This project will use html to create the structure of the website
 
 - [CSS]
-    - To beautify the website.
+    - To beautify the website
 
 -[JavaScript]
-    - Add interaction to our website
+    - Add interactions to our website
     
 - [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
     - Templates for designing our website
