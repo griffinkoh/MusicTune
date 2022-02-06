@@ -25,7 +25,4 @@ $(document).ready(function () {
         $("#artist1").html(response.tracks[0].artists[0].name)
     });
 
-   
-    
-
 })
