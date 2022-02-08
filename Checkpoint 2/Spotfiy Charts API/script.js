@@ -22,7 +22,7 @@ $(document).ready(function () {
             <td><img src = "${response.content[i].thumbnail}"></td>
             <td>${response.content[i].track_title}</td>
             <td>${response.content[i].streams}</td>
-            <td><a href = "${response.content[i].track_url}" class="btn btn-dark" >Listen on Spotify</a></td>`
+            <td><a href = "${response.content[i].track_url}" class="btn btn-dark" target = "blank">Listen on Spotify</a></td>`
 
         }
 
