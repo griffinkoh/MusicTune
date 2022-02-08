@@ -5,26 +5,21 @@
   box-sizing: 0;
 }
 
-body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  overflow: hidden;
-  /* background: black; */
-  list-style-type: none;
-}
 
 #website {
   display: none;
 }
 
 #bg {
-  position: absolute;
-  width: 100vw;
-  height: 100vh;
-  background-color: black;
-  z-index: -1;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: #001f25;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  list-style-type: none;
 }
 
 .loader {
