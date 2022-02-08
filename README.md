@@ -54,7 +54,7 @@ In this section, you should mention all of the languages, frameworks, libraries,
 
 - [API]
     - Use API for our database to create, read, update and delete data
-    - RapidAPI(https://rapidapi.com/)
+    - RapidAPI (https://rapidapi.com/)
       - Uses RapidAPI to use APIs it provides
       - It also allows ease of use of the APIs provided on the platform
   
@@ -73,8 +73,14 @@ In this section, you should mention all of the languages, frameworks, libraries,
 
 
 ## Credits
--TBC
-
+- Footer
+  - Download on the App Store badge (https://developer.apple.com/app-store/marketing/guidelines/)
+  - Get it on Google Play badge (https://play.google.com/intl/en_us/badges/) 
+  - Get it from Microsoft badge (https://developer.microsoft.com/en-us/microsoft-store/badges/)
+  - Instagram logo (https://www.iconfinder.com/iconsets/social-media-rounded-corners)
+  - Twitter logo (https://www.iconfinder.com/iconsets/social-media-rounded-corners)
+  - Facebook logo (https://www.iconfinder.com/iconsets/social-media-rounded-corners)
+  
 ### Content
 -TBC
 
