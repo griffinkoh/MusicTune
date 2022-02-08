@@ -1,3 +1,4 @@
+/*loading page*/
 *{
     margin: 0;
     padding:0;
@@ -91,7 +92,43 @@ body{
     }
 }
 
+/*Spotify api*/
+#music1 {
+  background-color: white;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  width: 40vw;
+  height: 70%;
+  margin: 10% 30vw;
+  padding: 1rem;
+  margin-top: 2rem;
+}
 
+#cover1 {
+  width: 60%;
+  height: 40%;
+}
+#audio1 {
+  width: rem;
+  height: 5rem;
+}
+
+#music1 > * {
+  margin-top: 5%;
+}
+
+#artist1 {
+  margin-bottom: 5%;
+}
+
+#title1 {
+  font-size: 2rem;
+  font-weight: 500;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
 
 
 
