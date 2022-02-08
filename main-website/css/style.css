@@ -5,9 +5,6 @@
   box-sizing: 0;
 }
 
-ul {
-  list-style-type: none;
-}
 
 a,
 a:hover {
@@ -98,218 +95,67 @@ a:hover {
   background-color: white;
 }
 
-.toggle,
-[id^="drop"] {
+.title{
   display: none;
 }
 
-nav {
-  margin: 0;
-  padding: 0;
-  height: 128px;
-  background-color: #231f20;
-  position: sticky;
-  top: 0;
-  z-index: 1;
-}
-
-nav:after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-nav ul {
-  float: right;
-  padding-right: 95px;
-  list-style: none;
-  position: relative;
-  bottom: 100px;
-  right: 10px;
-}
-
-nav ul li {
-  margin: 0px;
-  display: inline-block;
-}
-
-nav a {
-  display: block;
-  padding: 7.5px 36px;
+#toggle {
   color: #ced2d5;
-  font-weight: bold;
-  font-size: 18px;
-  text-decoration: none;
-  line-height: 32px;
-}
-
-nav ul li:hover {
-  background: #6a747b;
-}
-
-.icon {
-  float: right;
-}
-
-.toggle p {
+  background-color: #231f20;
   font-size: 14px;
-  padding: 0;
-  margin: 0;
-  margin-left: 25px;
-  font-weight: 600;
-  padding: 5px 0;
-}
-
-.toggle i {
-  float: right;
-  right: 10px;
-  font-size: 18px;
-  color: #fff;
-}
-
-nav a:hover {
-  background: #6a747b;
-}
-
-nav ul ul {
-  display: none;
-  position: absolute;
-  top: 46px;
-}
-
-nav ul li:hover > ul {
-  display: inherit;
-}
-
-nav ul ul li {
-  width: 100%;
-  float: none;
-  display: list-item;
-  position: relative;
-  right: 391px;
-  background: #51585e;
-  z-index: 1;
-}
-
-.button {
-  border-radius: 10px;
-  padding: 16px;
-  background-color: #7ffed3;
-  color: #1f61e0;
   text-decoration: none;
   border: none;
-  position: absolute;
-  left: 45%;
-  bottom: 55px;
-  display: flex;
-  justify-content: center;
-}
-
-.button:hover {
-  background-color: #328d68;
-  transform: scale(1.1);
-}
-
-.bottomButton {
-  border-radius: 10px;
-  padding: 18px;
-  background-color: #2cd38d;
-  color: #1f61e0;
-  text-decoration: none;
-}
-
-nav ul ul ul li {
   position: relative;
-  top: -60px;
-  left: 170px;
+  width: 100%;
+  height: 70px;
+  cursor: pointer;
+  padding-left: 24px;
+  display: flex;
+  align-items: center;
+  transition: 0.1s;
 }
 
-div a:hover {
-  color: blue;
+
+#toggle::before{
+  content: '';
+  position: absolute;
+  width: 28px;
+  height: 2px;
+  background: #fff;
+  transition: 0.1s;
+  transform: translateY(-10px);
+  box-shadow: 0 10px 0 #fff;
 }
 
-@media screen and (max-width: 800px) {
-  nav a {
-    display: block;
-    padding: 20px 309px;
-    color: #ced2d5;
-    background-color: #6a747b;
-    font-size: 14px;
-    text-decoration: none;
-    line-height: 32px;
-    width: 200px;
-  }
-  nav {
-    height: 45px;
-    width: 569px;
-  }
-  .toggle + a,
-  .nav {
-    display: none;
-  }
-  .toggle p {
-    margin-left: 276px;
-  }
-  .toggle {
-    display: block;
-    padding: 14px 20px;
-    color: #ced2d5;
-    background-color: #231f20;
-    font-size: 14px;
-    text-decoration: none;
-    border: none;
-  }
-
-  [id^="drop"]:checked + ul {
-    display: block;
-    bottom: 18px;
-    height: 32px;
-  }
-  nav ul {
-    bottom: 0px;
-    right: 0px;
-  }
-  nav ul li {
-    display: block;
-    position: relative;
-    left: 95px;
-  }
-  nav ul li .toggle,
-  nav ul ul a {
-    padding: 20px 40px;
-    background-color: #6a747b;
-  }
-  nav ul ul .toggle nav ul ul a {
-    padding: 0 80px;
-  }
-  nav a:hover,
-  nav ul ul ul {
-    background-color: #6a747b;
-  }
-  nav ul li ul li .toggle,
-  nav ul ul a,
-  nav ul ul ul a {
-    padding: 14px 253px;
-    color: #ced2d5;
-  }
-  nav ul li li .toggle,
-  nav ul ul a {
-    background-color: #51585e;
-    padding-left: 229px;
-  }
-  nav ul ul {
-    float: none;
-    position: static;
-    color: #fff;
-  }
-  nav ul li li:hover > ul,
-  nav ul li:hover > ul {
-    display: none;
-  }
-  nav ul ul ul li {
-    position: static;
-  }
+#toggle.active::before{
+  transform: translateY(0px) rotate(45deg);
+  box-shadow: 0 0 0 #fff;
 }
+
+#toggle::after{
+  content: '';
+  position: absolute;
+  width: 28px;
+  height: 2px;
+  background: #fff;
+  transition: 0.1s;
+  transform: translateY(10px);
+}
+
+#toggle.active:after{
+  transform: translateY(0px) rotate(-45deg);
+}
+
+
+.header-photo{
+  width: 133px;
+  height: 46x;
+  position: relative;
+  left: 140%;
+}
+
+
+
 
 /*Spotify api*/ /*
 #music1 {
