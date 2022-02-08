@@ -3,7 +3,7 @@ $(document).ready(function(){
 
     function timer(){
         var timer;
-        timer = setTimeout(showPage, 5000)
+        timer = setTimeout(showPage, 5000);
         $('#loader').fadeOut(5000);
     }
 
