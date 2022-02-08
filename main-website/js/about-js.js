@@ -1,5 +1,5 @@
 $(document).ready(function () {
-
+    $("#bg").fadeOut(0);
     // const settings = {
     //     "async": true,
     //     "crossDomain": true,
