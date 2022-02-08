@@ -5,7 +5,6 @@
   box-sizing: 0;
 }
 
-
 a,
 a:hover {
   text-decoration: none;
@@ -95,7 +94,7 @@ a:hover {
   background-color: white;
 }
 
-.title{
+.title {
   display: none;
 }
 
@@ -115,9 +114,8 @@ a:hover {
   transition: 0.1s;
 }
 
-
-#toggle::before{
-  content: '';
+#toggle::before {
+  content: "";
   position: absolute;
   width: 28px;
   height: 2px;
@@ -127,13 +125,13 @@ a:hover {
   box-shadow: 0 10px 0 #fff;
 }
 
-#toggle.active::before{
+#toggle.active::before {
   transform: translateY(0px) rotate(45deg);
   box-shadow: 0 0 0 #fff;
 }
 
-#toggle::after{
-  content: '';
+#toggle::after {
+  content: "";
   position: absolute;
   width: 28px;
   height: 2px;
@@ -142,20 +140,16 @@ a:hover {
   transform: translateY(10px);
 }
 
-#toggle.active:after{
+#toggle.active:after {
   transform: translateY(0px) rotate(-45deg);
 }
 
-
-.header-photo{
+.header-photo {
   width: 133px;
   height: 46x;
   position: relative;
   left: 140%;
 }
-
-
-
 
 /*Spotify api*/ /*
 #music1 {
@@ -230,7 +224,7 @@ footer > div > ul {
 
 footer > div > ul > li:first-child {
   padding-bottom: 1rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 #about-spotify {
@@ -260,7 +254,7 @@ footer > div > ul > li:first-child {
   height: 15px;
 }
 
-#social-media-mobile > li {
+.social-media-mobile > li {
   width: 30vw;
 }
 
@@ -270,6 +264,12 @@ footer > div > ul > li:first-child {
 
 .social-media {
   display: none;
+}
+
+.footer-main > *,
+.social-media-mobile > *,
+.social-media > * {
+  list-style-type: none;
 }
 
 @media screen and (min-width: 576px) {
@@ -306,14 +306,13 @@ footer > div > ul > li:first-child {
     width: 18vw;
   }
 
-  #social-media-mobile {
+  .social-media-mobile {
     display: none;
   }
 
   .social-media {
     display: flex;
     flex-direction: row;
-    list-style-type: none;
     text-align: center;
   }
 
