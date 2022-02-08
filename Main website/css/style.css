@@ -92,7 +92,222 @@ body{
     }
 }
 
-/*Spotify api*/
+.website{
+    background-color: white;
+}
+
+.toggle, [id ^= drop]{
+    display: none;
+}
+
+nav{
+    margin: 0;
+    padding: 0;
+    height: 128px;
+    background-color: #231F20;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+nav:after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+nav ul{
+    float: right;
+    padding-right: 95px;
+    list-style: none;
+    position: relative;
+    bottom: 100px;
+    right: 10px;
+}
+
+nav ul li{
+    margin: 0px;
+    display: inline-block;
+}
+
+
+nav a{
+    display: block;
+    padding: 7.5px 36px;
+    color: #CED2D5;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    line-height: 32px;
+}
+
+nav ul li:hover{
+    background: #6a747b;
+}
+
+.icon{
+    float: right;
+}
+
+.toggle p {
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+    margin-left: 25px;
+    font-weight: 600;
+    padding: 5px 0;
+}
+
+.toggle i{
+    float: right ;
+    right: 10px;
+    font-size: 18px;
+    color: #fff;
+}
+
+nav a:hover{
+    background: #6a747b;
+}
+
+nav ul ul{
+    display: none;
+    position: absolute;
+    top: 46px;
+}
+
+nav ul li:hover > ul{
+    display: inherit;
+}
+
+nav ul ul li{
+    width: 100%;
+    float: none;
+    display: list-item;
+    position: relative;
+    right: 391px;
+    background: #51585e;
+    z-index: 1;
+}
+
+.button{
+    border-radius: 10px;
+    padding: 16px;
+    background-color: #7FFED3;
+    color:#1F61E0;
+    text-decoration: none;
+    border: none;
+    position: absolute;
+    left: 45%;
+    bottom: 55px;
+    display: flex;
+    justify-content: center;
+}
+
+.button:hover{
+    background-color: #328D68;
+    transform: scale(1.1)
+}
+
+.bottomButton{
+    border-radius: 10px;
+    padding: 18px;
+    background-color: #2CD38D;
+    color: #1F61E0;
+    text-decoration: none;
+    
+}
+
+nav ul ul ul li{
+    position: relative;
+    top: -60px;
+    left: 170px;
+}
+
+div a:hover{
+    color: blue;
+}
+
+@media screen and (max-width: 800px){
+    nav a {
+        display: block;
+        padding: 20px 309px;
+        color: #CED2D5;
+        background-color: #6a747b;
+        font-size: 14px;
+        text-decoration: none;
+        line-height: 32px;
+        width: 200px;
+    }
+    nav{
+        height: 45px;
+        width: 569px;
+    }
+    .toggle + a, .nav{
+        display: none;
+    }
+    .toggle p{
+        margin-left: 276px;
+    }
+    .toggle{
+        display: block;
+        padding: 14px 20px;
+        color: #CED2D5;
+        background-color: #231F20;
+        font-size: 14px;
+        text-decoration: none;
+        border: none;
+    }
+
+
+    [id ^= drop]:checked + ul{
+        display: block;
+        bottom: 18px;
+        height: 32px;
+    }
+    nav ul{
+        bottom: 0px;
+        right: 0px;
+    }
+    nav ul li{
+        display: block;
+        position: relative;
+        left: 95px;
+    }
+    nav ul li .toggle, nav ul ul a{
+        padding: 20px 40px;
+        background-color: #6a747b;
+    }
+    nav ul ul .toggle nav ul ul a{
+        padding: 0 80px;
+    }
+    nav a:hover, nav ul ul ul{
+        background-color: #6a747b;
+    }
+    nav ul li ul li .toggle, nav ul ul a, nav ul ul ul a{
+        padding: 14px 253px;       
+        color: #CED2D5;
+    }
+    nav ul li li .toggle, nav ul ul a{
+        background-color: #51585e;
+        padding-left: 229px;
+    }
+    nav ul ul{
+        float: none;
+        position: static;
+        color: #fff;
+    }
+    nav ul li li:hover > ul, nav ul li:hover > ul{
+        display: none;
+    }
+    nav ul ul ul li{
+        position: static;
+    }
+}
+
+
+
+
+/*Spotify api*//*
 #music1 {
   background-color: white;
   color: black;
@@ -129,6 +344,56 @@ body{
   font-weight: 500;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+*/
+
+/*Footer*//*Reserved 137 - 187*/
+footer{
+  display: flex;
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+}
