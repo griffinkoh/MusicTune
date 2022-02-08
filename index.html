@@ -11,48 +11,81 @@
     <link href="main-website/css/normalize.css" rel="stylesheet">
 </head>
 <body>
-    <div id = "bg"></div>
-    <div class = "loader" id = "loader">
-        <span style = "--i:1"></span>
-        <span style = "--i:2"></span>
-        <span style = "--i:3"></span>
-        <span style = "--i:4"></span>
-        <span style = "--i:5"></span>
-        <span style = "--i:6"></span>
-        <span style = "--i:7"></span>
-        <span style = "--i:8"></span>
-        <span style = "--i:9"></span>
-        <span style = "--i:10"></span>
+    <div id = "bg">
+        <div class = "loader" id = "loader">
+            <span style = "--i:1"></span>
+            <span style = "--i:2"></span>
+            <span style = "--i:3"></span>
+            <span style = "--i:4"></span>
+            <span style = "--i:5"></span>
+            <span style = "--i:6"></span>
+            <span style = "--i:7"></span>
+            <span style = "--i:8"></span>
+            <span style = "--i:9"></span>
+            <span style = "--i:10"></span>
+        </div>
     </div>
-    
 
     <div id = "website">
         <nav>   
-            <div class = "toggle" id = "toggle"></div>
-            <a style = "text-decoration: none;" href = "index.html">
-                <!-- <img src = "Images/Home page/GW logo.jpg" class = "circle"> -->
-            </a>
-            <input type="checkbox" id = "drop">
-            <ul class = "nav">              
-                <li><a href = "index.html">Home</a></li>
-                <li><label for = "drop-2" class = "toggle">
-                    <p>Games<i class = "fas fa-caret-down"></i></p></label>
-                    <a href = "#">
-                        Games<i class = "fas fa-caret-down"> </i>
-                    </a>
-                    <input type = "checkbox" id = "drop-2">
-                    <ul class="main-dropdown">
-                        <li>
-                            <a href="#">Guess the title</a>
-                        </li>
-                        <li><a href="#">Fill in the missing lyrics</a></li>
+            <div class = "toggle" id = "toggle">
+                <a style = "text-decoration: none;" href = "index.html" class = "logo-container">
+                    <img src = "main-website/assets/photos/spotify-logo.png" class = "header-photo">
+                </a>
+            </div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Offers</a></li>
+                <li><a href="#">Play a game</a>
+                    <ul>
+                        <li><a href="#">Guess the title</a></li>
+                        <ul>
+                            <p>Pick a genre!</p>
+                            <li><a href="#">Pop</a></li>
+                            <ul>
+                                <li><a href="#">Easy</a></li>
+                                <li><a href="#">Medium</a></li>
+                                <li><a href="#">Difficult</a></li>
+                            </ul>
+                            <li><a href="#">Electronic/ Dance</a></li>
+                            <ul>
+                                <li><a href="#">Easy</a></li>
+                                <li><a href="#">Medium</a></li>
+                                <li><a href="#">Difficult</a></li>
+                            </ul>
+                            <li><a href="#">Rock</a></li>
+                            <ul>
+                                <li><a href="#">Easy</a></li>
+                                <li><a href="#">Medium</a></li>
+                                <li><a href="#">Difficult</a></li>
+                            </ul>
+                        </ul>
+                        <li><a href="#">Fill in the lyrics</a></li>
+                        <p>Pick a genre!</p>
+                            <li><a href="#">Pop</a></li>
+                            <ul>
+                                <li><a href="#">Easy</a></li>
+                                <li><a href="#">Medium</a></li>
+                                <li><a href="#">Difficult</a></li>
+                            </ul>
+                            <li><a href="#">Electronic/ Dance</a></li>
+                            <ul>
+                                <li><a href="#">Easy</a></li>
+                                <li><a href="#">Medium</a></li>
+                                <li><a href="#">Difficult</a></li>
+                            </ul>
+                            <li><a href="#">Rock</a></li>
+                            <ul>
+                                <li><a href="#">Easy</a></li>
+                                <li><a href="#">Medium</a></li>
+                                <li><a href="#">Difficult</a></li>
+                            </ul>
                     </ul>
                 </li>
-    
-                <li><a href="#">Activities</a></li>
-                <li><a href="#">Plan Your Visit</a></li>
-                <li><a href="#">Book Now</a></li>
-            </ul>        
+                <li><a href="#">Contact us</a></li>
+            </ul>
+                  
         </nav>
     </div>
 
