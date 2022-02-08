@@ -2,15 +2,15 @@ $(document).ready(function(){
 
     function timer(){
         var timer;
-        timer = setTimeout(showPage, 5000);
-        $('#loader').delay(5000).fadeOut(500);
-        $('#bg').delay(5000).fadeOut(500);
+        timer = setTimeout(showPage, 5000)
+        $('#loader').fadeOut(5000);
+        $("#bg").fadeOut(5000);
     }
 
-    function showPage(){       
-        $('#website').css("display","block");                    
+    function showPage(){        
+        $('#website').attr("display", "visible")  
+        $('#website').fadeIn();
         $('body').css("background-color", "white");
-        $('body').css("min-height", "0vh");
     }
 
     timer();

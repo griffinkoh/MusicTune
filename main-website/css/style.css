@@ -5,6 +5,9 @@
   box-sizing: 0;
 }
 
+ul {
+  list-style-type: none;
+}
 
 #website {
   display: none;
