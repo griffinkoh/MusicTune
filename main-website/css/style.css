@@ -245,7 +245,7 @@ footer > div > ul > li:first-child {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  width: 20vw;
+  width: 60px;
   padding-left: 0;
 }
 
@@ -339,8 +339,7 @@ footer > div > ul > li:first-child {
     font-size: 18px;
   }
   #download > li > a > img {
-    max-width: 24vw;
-    max-height: 3rem;
+    max-height: 4rem;
   }
   .social-media-logos > li > a > img {
     width: 25px;
@@ -348,5 +347,21 @@ footer > div > ul > li:first-child {
   }
   .sections {
     font-size: 14px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  footer {
+    font-size: 22px;
+  }
+  #download > li > a > img {
+    max-height: 4.5rem;
+  }
+  .social-media-logos > li > a > img {
+    width: 32px;
+    height: 32px;
+  }
+  .sections {
+    font-size: 18px;
   }
 }
