@@ -82,8 +82,6 @@
   }
 }
 
-
-
 #check{
   display: none;
 }
@@ -95,29 +93,24 @@ nav{
 }
 
 nav ul{
-  float: left;
-  padding-left: 37px;
+  float: right;
+  position: relative;
+  top: 27px; 
+  right: 34px; 
 }
 
 nav ul li{
   display: inline-block;
-  line-height: 80px;
   margin: 0 5px;
 }
 
 nav ul li a{
   color:white;
-  font-size: 17px;
   padding: 7px 13px;
   border-radius: 3px;
   text-transform: uppercase;
 }
 
-a.active, a:hover{
-  background: #00efff;
-  transition: .5s;
-
-}
 
 .checkbtn{
   font-size: 30px;
@@ -128,14 +121,7 @@ a.active, a:hover{
   display: none;
 }
 
-@media screen and (max-width: 952px){
-  nav ul li a{
-    font-size: 16px;
-
-  }
-}
-
-@media screen and (max-width: 858px){
+@media screen and (max-width: 768px){
   .checkbtn{
     display: block;
   }
@@ -146,14 +132,15 @@ a.active, a:hover{
     position: relative;
     left: -100%;
     transition: all 0.5s;
-  }
-  nav ul li{
-    display: block;
+    padding-left: 10px;
+    top: 0;
   }
 
-  nav ul li a{
-    font-size: 20px;
+  nav ul li{
+    display: block;
+    line-height: 50px;
   }
+
   a:hover, a.active{
     background-color: none;
     color: aliceblue;
@@ -162,6 +149,39 @@ a.active, a:hover{
     left: 0;
   }
 
+  .header-photo{
+    width: 118px;
+    height: 39px;
+    position: relative;
+    top: 17px;
+    left: 38%;
+  }
+
+}
+
+@media screen and (max-width: 992px){
+  nav ul{
+    font-size: 13px;
+  }
+
+  .header-photo{
+    width: 118px;
+    height: 39px;
+    position: relative;
+    top: 17px;
+    left: 38%;
+  }
+  
+}
+
+@media screen and (min-width: 768px){
+  .header-photo{
+    width: 118px;
+    height: 39px;
+    position: relative;
+    top: 17px;
+    left: 5%;
+  }
 }
 
 #website{
@@ -218,14 +238,10 @@ a.active, a:hover{
   transform: translateY(0px) rotate(-45deg);
 }
 
-.header-photo {
-  width: 133px;
-  height: 46x;
-  position: relative;
-  left: 140%;
-}
+
 nav{
   background: #231f20;
+  
 }
 
 
