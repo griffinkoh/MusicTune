@@ -2,16 +2,8 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: 0;
-}
-
-a,
-a:hover {
-  text-decoration: none;
-}
-
-#website {
-  display: none;
+  box-sizing: border-box;
+  list-style: none;
 }
 
 #bg {
@@ -90,8 +82,110 @@ a:hover {
   }
 }
 
-.website {
-  background-color: white;
+#check{
+  display: none;
+}
+
+nav{
+  background: #231f20;
+  height: 80px;
+  width: 100%;
+}
+
+nav ul{
+  float: right;
+  position: relative;
+  top: 27px; 
+  right: 34px; 
+}
+
+nav ul li{
+  display: inline-block;
+  margin: 0 5px;
+}
+
+nav ul li a{
+  color:white;
+  padding: 7px 13px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+
+.checkbtn{
+  font-size: 30px;
+  color: white;
+  float: left;
+  line-height: 80px;
+  cursor: pointer;
+  display: none;
+}
+
+@media screen and (max-width: 768px){
+  .checkbtn{
+    display: block;
+  }
+  nav ul{
+    width: 100%;
+    height: 100vh;
+    background: #001f25;
+    position: relative;
+    left: -100%;
+    transition: all 0.5s;
+    padding-left: 10px;
+    top: 0;
+  }
+
+  nav ul li{
+    display: block;
+    line-height: 50px;
+  }
+
+  a:hover, a.active{
+    background-color: none;
+    color: aliceblue;
+  }
+  #check:checked ~ ul{
+    left: 0;
+  }
+
+  .header-photo{
+    width: 118px;
+    height: 39px;
+    position: relative;
+    top: 17px;
+    left: 38%;
+  }
+
+}
+
+@media screen and (max-width: 992px){
+  nav ul{
+    font-size: 13px;
+  }
+
+  .header-photo{
+    width: 118px;
+    height: 39px;
+    position: relative;
+    top: 17px;
+    left: 38%;
+  }
+  
+}
+
+@media screen and (min-width: 768px){
+  .header-photo{
+    width: 118px;
+    height: 39px;
+    position: relative;
+    top: 17px;
+    left: 5%;
+  }
+}
+
+#website{
+  display: none;
 }
 
 .title {
@@ -105,7 +199,7 @@ a:hover {
   text-decoration: none;
   border: none;
   position: relative;
-  width: 100%;
+  width: 10%;
   height: 70px;
   cursor: pointer;
   padding-left: 24px;
@@ -115,7 +209,7 @@ a:hover {
 }
 
 #toggle::before {
-  content: "";
+  content: '';
   position: absolute;
   width: 28px;
   height: 2px;
@@ -144,12 +238,14 @@ a:hover {
   transform: translateY(0px) rotate(-45deg);
 }
 
-.header-photo {
-  width: 133px;
-  height: 46x;
-  position: relative;
-  left: 140%;
+
+nav{
+  background: #231f20;
+  
 }
+
+
+
 
 /*Spotify api*/ /*
 #music1 {
@@ -191,6 +287,12 @@ a:hover {
 */
 
 /*Footer*/
+
+a,
+a:hover {
+  text-decoration: none;
+}
+
 footer {
   padding-top: 2rem;
   background-color: black;
