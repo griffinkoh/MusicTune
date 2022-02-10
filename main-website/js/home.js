@@ -2,9 +2,9 @@ $(document).ready(function(){
 
     function timer(){
         var timer;
-        timer = setTimeout(showPage, 5000);
-        $('#loader').delay(5000).fadeOut(500);
-        $('#bg').delay(5000).fadeOut(500);
+        timer = setTimeout(showPage, 1000);
+        $('#loader').delay(1000).fadeOut(500);
+        $('#bg').delay(1000).fadeOut(500);
     }
 
     function showPage(){       
