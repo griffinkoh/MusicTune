@@ -107,10 +107,16 @@ nav ul li{
 nav ul li a{
   color:white;
   padding: 7px 13px;
-  border-radius: 3px;
   text-transform: uppercase;
 }
 
+nav ul li a:hover{
+  color: cyan;
+  border-radius: 5px;
+  border-color: cyan;
+  box-shadow: 0 0 5px #33ffff,
+  0 0 5px #66ffff;  
+}
 
 .checkbtn{
   font-size: 30px;
