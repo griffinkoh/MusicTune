@@ -239,6 +239,18 @@ nav ul li a:hover{
   transform: translateY(0px) rotate(-45deg);
 }
 
+.animate{
+  position: absolute;
+  opacity: 0;
+  transition: opacity 2s ease-in-out;
+  width: 100%;
+  height: 87vh;
+}
+
+.slideshow{
+  width: 100%;
+  height: 510px;
+}
 
 
 
