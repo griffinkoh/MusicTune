@@ -95,8 +95,9 @@ nav{
 nav ul{
   float: right;
   position: relative;
-  top: 27px; 
+  top: 40px; 
   right: 34px; 
+  z-index: 1;
 }
 
 nav ul li{
@@ -127,6 +128,14 @@ nav ul li a:hover{
   display: none;
 }
 
+.header-photo{
+  width: 118px;
+  height: 39px;
+  position: relative;
+  top: 20.5px;
+  left: 38%;
+}
+
 @media screen and (max-width: 768px){
   .checkbtn{
     display: block;
@@ -139,6 +148,7 @@ nav ul li a:hover{
     left: -100%;
     transition: all 0.5s;
     padding-left: 10px;
+    top: 40px;
   }
 
   nav ul li{
@@ -153,33 +163,28 @@ nav ul li a:hover{
   #check:checked ~ ul{
     left: 0;
   }
-
-  .header-photo{
-    width: 118px;
-    height: 39px;
-    position: relative;
-    top: 17px;
-    left: 38%;
-  }
-
 }
 
-@media screen and (max-width: 992px){
+@media screen and (min-width: 769px) and (max-width: 992px){
   nav ul{
     font-size: 13px;
+    top: 30.25px;
   }
-
-  .header-photo{
-    width: 118px;
-    height: 39px;
-    position: relative;
-    top: 14px;
-    left: 38%;
-  }
-  
 }
 
-@media screen and (min-width: 768px){
+@media screen and (min-width: 993px){
+  nav ul{
+    top: 28px;
+  }
+}
+
+@media screen and (max-width: 576px){
+  .header-photo{
+    left: 35%
+  }
+}
+
+@media screen and (min-width: 769px){
   .header-photo{
     width: 118px;
     height: 39px;
@@ -202,7 +207,7 @@ nav ul li a:hover{
   width: 28px;
   height: 28px;
   cursor: pointer;
-  top: 20px;
+  top: 26px;
   left: 24px;
   display: flex;
   align-items: center;
