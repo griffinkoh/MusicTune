@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="normalize.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+
+    <title>Game Idea Test</title>
+</head>
+<body>
+    <a id = "question1"></a>
+    <div class = "master-question-container q1">
+        <div class = "question-container q1" id = "q1"> 
+            <p class = "question q1" id = "q1-question"></p>
+            <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
+            <audio controls id = "q1-music"
+                src = "" type = "audio/mp3">
+            </audio>
+            <button class = "options q1" id = "q1-opt1"></button>
+            <button class = "options q1" id = "q1-opt2"></button>
+            <button class = "options q1" id = "q1-opt3"></button>
+            <button class = "options q1" id = "q1-opt4"></button>
+        </div>
+        <div class = "hint" id = "q1-hint">
+            <div class = "hint-content" id = "q1-hint-content">
+                <p id = "title">Hint:</p>
+                <p id = "content"></p>
+            </div>
+            <button class = "hint-button" id = "q1-hint-button"><img src = "assets/photos/hint.jpg"></button>
+        </div>
+        <div class = "question-button-container">
+            <a class="btn btn-primary next-question" href="#question2" role="button">></a>
+        </div>
+    </div>
+
+    <a id = "question2"></a>
+    <div class = "master-question-container q2">
+        <div class = "question-container q2" id = "q2"> 
+            <p class = "question q2" id = "q2-question"></p>
+            <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
+            <audio controls id = "q2-music"
+                src = "" type = "audio/mp3">
+            </audio>
+            <button class = "options q2" id = "q2-opt1"></button>
+            <button class = "options q2" id = "q2-opt2"></button>
+            <button class = "options q2" id = "q2-opt3"></button>
+            <button class = "options q2" id = "q2-opt4"></button>
+        </div>
+        <div class = "hint" id = "q2-hint">
+            <div class = "hint-content" id = "q2-hint-content">
+                <p id = "title">Hint:</p>
+                <p id = "content"></p>
+            </div>
+            <button class = "hint-button" id = "q2-hint-button"><img src = "assets/photos/hint.jpg"></button>
+        </div>
+        <div class = "question-button-container">
+            <a class="btn btn-primary previous-question" href="#question1" role="button">></a>
+            <a class="btn btn-primary next-question" href="#question3" role="button">></a>
+        </div>
+            
+        </div>
+    </div>
+    <a id = "question3"></a>
+    <div class = "master-question-container q3">
+        <div class = "question-container q3" id = "q3"> 
+            <p class = "question q3" id = "q3-question"></p>
+            <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
+            <audio controls id = "q3-music"
+                src = "" type = "audio/mp3">
+            </audio>
+            <button class = "options q3" id = "q3-opt1"></button>
+            <button class = "options q3" id = "q3-opt2"></button>
+            <button class = "options q3" id = "q3-opt3"></button>
+            <button class = "options q3" id = "q3-opt4"></button>
+        </div>
+        <div class = "hint" id = "q3-hint">
+            <div class = "hint-content" id = "q3-hint-content">
+                <p id = "title">Hint:</p>
+                <p id = "content"></p>
+            </div>
+            <button class = "hint-button" id = "q3-hint-button"><img src = "assets/photos/hint.jpg"></button>
+        </div>
+        <div class = "question-button-container">
+            <a class="btn btn-primary previous-question" href="#question2" role="button">></a>
+        </div>
+    </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" 
+    integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" 
+    integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+    <script src="https://kit.fontawesome.com/6dc95d183b.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
