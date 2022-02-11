@@ -1,0 +1,433 @@
+$(document).ready(function () {
+
+    /* RapidAPI spotify API 
+        x-rapidapi-key = "c2d87869c9msha21d11c122cd6d0p109516jsn2e86939e37a8" (main key)
+        x-rapidapi-key = "8502f9774bmsh06f9491ebc802a4p18cdebjsn7b68fa294a22" (backup key)
+        x-rapidapi-key = "8b9de6f867mshc0584658a6a6693p161606jsn1487b15bea77" (backup key)
+    */
+
+    // restDB songs x-apikey = "6205ab791b941c73ff397a5c" 
+
+    
+    let songList = [
+        {   
+            "title": "Faded",
+            "genre": "Electronic/Dance",
+            "id": "698ItKASDavgwZ3WjaWjtz"
+        }, 
+        {   
+            "title": "Play",
+            "genre": "Electronic/Dance",
+            "id": "4jp4Z02kzzg8gK0NmDGgml"
+        }, 
+        {   
+            "title": "Shivers",
+            "genre": "Pop",
+            "id": "75MNhvTCCKsST3YqqUiU9r"
+        },
+        {   
+            "title": "One Last Time",
+            "genre": "Pop",
+            "id": "2OlWBmSjf1aUPGLNf0UI5A"
+        },
+        
+        {
+            "title": "Alone",
+            "genre": "Electronic/Dance",
+            "id": "0JiVRyTJcJnmlwCZ854K4p"
+        },
+        {
+            "title": "Darkside",
+            "genre": "Electronic/Dance",
+            "id": "6SRWhUJcD2YKahCwHavz3X"
+        },
+        {
+            "title": "Thinking Out Loud",
+            "genre": "Pop",
+            "id": "34gCuhDGsG4bRPIf9bb02f"
+        },
+        {
+            "title": "Believer",
+            "genre": "Rock",
+            "id": "0pqnGHJpmpxLKifKRmU6WP"
+        },
+        {
+            "title": "Heathens",
+            "genre": "Rock",
+            "id": "6i0V12jOa3mr6uu4WYhUBr"
+        },
+        {
+            "title": "Pressure",
+            "genre": "Rock",
+            "id": "3eSyMBd7ERw68NVB3jlRmW"
+        },
+        {
+            "title": "Easy On Me",
+            "genre": "Pop",
+            "id": "0gplL1WMoJ6iYaPgMCL0gX"
+        },
+        {
+            "title": "My Life",
+            "genre": "Rock",
+            "id": "6xSIsFET1hxpaYFQuHux4P"
+        }
+    ]; // id, title and genre of songs to be use, id to be use to search for more data of songs using spotify api
+
+    let titleList = [];
+    let linkList = [];
+
+    // lists of songs in their respective genres
+    let popList = []; // pop songs
+    let rockList = []; // rock songs
+    let edList = []; // electronic/dance songs
+
+    let questionList = [];
+    
+    var dataList = [
+        {
+            "song-title": titleList[0], 
+            "link": linkList[0], 
+            "genre": songList[0].genre, 
+            "question": "What song is this?",  
+            "opt1": "Faded",
+            "opt2": "Alone",
+            "opt3": "Darkside",
+            "opt4": "Play",
+            "answer": "Faded",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[1], 
+            "link": linkList[1], 
+            "genre": songList[1].genre, 
+            "question": "What song is this?",  
+            "opt1": "Sing me to sleep",
+            "opt2": "Alone",
+            "opt3": "Diamond Heart",
+            "opt4": "Play",
+            "answer": "Play",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[2], 
+            "link": linkList[2], 
+            "genre": songList[2].genre, 
+            "question": "What song is this?",  
+            "opt1": "Bad Habits",
+            "opt2": "Alone",
+            "opt3": "Diamond Heart",
+            "opt4": "Shivers",
+            "answer": "Shivers",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[3], 
+            "link": linkList[3], 
+            "genre": songList[3].genre, 
+            "question": "What song is this?",  
+            "opt1": "Darkside",
+            "opt2": "Believer",
+            "opt3": "One Last Time",
+            "opt4": "Shivers",
+            "answer": "One Last Time",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[4], 
+            "link": linkList[4], 
+            "genre": songList[4].genre, 
+            "question": "What song is this?",  
+            "opt1": "Alone",
+            "opt2": "Diamond Heart",
+            "opt3": "One Last Time",
+            "opt4": "Shivers",
+            "answer": "Alone",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[5], 
+            "link": linkList[5], 
+            "genre": songList[5].genre, 
+            "question": "What song is this?",  
+            "opt1": "Thinking Out Loud",
+            "opt2": "Believer",
+            "opt3": "Darkside",
+            "opt4": "Heathens",
+            "answer": "Darkside",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[6], 
+            "link": linkList[6], 
+            "genre": songList[6].genre, 
+            "question": "What song is this?",  
+            "opt1": "Believer",
+            "opt2": "Pressure",
+            "opt3": "Thinking Out Loud",
+            "opt4": "Heathens",
+            "answer": "Thinking Out Loud",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[7], 
+            "link": linkList[7], 
+            "genre": songList[7].genre, 
+            "question": "What song is this?",  
+            "opt1": "Shivers",
+            "opt2": "Pressure",
+            "opt3": "One Last Time",
+            "opt4": "Believer",
+            "answer": "Believer",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[8], 
+            "link": linkList[8], 
+            "genre": songList[8].genre, 
+            "question": "What song is this?",  
+            "opt1": "Faded",
+            "opt2": "Heathens",
+            "opt3": "Play",
+            "opt4": "Believer",
+            "answer": "Heathens",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[9], 
+            "link": linkList[9], 
+            "genre": songList[9].genre, 
+            "question": "What song is this?",  
+            "opt1": "Shivers",
+            "opt2": "Pressure",
+            "opt3": "One Last Time",
+            "opt4": "Believer",
+            "answer": "Pressure",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[10], 
+            "link": linkList[10], 
+            "genre": songList[10].genre, 
+            "question": "What song is this?",  
+            "opt1": "Darkside",
+            "opt2": "Believer",
+            "opt3": "Easy On Me",
+            "opt4": "Shivers",
+            "answer": "Easy On Me",
+            "hint": "No Hint"
+        },
+        {
+            "song-title": titleList[11], 
+            "link": linkList[11], 
+            "genre": songList[11].genre, 
+            "question": "What song is this?",  
+            "opt1": "Thinking Out Loud",
+            "opt2": "My Life",
+            "opt3": "Darkside",
+            "opt4": "Heathens",
+            "answer": "My Life",
+            "hint": "No Hint"
+        }
+
+    ];
+    
+    function refreshdataList(dataList, titleList, linkList){
+        for (let i = 0; i < dataList.length; i++) {
+            dataList[i]['song-title'] =  titleList[i];
+            dataList[i].link = linkList[i];
+        }
+    }
+
+    function getSong(url){
+
+        const settings = {
+            "async": true,
+            "crossDomain": true,
+            "url": url,
+            "method": "GET",
+            "headers": {
+                "x-rapidapi-host": "spotify23.p.rapidapi.com",
+                "x-rapidapi-key": "c2d87869c9msha21d11c122cd6d0p109516jsn2e86939e37a8"
+            }
+        };
+        
+        $.ajax(settings).done(function (response) {
+            console.log(response);
+            for (let i = 0; i < response.tracks.length; i++) {
+                titleList.push(response.tracks[i].name);
+                linkList.push(response.tracks[i].preview_url);
+                refreshdataList(dataList, titleList, linkList);
+                addQuestion(dataList[i]); // add data to song API  
+            }
+        });
+    }
+
+    // to create links for use in GET requests, parameter 'count' is index of id of songs in songList, 
+    // parameter 'number' is songs to retrieve only accept inputs either an index or 'all'
+    function getLink(number, index, songList){
+
+        var url = "https://spotify23.p.rapidapi.com/tracks/?ids=";
+        
+        for (let i = 0; i < songList.length; i++) {
+
+            if(number != "all"){
+                url = url.concat(songList[index].id)
+                break;
+            }
+            else{
+                if(i == 0){
+                    url = url.concat(songList[i].id);
+                }
+                else{
+                    url = url.concat("%2C", songList[i].id);
+                }
+            }
+            
+        }
+        getSong(url);
+    }
+    
+    function addQuestion(data){
+  
+        var jsondata = data;
+        var settings = {
+        "async": true,
+        "crossDomain": true,
+        "url": "https://songs-d601.restdb.io/rest/songs-storage",
+        "method": "POST",
+        "headers": {
+            "content-type": "application/json",
+            "x-apikey": "6205ab791b941c73ff397a5c",
+            "cache-control": "no-cache"
+        },
+        "processData": false,
+        "data": JSON.stringify(jsondata)
+        }
+
+        $.ajax(settings).done(function (response) {
+            console.log(response);
+        });
+    }
+
+    function getQuestions(dataList){
+        var settings = {
+            "async": true,
+            "crossDomain": true,
+            "url": "https://songs-d601.restdb.io/rest/songs-storage",
+            "method": "GET",
+            "headers": {
+            "content-type": "application/json",
+            "x-apikey": "6205ab791b941c73ff397a5c",
+            "cache-control": "no-cache"
+            }
+        }
+        
+        $.ajax(settings).done(function (response) {
+            console.log(response);
+            dataList = response;
+            
+            popList = [];
+            rockList = [];
+            edList = [];
+
+            for (let i = 0; i < songList.length; i++) {
+                if(response[i].genre == "Pop"){
+                    popList.push(response[i]);
+                }else if(response[i].genre == "Rock"){
+                    rockList.push(response[i]);
+                }else if(response[i].genre == "Electronic/Dance"){
+                    edList.push(response[i]);
+                }
+
+                if(i == songList.length - 1){
+                    chooseQuestions("Pop", dataList, questionList);
+                }
+            }
+
+            var answerList = [];
+            for (let i = 0; i < questionList.length; i++) {
+                
+                answerList.push([questionList[i].answer]);
+                var q = i + 1;
+                $("#q" + q + "-music").attr("src", questionList[i].link);
+                $("#q" + q + "-question").text(questionList[i]["song-title"]);
+
+                for (let j = 0; j < 4; j++) {
+                    var id = "";
+                    var o = j + 1;
+                    id = id.concat("#", "q", q ,"-opt", o); 
+                    var option = "";
+                    option = option.concat("opt", o);
+                    $(id).html(questionList[i][option]);
+                }
+
+                $(".hint-content p#content").html(questionList[i].hint);
+        }
+        });
+        
+    }
+
+    function chooseQuestions(genre, dataList, questionList){
+
+        // to clone list and prevent original list from being modified when clone list is modified
+        let popListClone = JSON.parse(JSON.stringify(popList)); 
+        let rockListClone = JSON.parse(JSON.stringify(rockList));
+        let edListClone = JSON.parse(JSON.stringify(edList));
+
+        while(questionList.length != 4) {
+            var random = Math.floor(Math.random() * dataList.length);
+            
+            if(genre == "Pop"){
+                random = Math.floor(Math.random() * popListClone.length);
+                questionList.push(popListClone[random]);
+                popListClone.splice(random, 1);
+            }else if(genre == "Rock"){
+                random = Math.floor(Math.random() * rockListClone.length);
+                questionList.push(rockListClone[random]);
+                rockListClone.splice(random, 1);
+            }else if(genre == "Electronic/Dance"){
+                random = Math.floor(Math.random() * edListClone.length);
+                questionList.push(edListClone[random]);
+                edListClone.splice(random, 1);
+            }
+        };
+        console.log(questionList);
+    }
+
+    //getLink('all', 0, songList);
+    getQuestions(dataList, popList, rockList, edList);
+
+    $('.options.q1').on('click', function() {
+        $(".options.q1").css("background-color", "white");
+        $(".options.q1").css("box-shadow", "2px 2px #f8f8f8");
+        $("#" + this.id).css("background-color", "#b8f0c5");
+        $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
+    });
+    $('.options.q2').on('click', function() {
+        $(".options.q2").css("background-color", "white");
+        $(".options.q2").css("box-shadow", "2px 2px #f8f8f8");
+        $("#" + this.id).css("background-color", "#b8f0c5");
+        $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
+    });
+    $('.options.q3').on('click', function() {
+        $(".options.q3").css("background-color", "white");
+        $(".options.q3").css("box-shadow", "2px 2px #f8f8f8");
+        $("#" + this.id).css("background-color", "#b8f0c5");
+        $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
+    });
+
+    var click = 0;
+    $(".hint-button").on('click', function() {
+        var id = this.id.slice(0,3);
+        id = id.concat("hint-content")
+        if(click == 0){
+            $("#" + id).css("visibility", "visible");
+            click = 1;
+        }else if(click == 1){
+            $("#" + id).css("visibility", "hidden");
+            click = 0;
+        }
+        
+    })
+    
+});
