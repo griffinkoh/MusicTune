@@ -25,9 +25,17 @@ $(document).ready(function(){
      
     menuButton();
 
-    
-    
-    
+    function menuScrolling(){
+        $('#check').click(function(){
+            if ($(this).prop("checked") == true){
+                $('body').css("overflow", "hidden")
+            }
+            else{
+                $('body').css("overflow", "auto")
+            }
+        })
+    }   
+    menuScrolling();
 })
 
 const slideshowImages = document.querySelectorAll(".slideshowContainer .animate");
