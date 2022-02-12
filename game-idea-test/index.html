@@ -10,89 +10,45 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link href="normalize.css" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
+    <link href="css/normalize.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
 
     <title>Game Idea Test</title>
 </head>
 <body>
-    <a id = "question1"></a>
-    <div class = "master-question-container q1">
-        <div class = "question-container q1" id = "q1"> 
-            <p class = "question q1" id = "q1-question"></p>
-            <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
-            <audio controls id = "q1-music"
-                src = "" type = "audio/mp3">
-            </audio>
-            <button class = "options q1" id = "q1-opt1"></button>
-            <button class = "options q1" id = "q1-opt2"></button>
-            <button class = "options q1" id = "q1-opt3"></button>
-            <button class = "options q1" id = "q1-opt4"></button>
-        </div>
-        <div class = "hint" id = "q1-hint">
-            <div class = "hint-content" id = "q1-hint-content">
-                <p id = "title">Hint:</p>
-                <p id = "content"></p>
+    <main class = "menu">
+        <div class = "menu-container">
+            <h1 class = "title" id = "title">Play MusicTune!</h1>
+            <div class = "choose-game-container" id = "game">
+                <p>Choose Game</p>
+                <div class = "choose-game choice" id = "game">
+                    <button class = "game-choice" id = "guess-song">Guess the song</button>
+                    <button class = "game-choice" id = "lyrics">Fill in the lyrics</button>
+                </div>
             </div>
-            <button class = "hint-button" id = "q1-hint-button"><img src = "assets/photos/hint.jpg"></button>
-        </div>
-        <div class = "question-button-container">
-            <a class="btn btn-primary next-question" href="#question2" role="button">></a>
-        </div>
-    </div>
-
-    <a id = "question2"></a>
-    <div class = "master-question-container q2">
-        <div class = "question-container q2" id = "q2"> 
-            <p class = "question q2" id = "q2-question"></p>
-            <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
-            <audio controls id = "q2-music"
-                src = "" type = "audio/mp3">
-            </audio>
-            <button class = "options q2" id = "q2-opt1"></button>
-            <button class = "options q2" id = "q2-opt2"></button>
-            <button class = "options q2" id = "q2-opt3"></button>
-            <button class = "options q2" id = "q2-opt4"></button>
-        </div>
-        <div class = "hint" id = "q2-hint">
-            <div class = "hint-content" id = "q2-hint-content">
-                <p id = "title">Hint:</p>
-                <p id = "content"></p>
+            <div class = "choose-genre-container" id = "genre">
+                <p>Choose Genre</p>
+                <div class = "choose-genre choice" id = "choose-genre">
+                    <button class = "genre-choice" id = "pop">Pop</button>
+                    <button class = "genre-choice" id = "ed">Electronic/Dance</button>
+                    <button class = "genre-choice" id = "rock">Rock</button>
+                </div>
             </div>
-            <button class = "hint-button" id = "q2-hint-button"><img src = "assets/photos/hint.jpg"></button>
-        </div>
-        <div class = "question-button-container">
-            <a class="btn btn-primary previous-question" href="#question1" role="button">></a>
-            <a class="btn btn-primary next-question" href="#question3" role="button">></a>
-        </div>
-            
-        </div>
-    </div>
-    <a id = "question3"></a>
-    <div class = "master-question-container q3">
-        <div class = "question-container q3" id = "q3"> 
-            <p class = "question q3" id = "q3-question"></p>
-            <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
-            <audio controls id = "q3-music"
-                src = "" type = "audio/mp3">
-            </audio>
-            <button class = "options q3" id = "q3-opt1"></button>
-            <button class = "options q3" id = "q3-opt2"></button>
-            <button class = "options q3" id = "q3-opt3"></button>
-            <button class = "options q3" id = "q3-opt4"></button>
-        </div>
-        <div class = "hint" id = "q3-hint">
-            <div class = "hint-content" id = "q3-hint-content">
-                <p id = "title">Hint:</p>
-                <p id = "content"></p>
+            <div class = "choose-difficulty-container" id = "difficulty">
+                <p>Choose Difficulty</p>
+                <div class = "choose-difficulty choice" id = "choose-difficulty">
+                    <button class = "difficulty-choice" id = "easy">Easy</button>
+                    <button class = "difficulty-choice" id = "medium">Medium</button>
+                    <button class = "difficulty-choice" id = "hard">Hard</button>
+                </div>
             </div>
-            <button class = "hint-button" id = "q3-hint-button"><img src = "assets/photos/hint.jpg"></button>
+            <div class = "start-game" id = "start-game">
+                <button class = "start-game-btn btn btn-dark" id = "start-game-btn">Start Game</button>
+            </div>
+            <small class = "prompt">Please select all options</small>
         </div>
-        <div class = "question-button-container">
-            <a class="btn btn-primary previous-question" href="#question2" role="button">></a>
-        </div>
-    </div>
+    </main>
 
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
@@ -103,7 +59,5 @@
     <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
     <script src="https://kit.fontawesome.com/6dc95d183b.js" crossorigin="anonymous"></script>
-    <script src="script.js"></script>
+    <script src="js/menu.js"></script>
 </body>
-
-</html>

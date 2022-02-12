@@ -1,0 +1,292 @@
+.menu,
+.master-question-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  background-color: beige;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+}
+.menu-container > * {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.menu-container > *,
+.question-container > * {
+  width: 100%;
+}
+
+.menu-container > div > p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 24px;
+}
+
+.menu-container,
+.question-container {
+  width: 60vw;
+  height: 100%;
+  padding-top: 5vh;
+  padding-bottom: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-content: space-around;
+  justify-content: space-around;
+}
+
+.choose-game > button#guess-song {
+  margin-right: 10px;
+}
+
+.choose-game > button#lyrics {
+  margin-left: 10px;
+}
+
+.choose-genre > button:nth-child(2),
+.choose-difficulty > button:nth-child(2) {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.choice > button,
+.options {
+  height: 2.5rem;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  background-color: white;
+  box-shadow: 2px 2px #f8f8f8;
+  margin-top: 1rem;
+}
+
+.choice > button {
+  width: 30%;
+  padding: 10px 20px;
+}
+
+.options {
+  width: 100%;
+  text-align: left;
+  padding: 5px;
+  padding-left: 20px;
+}
+
+.choice > button:active,
+.options:active {
+  transform: translateY(2px);
+}
+
+.start-game > button {
+  margin-top: 2rem;
+  width: 50%;
+}
+
+.prompt {
+  color: red;
+  visibility: hidden;
+}
+
+.question-container > img {
+  height: 20vw;
+  width: 20vw;
+  margin: auto;
+}
+
+.question {
+  font-size: 2rem;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+}
+
+audio {
+  margin-top: 1rem;
+}
+
+.hint-and-qn-container {
+  position: relative;
+  left: 100px;
+  top: 90vh;
+  display: flex;
+  flex-direction: row;
+}
+
+.hint {
+  padding-left: 5px;
+  position: relative;
+  bottom: 5px;
+}
+.hint-button {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.hint-button > img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+}
+
+.hint-content {
+  position: absolute;
+  bottom: 95vh;
+  right: 0;
+  width: 85vw;
+  height: 96vh;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  visibility: hidden;
+}
+
+.hint-content > p#title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 3rem;
+}
+
+.hint-content > p#content {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.5rem;
+}
+
+/* .question-button-container {
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  margin: 0;
+  padding: 0;
+  margin-right: 5rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+  left: 0vw;
+  top: 92.5vh;
+  display: flex;
+  flex-direction: row;
+  z-index: 1;
+} */
+
+.next-question {
+  transform: rotate(90deg);
+}
+
+.previous-question {
+  transform: rotate(-90deg);
+}
+
+.game-choice-name {
+  margin-top: 0;
+}
+
+.game-info {
+  min-height: 100vh;
+  height: 100%;
+  width: 100%;
+  padding-bottom: 2vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.game-info > a {
+  margin-left: 25%;
+  width: 50%;
+}
+
+/* Loading */
+#website {
+  visibility: hidden;
+}
+
+#bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: #001f25;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  list-style-type: none;
+  z-index: 9999; /*To be set to 9999*/
+}
+
+.loader {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  animation: circle 5s linear infinite;
+}
+
+@keyframes circle {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loader span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(calc(36deg * var(--i)));
+}
+
+.loader span::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: transparent;
+  border: 4px solid #00efff;
+  box-sizing: border-box;
+  box-shadow: 0 0 20px #00efff, -30px -30px 0 #00efff, -30px -30px 20px #00efff,
+    30px 30px 0 #00efff, 30px 30px 20px #00efff, -30px 30px 0 #00efff,
+    -30px 30px 20px #00efff, 30px -30px 0 #00efff, 30px -30px 20px #00efff;
+  animation: animate 5s linear infinite;
+  animation-delay: calc(-0.25s * var(--i));
+  transform-origin: 20px;
+  transition: 2s;
+}
+
+.loader:hover span::before {
+  box-shadow: 0 0 20px #00efff, -200px -200px 0 #00efff,
+    -200px -200px 20px #00efff, 200px 200px 0 #00efff, 200px 200px 20px #00efff,
+    -200px 200px 0 #00efff, -200px 200px 20px #00efff, 200px -200px 0 #00efff,
+    200px -200px 20px #00efff;
+  transform-origin: 250px;
+}
+
+@keyframes animate {
+  0% {
+    transform: rotate(0deg);
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+    filter: hue-rotate(360deg);
+  }
+}

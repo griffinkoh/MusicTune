@@ -350,7 +350,7 @@ $(document).ready(function () {
                 answerList.push([questionList[i].answer]);
                 var q = i + 1;
                 $("#q" + q + "-music").attr("src", questionList[i].link);
-                $("#q" + q + "-question").text(questionList[i]["song-title"]);
+                $("#q" + q + "-question").text(questionList[i].question);
 
                 for (let j = 0; j < 4; j++) {
                     var id = "";
@@ -394,9 +394,6 @@ $(document).ready(function () {
         console.log(questionList);
     }
 
-    //getLink('all', 0, songList);
-    getQuestions("Electronic/Dance", dataList, popList, rockList, edList);
-
     $('.options.q1').on('click', function() {
         $(".options.q1").css("background-color", "white");
         $(".options.q1").css("box-shadow", "2px 2px #f8f8f8");
@@ -432,7 +429,7 @@ $(document).ready(function () {
 
     $('audio').on('play', function(){
         const selectedId = this.id; 
-        
+
         for(let i = 0; i < $('audio').length; i++){
             let music = $('audio')[i];
             let id = $(music).attr("id");
@@ -442,5 +439,51 @@ $(document).ready(function () {
             }
         }
     })
+
+    //Loading
+    function timer(){
+        var timer;
+        timer = setTimeout(showPage, 5500);
+        $('#loader').delay(5000).fadeOut(500);
+        $('#bg').delay(5000).fadeOut(500);
+    }
+
+    function showPage(){ 
+        // must be visibility not display to 
+        //prevent game from only loading partially when animation end
+        $('#website').css("visibility","visible");      
+    }
+
+    timer();
     
+    // Format data from local storage and add to relevant parts
+    let gameChoice = localStorage.getItem("game-choice");
+    let genreChoice = localStorage.getItem("genre-choice");
+    let difficultyChoice = localStorage.getItem("difficulty-choice")
+
+    let gameArray = gameChoice.split('-');
+    gameChoice = "";
+    for (let i = 0; i < gameArray.length; i++) {
+        gameArray[i] = gameArray[i].charAt(0).toUpperCase() + gameArray[i].slice(1);
+        if(i != 0){
+            gameChoice = gameChoice.concat(" ");
+        }
+        gameChoice = gameChoice.concat(gameArray[i]);
+    } 
+    
+    if(genreChoice == "ed"){
+        genreChoice = "Electronic/Dance";
+    }else{
+        genreChoice = genreChoice.charAt(0).toUpperCase() + genreChoice.slice(1);
+    }
+
+    difficultyChoice = difficultyChoice.charAt(0).toUpperCase() + difficultyChoice.slice(1);
+
+    $("#game-choice-name").text(gameChoice);
+    $("#difficulty-choice-name").text(difficultyChoice);
+    $("#genre-choice-name").text(genreChoice);
+    
+
+    //getLink('all', 0, songList);
+    getQuestions(genreChoice, dataList, popList, rockList, edList);
 });
