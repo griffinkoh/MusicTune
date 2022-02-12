@@ -92,12 +92,16 @@ nav {
   width: 100%;
 }
 
+nav a {
+  position: relative;
+  top: 20.5px;
+  left: 38%;
+}
+
 nav ul{
   position: relative;
-  top: 40px; 
   right: 34px; 
-  z-index: 2;
-  overflow: hidden;
+  z-index: 1;
 }
 
 nav ul li {
@@ -109,6 +113,8 @@ nav ul li a {
   color: white;
   padding: 7px 13px;
   text-transform: uppercase;
+  text-decoration: none;
+  left: 0;
 }
 
 nav ul li a:hover {
@@ -130,9 +136,6 @@ nav ul li a:hover {
 .nav-photo{
   width: 118px;
   height: 39px;
-  position: relative;
-  top: 20.5px;
-  left: 38%;
 } 
 
 #website {
@@ -183,6 +186,11 @@ nav ul li a:hover {
 
 #toggle.active:after {
   transform: translateY(0px) rotate(-45deg);
+}
+
+.hide{
+  position: absolute;
+  left: -100vh;
 }
 
 .animate {
@@ -290,10 +298,6 @@ video::-webkit-media-controls {
   #check:checked ~ ul{
     left: 0;
   }
-
-  #check:checked body{
-    overflow: hidden;
-  }
 }
 
 .aboutPg{
@@ -304,21 +308,17 @@ video::-webkit-media-controls {
   top:0;
 }
 
+label{
+  display: inline-block;
+}
+
 @media screen and (min-width: 769px) and (max-width: 992px){
   nav ul{
     font-size: 13px;
-    top: 30.25px;
   }
 }
-
-@media screen and (min-width: 993px){
-  nav ul{
-    top: 28px;
-  }
-}
-
 @media screen and (max-width: 576px){
-  .header-photo{
+  .nav-photo{
     left: 35%
   }
   
@@ -332,9 +332,12 @@ video::-webkit-media-controls {
 }
 
 @media screen and (min-width: 769px){
-  .header-photo{
+  .nav-photo{
     width: 118px;
     height: 39px;
+  }
+
+  nav a{
     position: relative;
     top: 21px;
     left: 5%;
@@ -342,6 +345,14 @@ video::-webkit-media-controls {
 
   nav ul{
     float: right;
+  }
+
+  nav ul li a{
+    top: 30px;
+  }
+
+  #toggle{
+    display: none ;
   }
 }
 
