@@ -309,7 +309,7 @@ $(document).ready(function () {
         });
     }
 
-    function getQuestions(dataList){
+    function getQuestions(genre, dataList){
         var settings = {
             "async": true,
             "crossDomain": true,
@@ -340,7 +340,7 @@ $(document).ready(function () {
                 }
 
                 if(i == songList.length - 1){
-                    chooseQuestions("Pop", dataList, questionList);
+                    chooseQuestions(genre, dataList, questionList);
                 }
             }
 
@@ -395,7 +395,7 @@ $(document).ready(function () {
     }
 
     //getLink('all', 0, songList);
-    getQuestions(dataList, popList, rockList, edList);
+    getQuestions("Electronic/Dance", dataList, popList, rockList, edList);
 
     $('.options.q1').on('click', function() {
         $(".options.q1").css("background-color", "white");
@@ -428,6 +428,19 @@ $(document).ready(function () {
             click = 0;
         }
         
+    })
+
+    $('audio').on('play', function(){
+        const selectedId = this.id; 
+        
+        for(let i = 0; i < $('audio').length; i++){
+            let music = $('audio')[i];
+            let id = $(music).attr("id");
+
+            if(id != selectedId){
+                $('#' + id).trigger("pause");
+            }
+        }
     })
     
 });
