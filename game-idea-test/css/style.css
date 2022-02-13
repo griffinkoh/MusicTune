@@ -1,7 +1,7 @@
 body {
   background-color: beige;
   scroll-behavior: smooth;
-  overflow-y: hidden;
+  /* overflow-y: hidden; */
 }
 
 main {
@@ -165,7 +165,7 @@ audio {
   bottom: 90vh;
   right: 20%;
   width: 90vw;
-  min-height: 85vh;
+  min-height: 90vh;
   margin: 0;
   padding: 0;
   background-color: white;
