@@ -1,18 +1,38 @@
+body {
+  background-color: beige;
+  scroll-behavior: smooth;
+  overflow-y: hidden;
+}
+
+main {
+  text-align: center;
+}
+
 .menu,
 .master-question-container {
   width: 100%;
-  height: 100%;
+  height: 100vh;
   display: flex;
   align-content: center;
   justify-content: center;
-  background-color: beige;
+  margin-bottom: 2rem;
+}
+
+.master-question-container.q3 {
+  height: 90vh;
+  margin-bottom: 0;
+}
+
+#last-section {
+  height: 100vh;
 }
 
 .title {
   font-size: 2.5rem;
-  font-weight: 600;
-  font-family: "Montserrat", sans-serif;
+  font-family: franklin-gothic-urw, sans-serif;
+  font-weight: 700;
 }
+
 .menu-container > * {
   margin-top: 2rem;
   text-align: center;
@@ -24,7 +44,8 @@
 }
 
 .menu-container > div > p {
-  font-family: "Montserrat", sans-serif;
+  font-family: franklin-gothic-urw, sans-serif;
+  font-weight: 400;
   font-size: 24px;
 }
 
@@ -56,7 +77,7 @@
 
 .choice > button,
 .options {
-  height: 2.5rem;
+  min-height: 2rem;
   border: none;
   border-radius: 5px;
   color: black;
@@ -73,7 +94,6 @@
 .options {
   width: 100%;
   text-align: left;
-  padding: 5px;
   padding-left: 20px;
 }
 
@@ -96,39 +116,42 @@
   height: 20vw;
   width: 20vw;
   margin: auto;
+  margin-bottom: 1rem;
 }
 
 .question {
   font-size: 2rem;
+  font-family: franklin-gothic-urw, sans-serif;
   font-weight: 500;
-  font-family: "Montserrat", sans-serif;
   text-align: center;
 }
 
 audio {
   margin-top: 1rem;
+  width: 100%;
+  min-height: 2rem;
 }
 
 .hint-and-qn-container {
-  position: relative;
-  left: 100px;
-  top: 90vh;
+  align-self: flex-end;
   display: flex;
   flex-direction: row;
+  position: relative;
+  left: 100%;
+  top: 10px;
+  z-index: 2;
 }
 
 .hint {
-  padding-left: 5px;
   position: relative;
   bottom: 5px;
+  padding-left: 5px;
 }
 .hint-button {
-  position: relative;
   padding: 0;
   margin: 0;
   border: none;
   border-radius: 50%;
-  z-index: 2;
 }
 
 .hint-button > img {
@@ -138,11 +161,11 @@ audio {
 }
 
 .hint-content {
-  position: absolute;
-  bottom: 95vh;
-  right: 0;
-  width: 85vw;
-  height: 96vh;
+  position: relative;
+  bottom: 90vh;
+  right: 20%;
+  width: 90vw;
+  min-height: 85vh;
   margin: 0;
   padding: 0;
   background-color: white;
@@ -151,12 +174,11 @@ audio {
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  visibility: hidden;
 }
 
 .hint-content > p#title {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 500;
+  font-family: franklin-gothic-urw, sans-serif;
+  font-weight: 700;
   font-size: 3rem;
 }
 
@@ -164,22 +186,6 @@ audio {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-size: 1.5rem;
 }
-
-/* .question-button-container {
-  width: 3rem;
-  height: 3rem;
-  border: none;
-  margin: 0;
-  padding: 0;
-  margin-right: 5rem;
-  margin-bottom: 0.5rem;
-  position: relative;
-  left: 0vw;
-  top: 92.5vh;
-  display: flex;
-  flex-direction: row;
-  z-index: 1;
-} */
 
 .next-question {
   transform: rotate(90deg);
@@ -209,11 +215,11 @@ audio {
   width: 50%;
 }
 
-/* Loading */
-#website {
-  visibility: hidden;
+#game-submit {
+  width: 40%;
 }
 
+/* Loading */
 #bg {
   position: fixed;
   width: 100%;
