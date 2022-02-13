@@ -24,8 +24,13 @@ There will be a contact form to allow users to provide us feedback or any querie
 - Feature 6 - Contact form with captcha, and being able to give ratings of the website experience
 - Feature 7 - Top charts for music 
 - Feature 8 - Different levels of difficulty for greater challenge
-- Feature 9 - Lottie animations for loading pages
+- Feature 9 - Lottie animations to provide animations for easy understanding of certain information
 - Feature 10 - Provide a link on every question to download Spotify on every quiz 
+- Feature 11 - 2 games for users to play with different modes
+- Feature 12 - Song randomizer for more variety of games
+- Feature 13 - Points system for more challenge
+- Feature 14 - Leaderboards for player showcases
+- Feature 15 - Hint button if user are unsure of how continue the game
 
 ### Existing Features
 - TBC
@@ -67,6 +72,8 @@ In this section, you should mention all of the languages, frameworks, libraries,
 - [Lottie](https://lottiefiles.com)
     - This project uses lottie for simple loading animation pages
 
+- [FontAwesome](https://fontawesome.com)
+    - THis project uses fonts for some buttons
 
 ## Testing
 - Tested game idea
