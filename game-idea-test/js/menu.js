@@ -27,14 +27,16 @@ $(document).ready(function () {
     });
 
     $('.start-game-btn').on('click', function() {
-
+       
        localStorage.setItem("game-choice", gameChoice);
        localStorage.setItem("genre-choice", genreChoice);
        localStorage.setItem("difficulty-choice", difficultyChoice);
+       localStorage.setItem("score", 0);
+       
        if(gameChoice != "" && genreChoice != "" && difficultyChoice != ""){
             setTimeout(function(){
                 window.location.href = "game.html";
-            },500)
+            },1000)
        }else{
             $(".prompt").css("visibility", "visible");
        };   

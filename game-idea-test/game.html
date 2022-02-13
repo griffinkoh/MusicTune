@@ -12,7 +12,7 @@
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link href="css/normalize.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/euz8sdv.css">
 
     <title>Game Idea Test</title>
 </head>
@@ -31,7 +31,7 @@
             <span style = "--i:10"></span>
         </div>
     </div>
-    <div id = "website">
+    <main id = "website">
         <div class = "game-info" id = "game-info">
             <h1 class = "game-choice-name" id = "game-choice-name"></h1>
             <p>
@@ -53,19 +53,20 @@
                 <button class = "options q1" id = "q1-opt2"></button>
                 <button class = "options q1" id = "q1-opt3"></button>
                 <button class = "options q1" id = "q1-opt4"></button>
-            </div>
-            <div class = "hint-and-qn-container" id = "hint-and-qn-container">
-                <div class = "question-button-container">
-                    <a class="btn btn-primary next-question" href="#question2" role="button">></a>
-                </div>
-                <div class = "hint" id = "q1-hint">
-                    <div class = "hint-content" id = "q1-hint-content">
-                        <p id = "title">Hint:</p>
-                        <p id = "content"></p>
+                <div class = "hint-and-qn-container" id = "hint-and-qn-container">
+                    <div class = "question-button-container">
+                        <a class="btn btn-primary next-question" href="#question2" role="button">></a>
                     </div>
-                    <button class = "hint-button" id = "q1-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                    <div class = "hint" id = "q1-hint">
+                        <button class = "hint-button" id = "q1-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                    </div>
+                </div>
+                <div class = "hint-content" id = "q1-hint-content">
+                    <p id = "title">Hint:</p>
+                    <p id = "content"></p>
                 </div>
             </div>
+           
         </div>
 
         <a id = "question2"></a>
@@ -80,48 +81,51 @@
                 <button class = "options q2" id = "q2-opt2"></button>
                 <button class = "options q2" id = "q2-opt3"></button>
                 <button class = "options q2" id = "q2-opt4"></button>
-            </div>
-            <div class = "hint-and-qn-container" id = "hint-and-qn-container">
-                <div class = "question-button-container">
-                    <a class="btn btn-primary previous-question" href="#question1" role="button">></a>
-                    <a class="btn btn-primary next-question" href="#question3" role="button">></a>
-                </div>
-                <div class = "hint" id = "q2-hint">
-                    <div class = "hint-content" id = "q2-hint-content">
-                        <p id = "title">Hint:</p>
-                        <p id = "content"></p>
+                <div class = "hint-and-qn-container" id = "hint-and-qn-container">
+                    <div class = "question-button-container">
+                        <a class="btn btn-primary previous-question" href="#question1" role="button">></a>
+                        <a class="btn btn-primary next-question" href="#question3" role="button">></a>
                     </div>
-                    <button class = "hint-button" id = "q2-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                    <div class = "hint" id = "q2-hint">
+                        <button class = "hint-button" id = "q2-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                    </div>
+                </div>
+                <div class = "hint-content" id = "q2-hint-content">
+                    <p id = "title">Hint:</p>
+                    <p id = "content"></p>
                 </div>
             </div>
         </div>
-        <a id = "question3"></a>
-        <div class = "master-question-container q3">
-            <div class = "question-container q3" id = "q3"> 
-                <p class = "question q3" id = "q3-question"></p>
-                <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
-                <audio controls id = "q3-music"
-                    src = "" type = "audio/mp3">
-                </audio>
-                <button class = "options q3" id = "q3-opt1"></button>
-                <button class = "options q3" id = "q3-opt2"></button>
-                <button class = "options q3" id = "q3-opt3"></button>
-                <button class = "options q3" id = "q3-opt4"></button>
-            </div>
-            <div class = "hint-and-qn-container" id = "hint-and-qn-container">
-                <div class = "question-button-container">
-                    <a class="btn btn-primary previous-question" href="#question2" role="button">></a>
-                </div>
-                <div class = "hint" id = "q3-hint">
+        <div id = "last-section">
+            <a id = "question3"></a>
+            <div class = "master-question-container q3">
+                <div class = "question-container q3" id = "q3"> 
+                    <p class = "question q3" id = "q3-question"></p>
+                    <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2">
+                    <audio controls id = "q3-music"
+                        src = "" type = "audio/mp3">
+                    </audio>
+                    <button class = "options q3" id = "q3-opt1"></button>
+                    <button class = "options q3" id = "q3-opt2"></button>
+                    <button class = "options q3" id = "q3-opt3"></button>
+                    <button class = "options q3" id = "q3-opt4"></button>
+                    <div class = "hint-and-qn-container" id = "hint-and-qn-container">
+                        <div class = "question-button-container">
+                            <a class="btn btn-primary previous-question" href="#question2" role="button">></a>
+                        </div>
+                        <div class = "hint" id = "q3-hint">
+                            <button class = "hint-button" id = "q3-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                        </div>
+                    </div>
                     <div class = "hint-content" id = "q3-hint-content">
                         <p id = "title">Hint:</p>
                         <p id = "content"></p>
                     </div>
-                    <button class = "hint-button" id = "q3-hint-button"><img src = "assets/photos/hint.jpg"></button>
                 </div>
             </div>
+            <button type="submit" class="btn btn-primary" id = "game-submit">Calculate Score</button>
         </div>
-    </div>
+    </main>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" 

@@ -362,7 +362,9 @@ $(document).ready(function () {
                 }
 
                 $(".hint-content p#content").html(questionList[i].hint);
-        }
+            }
+            $('#bg').hide();
+            $('#website').show(); 
         });
         
     }
@@ -374,7 +376,7 @@ $(document).ready(function () {
         let rockListClone = JSON.parse(JSON.stringify(rockList));
         let edListClone = JSON.parse(JSON.stringify(edList));
 
-        while(questionList.length != 4) {
+        while(questionList.length != 3) {
             var random = Math.floor(Math.random() * dataList.length);
             
             if(genre == "Pop"){
@@ -394,23 +396,31 @@ $(document).ready(function () {
         console.log(questionList);
     }
 
+    // Player's option
+    let q1SelectedOption = "";
+    let q2SelectedOption = "";
+    let q3SelectedOption = "";  
+
     $('.options.q1').on('click', function() {
         $(".options.q1").css("background-color", "white");
         $(".options.q1").css("box-shadow", "2px 2px #f8f8f8");
         $("#" + this.id).css("background-color", "#b8f0c5");
         $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
+        q1SelectedOption = this.id;
     });
     $('.options.q2').on('click', function() {
         $(".options.q2").css("background-color", "white");
         $(".options.q2").css("box-shadow", "2px 2px #f8f8f8");
         $("#" + this.id).css("background-color", "#b8f0c5");
         $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
+        q2SelectedOption = this.id;
     });
     $('.options.q3').on('click', function() {
         $(".options.q3").css("background-color", "white");
         $(".options.q3").css("box-shadow", "2px 2px #f8f8f8");
         $("#" + this.id).css("background-color", "#b8f0c5");
         $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
+        q3SelectedOption = this.id;
     });
 
     var click = 0;
@@ -418,10 +428,10 @@ $(document).ready(function () {
         var id = this.id.slice(0,3);
         id = id.concat("hint-content")
         if(click == 0){
-            $("#" + id).css("visibility", "visible");
+            $("#" + id).show();
             click = 1;
         }else if(click == 1){
-            $("#" + id).css("visibility", "hidden");
+            $("#" + id).hide();
             click = 0;
         }
         
@@ -439,28 +449,12 @@ $(document).ready(function () {
             }
         }
     })
-
-    //Loading
-    function timer(){
-        var timer;
-        timer = setTimeout(showPage, 5500);
-        $('#loader').delay(5000).fadeOut(500);
-        $('#bg').delay(5000).fadeOut(500);
-    }
-
-    function showPage(){ 
-        // must be visibility not display to 
-        //prevent game from only loading partially when animation end
-        $('#website').css("visibility","visible");      
-    }
-
-    timer();
     
     // Format data from local storage and add to relevant parts
     let gameChoice = localStorage.getItem("game-choice");
     let genreChoice = localStorage.getItem("genre-choice");
     let difficultyChoice = localStorage.getItem("difficulty-choice")
-
+    
     let gameArray = gameChoice.split('-');
     gameChoice = "";
     for (let i = 0; i < gameArray.length; i++) {
@@ -484,6 +478,29 @@ $(document).ready(function () {
     $("#genre-choice-name").text(genreChoice);
     
 
+    /*Calculate Score*/
+    $("#game-submit").on("click", function(e){
+        e.preventDefault()
+        let totalScore = 0;
+        const selectedOptions = [q1SelectedOption, q2SelectedOption, q3SelectedOption];
+        for(let i = 0; i < 3; i++){
+            var option = questionList[i][selectedOptions[i].slice(-4)];
+            var correctOption = questionList[i].answer;
+            if(option == correctOption){
+                totalScore += 1;
+            }
+        }
+        localStorage.setItem("score", totalScore);
+
+        setTimeout(function(){
+            window.location.href = "results.html";
+        },500)
+        
+    });
+    
     //getLink('all', 0, songList);
+    $('#website').hide();
+    $(".hint-content").hide();
     getQuestions(genreChoice, dataList, popList, rockList, edList);
+
 });
