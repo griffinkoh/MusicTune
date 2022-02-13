@@ -69,8 +69,11 @@ In this section, you should mention all of the languages, frameworks, libraries,
 
 
 ## Testing
--TBC
-
+- Tested game idea
+- Tested Spotify API to retrieve data of songs needed
+- Tested Spotfiy Charts API to retrieve top charts of songs
+- Tested RestDB to store data required for the game 
+- Tested the use of local storage to store player's game choice and modify the game according to player's selections.
 
 ## Credits
 - Footer
