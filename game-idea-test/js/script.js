@@ -360,7 +360,7 @@ $(document).ready(function () {
                     option = option.concat("opt", o);
                     $(id).html(questionList[i][option]);
                 }
-
+                
                 $(".hint-content p#content").html(questionList[i].hint);
             }
             $('#bg').hide();
@@ -427,10 +427,13 @@ $(document).ready(function () {
     $(".hint-button").on('click', function() {
         var id = this.id.slice(0,3);
         id = id.concat("hint-content")
+        var questionId = this.id.slice(0,2);
         if(click == 0){
+            $("#" + questionId).hide();
             $("#" + id).show();
             click = 1;
         }else if(click == 1){
+            $("#" + questionId).show();
             $("#" + id).hide();
             click = 0;
         }
