@@ -32,6 +32,11 @@
         </div>
     </div>
     <main id = "website">
+        <div class = "countdown-container" id = "countdown-container">
+            <div class = "countdown" id = "countdown">
+                <p>Time left: </p>
+            </div>
+        </div>
         <div class = "game-info" id = "game-info">
             <h1 class = "game-choice-name" id = "game-choice-name"></h1>
             <p>
@@ -39,7 +44,15 @@
                 <span class = "gap" id = "gap">  ·  </span>
                 <span class = "genre-choice-name" id = "genre-choice-name"></span>
             </p>
+            
+            <div class = "instructions" id = "game-instructions">
+                <p>Click on the animation to play audio.</p>
+                <p>Click on the up and down buttons to navigate through the game</p>
+                <p>Click on the hint button for hints</p>
+            </div>
+
             <a class="btn btn-primary" href = "#question1" role="button">Start Game</a>
+           
         </div>
         <a class = "question-anchor" id = "question1"></a>
         <div class = "master-question-container q1">
@@ -49,30 +62,31 @@
                     src = "" type = "audio/mp3">
                 </audio>
                 <div class = "audio-container" onmouseleave="$('#audio1').css('visibility', 'hidden')">
-                    <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2" onmouseover="$('#audio1').css('visibility', 'visible')" 
-                    class = "cover" id = "cover1">
+                    <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_euaveaxu.json"  background="transparent"  
+                    speed="1"  style="width: 30vh; height: 30vh;"  loop  autoplay onmouseover="$('#audio1').css('visibility', 'visible')" class = "cover" id = "cover1"></lottie-player>
                     <img src = "assets/photos/play-button.png" onclick="$('#q1-music').trigger('play')" class = "audio" id = "audio1">
                 </div>
                 <button class = "options q1" id = "q1-opt1"></button>
                 <button class = "options q1" id = "q1-opt2"></button>
                 <button class = "options q1" id = "q1-opt3"></button>
                 <button class = "options q1" id = "q1-opt4"></button>
+                <div class = "master-hint-and-qn-container" id = "master-hint-and-qn-container">
+                    <div class = "hint-and-qn-container" id = "hint-and-qn-container">
+                        <div class = "question-button-container">
+                            <a class="btn btn-primary next-question" href="#question2" role="button">></a>
+                        </div>
+                        <div class = "hint" id = "q1-hint">
+                            <button class = "hint-button" id = "q1-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class = "master-hint-and-qn-container" id = "master-hint-and-qn-container">
-                <div class = "hint-content" id = "q1-hint-content">
-                    <div>
-                        <p id = "title">Hint:</p>
-                        <p id = "content"></p>
-                    </div>
+            <div class = "hint-content" id = "q1-hint-content">
+                <div>
+                    <p id = "title">Hint:</p>
+                    <p id = "content"></p>
                 </div>
-                <div class = "hint-and-qn-container" id = "hint-and-qn-container">
-                    <div class = "question-button-container">
-                        <a class="btn btn-primary next-question" href="#question2" role="button">></a>
-                    </div>
-                    <div class = "hint" id = "q1-hint">
-                        <button class = "hint-button" id = "q1-hint-button"><img src = "assets/photos/hint.jpg"></button>
-                    </div>
-                </div>
+                <p id = "note">Click anywhere to close hint</p>
             </div>
         </div>
 
@@ -84,60 +98,54 @@
                     src = "" type = "audio/mp3">
                 </audio>
                 <div class = "audio-container" onmouseleave="$('#audio2').css('visibility', 'hidden')">
-                    <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2" onmouseover="$('#audio2').css('visibility', 'visible')" 
-                    class = "cover" id = "cover2">
+                    <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_euaveaxu.json"  background="transparent"  
+                    speed="1"  style="width: 30vh; height: 30vh;"  loop  autoplay onmouseover="$('#audio2').css('visibility', 'visible')" class = "cover" id = "cover2"></lottie-player>
                     <img src = "assets/photos/play-button.png" onclick="$('#q2-music').trigger('play')" class = "audio" id = "audio2">
                 </div>
                 <button class = "options q2" id = "q2-opt1"></button>
                 <button class = "options q2" id = "q2-opt2"></button>
                 <button class = "options q2" id = "q2-opt3"></button>
                 <button class = "options q2" id = "q2-opt4"></button>
-            </div>
-            <div class = "master-hint-and-qn-container" id = "master-hint-and-qn-container">
-                <div class = "hint-content" id = "q2-hint-content">
-                    <div>
-                        <p id = "title">Hint:</p>
-                        <p id = "content"></p>
-                    </div>
-                </div>
-                <div class = "hint-and-qn-container" id = "hint-and-qn-container">
-                    <div class = "question-button-container">
-                        <a class="btn btn-primary next-question" href="#question3" role="button">></a>
-                        <a class="btn btn-primary previous-question" href="#question1" role="button">></a>
-                    </div>
-                    <div class = "hint" id = "q2-hint">
-                        <button class = "hint-button" id = "q2-hint-button"><img src = "assets/photos/hint.jpg"></button>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id = "last-section">
-            <a class = "question-anchor" id = "question3"></a>
-            <div class = "master-question-container q3">
-                <div class = "question-container q3" id = "q3"> 
-                    <p class = "question q3" id = "q3-question"></p>
-                    <audio id = "q3-music"
-                        src = "" type = "audio/mp3">
-                    </audio> 
-                    <div class = "audio-container" onmouseleave="$('#audio3').css('visibility', 'hidden')">
-                        <img src = "https://i.scdn.co/image/ab67616d0000b273ef24c3fdbf856340d55cfeb2" onmouseover="$('#audio3').css('visibility', 'visible')" 
-                        class = "cover" id = "cover3">
-                        <img src = "assets/photos/play-button.png" onclick="$('#q3-music').trigger('play')" class = "audio" id = "audio3">
-                    </div>
-                    <button class = "options q3" id = "q3-opt1"></button>
-                    <button class = "options q3" id = "q3-opt2"></button>
-                    <button class = "options q3" id = "q3-opt3"></button>
-                    <button class = "options q3" id = "q3-opt4"></button>
-                </div>
                 <div class = "master-hint-and-qn-container" id = "master-hint-and-qn-container">
-                    <div class = "hint-content" id = "q3-hint-content">
-                        <div>
-                            <p id = "title">Hint:</p>
-                            <p id = "content"></p>
-                        </div>
-                    </div>
                     <div class = "hint-and-qn-container" id = "hint-and-qn-container">
                         <div class = "question-button-container">
+                            <a class="btn btn-primary next-question" href="#question3" role="button">></a>
+                            <a class="btn btn-primary previous-question" href="#question1" role="button">></a>
+                        </div>
+                        <div class = "hint" id = "q2-hint">
+                            <button class = "hint-button" id = "q2-hint-button"><img src = "assets/photos/hint.jpg"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class = "hint-content" id = "q2-hint-content">
+                <div>
+                    <p id = "title">Hint:</p>
+                    <p id = "content"></p>
+                </div>
+                <p id = "note">Click anywhere to close hint</p>
+            </div>
+        </div>
+        <a class = "question-anchor" id = "question3"></a>
+        <div class = "master-question-container q3">
+            <div class = "question-container q3" id = "q3"> 
+                <p class = "question q3" id = "q3-question"></p>
+                <audio id = "q3-music"
+                    src = "" type = "audio/mp3">
+                </audio> 
+                <div class = "audio-container" onmouseleave="$('#audio3').css('visibility', 'hidden')">
+                    <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_euaveaxu.json"  background="transparent"  
+                    speed="1"  style="width: 30vh; height: 30vh;"  loop  autoplay onmouseover="$('#audio3').css('visibility', 'visible')" class = "cover" id = "cover3"></lottie-player>
+                    <img src = "assets/photos/play-button.png" onclick="$('#q3-music').trigger('play')" class = "audio" id = "audio3">
+                </div>
+                <button class = "options q3" id = "q3-opt1"></button>
+                <button class = "options q3" id = "q3-opt2"></button>
+                <button class = "options q3" id = "q3-opt3"></button>
+                <button class = "options q3" id = "q3-opt4"></button>
+                <div class = "master-hint-and-qn-container" id = "master-hint-and-qn-container">
+                    <div class = "hint-and-qn-container" id = "hint-and-qn-container">
+                        <div class = "question-button-container">
+                            <a class="btn btn-primary next-question" href="#game-submit" role="button">></a>
                             <a class="btn btn-primary previous-question" href="#question2" role="button">></a>
                         </div>
                         <div class = "hint" id = "q3-hint">
@@ -146,7 +154,20 @@
                     </div>
                 </div>
             </div>
-            <button type="submit" class="btn btn-primary" id = "game-submit">Calculate Score</button>
+            <div class = "hint-content" id = "q3-hint-content">
+                <div>
+                    <p id = "title">Hint:</p>
+                    <p id = "content"></p>
+                </div>
+                <p id = "note">Click anywhere to close hint</p>
+            </div>
+        </div>
+        
+        <div id = "game-submit">
+            <button type="submit" class="btn btn-primary" id = "game-submit-btn">Calculate Score</button>
+            <div class = "question-button-container">
+                <a class="btn btn-primary previous-question" href="#question3" role="button">Back to questions</a>
+            </div>
         </div>
     </main>
     
