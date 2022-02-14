@@ -303,6 +303,65 @@ label{
   display: inline-block;
 }
 
+.form-container{
+  display: flex;
+  justify-content: center;
+  padding-top: 10%;
+  padding-bottom: 10%;
+}
+
+.contact-form{
+  padding: 5%;
+  width: 70%;
+  box-shadow: 0 6px 13px 1px #72727233;
+}
+
+.form-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 30px;
+}
+
+.form-floating{
+  padding-bottom: 5%;
+}
+
+.rating{
+  display: flex;
+  width: 100%;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  padding-bottom: 5%;
+}
+.rating input{
+  display: none;
+}
+
+.rating label{
+  display: block;
+  cursor: pointer;
+  margin-right: 32px;
+  color: rgba(248, 220, 42, 0.8);
+}
+
+.rating label:before{
+  content: '\f005';
+  font-family: "Font Awesome 5 Free";
+  position: relative;
+  font-size: 30px;
+  display: block;
+}
+
+.rating label:hover,
+.rating label:hover ~ label,
+.rating input:checked ~ label
+{
+  font-weight: 900; 
+  content: '\f005';
+  text-shadow: 0 2px 5px rgba(252, 227, 67, 0.8);
+}
+
 @media screen and (max-width: 768px){
   .checkbtn{
     display: block;
