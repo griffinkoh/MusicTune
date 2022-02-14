@@ -70,8 +70,99 @@ $(document).ready(function () {
             "title": "My Life",
             "genre": "Rock",
             "id": "6xSIsFET1hxpaYFQuHux4P"
+        },
+        {
+            "title": "Bad Habits",
+            "genre": "Electronic/Dance",
+            "id": "12N23tQKmfGcEO0z8ObwtM"
+        },
+        {
+            "title": "Lose Control",
+            "genre": "Electronic/Dance",
+            "id": "7CHi4DtfK4heMlQaudCuHK"
+        },
+        {
+            "title": "Down",
+            "genre": "Electronic/Dance",
+            "id": "6nQZG4G0vIrQWaCGbqHCQn"
+        },
+        {
+            "title": "On My Way",
+            "genre": "Electronic/Dance",
+            "id": "3BomnHfqKZCdPJC9bkGBjE"
+        },
+        {
+            "title": "Takeaway",
+            "genre": "Electronic/Dance",
+            "id": "3g0mEQx3NTanacLseoP0Gw"
+        },
+        {
+            "title": "Lily",
+            "genre": "Electronic/Dance",
+            "id": "0lks2Kt9veMOFEAPN0fsqN"
+        },
+        {
+            "title": "Counting Stars",
+            "genre": "Pop",
+            "id": "1fh2TfUOtOoXEE8qQynYEC"
+        },
+        {
+            "title": "Bite Me",
+            "genre": "Pop",
+            "id": "2JuvYSGPsB3iEA9jdRT8Ey"
+        },
+        {
+            "title": "See You Again",
+            "genre": "Pop",
+            "id": "2JzZzZUQj3Qff7wapcbKjc"
+        },
+        {
+            "title": "Marvin Gaye",
+            "genre": "Pop",
+            "id": "3rKYiySCDMUKTw5kGVVhaa"
+        },
+        {
+            "title": "Attention",
+            "genre": "Pop",
+            "id": "5cF0dROlMOK5uNZtivgu50"
+        },
+        {
+            "title": "changes",
+            "genre": "Pop",
+            "id": "7AFASza1mXqntmGtbxXprO"
+        },
+        {
+            "title": "Demons",
+            "genre": "Rock",
+            "id": "5qaEfEh1AtSdrdrByCP7qR"
+        },
+        {
+            "title": "In the End",
+            "genre": "Rock",
+            "id": "60a0Rd6pjrkxjPbaKzXjfq"
+        },
+        {
+            "title": "Wrecked",
+            "genre": "Rock",
+            "id": "2d1MywHy6FwKdzxFuSJnwl"
+        },
+        {
+            "title": "Love It When You Hate Me",
+            "genre": "Rock",
+            "id": "6h5bPpjS8HunDFWGY03LXl"
+        },
+        {
+            "title": "Don't Let Me Down - Rock Version",
+            "genre": "Rock",
+            "id": "3n5N8BG3DF7IDHPUUz6Y9x"
+        },
+        {
+            "title": "Bite Me",
+            "genre": "Rock",
+            "id": "2JuvYSGPsB3iEA9jdRT8Ey"
         }
-    ]; // id, title and genre of songs to be use, id to be use to search for more data of songs using spotify api
+        
+    ]; // id, title (exclude feat.) and genre of songs to be use, id to be use to search for more data of songs using spotify api
 
     let titleList = [];
     let linkList = [];
@@ -396,6 +487,59 @@ $(document).ready(function () {
         console.log(questionList);
     }
 
+
+    function calculateScore(){
+        let totalScore = 0;
+        const selectedOptions = [q1SelectedOption, q2SelectedOption, q3SelectedOption];
+        for(let i = 0; i < 3; i++){
+            var option = questionList[i][selectedOptions[i].slice(-4)];
+            var correctOption = questionList[i].answer;
+            if(option == correctOption){
+                totalScore += 1;
+            }
+        }
+        localStorage.setItem("score", totalScore);
+    }
+    
+    function countdown(seconds){
+        var mins = Math.floor(seconds/60);
+        var s = seconds - (mins * 60); 
+        var timer = "";
+        if(s.toString().length == 1){
+            timer = timer.concat("0",mins, " : 0", s);
+        }
+        else{
+            timer = timer.concat("0",mins, " : ", s);
+        }
+
+        var timeLeft = "Time left: ";
+        timeLeft = timeLeft.concat(timer);
+        $("#countdown p").text(timeLeft);
+        
+        if(s == 0){
+            s = 59;
+        }
+
+        if(seconds > 0){
+            seconds -= 1;
+            setTimeout(function(){
+                console.log(timer);
+                countdown(seconds);
+            },1000)
+        }
+
+        if(seconds == 0){
+            calculateScore();
+            setTimeout(function(){
+                window.location.href = "results.html";
+            },500)
+        }
+        
+    }
+
+
+
+
     // Player's option
     let q1SelectedOption = "";
     let q2SelectedOption = "";
@@ -440,6 +584,13 @@ $(document).ready(function () {
         
     })
 
+    $(".hint-content").on('click', function() {
+        var id = this.id.slice(0,3);
+        var questionId = this.id.slice(0,2);
+        $("#" + this.id).hide();
+        $("#" + questionId).show();
+    })
+
     $('audio').on('play', function(){
         const selectedId = this.id; 
 
@@ -482,18 +633,9 @@ $(document).ready(function () {
     
 
     /*Calculate Score*/
-    $("#game-submit").on("click", function(e){
+    $("#game-submit-btn").on("click", function(e){
         e.preventDefault()
-        let totalScore = 0;
-        const selectedOptions = [q1SelectedOption, q2SelectedOption, q3SelectedOption];
-        for(let i = 0; i < 3; i++){
-            var option = questionList[i][selectedOptions[i].slice(-4)];
-            var correctOption = questionList[i].answer;
-            if(option == correctOption){
-                totalScore += 1;
-            }
-        }
-        localStorage.setItem("score", totalScore);
+        calculateScore();
 
         setTimeout(function(){
             window.location.href = "results.html";
@@ -506,4 +648,12 @@ $(document).ready(function () {
     $(".hint-content").hide();
     getQuestions(genreChoice, dataList, popList, rockList, edList);
 
+    if(difficultyChoice == "Easy"){
+        countdown(180);
+    }else if(difficultyChoice == "Medium"){
+        countdown(120);
+    }else{
+        countdown(60);
+    }   
+    
 });
