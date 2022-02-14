@@ -4,23 +4,18 @@ body {
   overflow-x: hidden;
 }
 
-main {
-  text-align: center;
+body#game-page {
+  overflow-y: hidden;
 }
 
-.menu,
-.master-question-container {
+.menu {
   width: 100%;
   height: 100vh;
   display: flex;
   justify-content: center;
   align-content: center;
   padding-bottom: 10vh;
-  margin-bottom: 10vh;
-}
-
-#last-section {
-  height: 100vh;
+  margin-top: 10vh;
 }
 
 .title {
@@ -32,9 +27,6 @@ main {
 .menu-container > * {
   margin-top: 2rem;
   text-align: center;
-}
-
-.menu-container > * {
   width: 100%;
 }
 
@@ -44,8 +36,7 @@ main {
   font-size: 24px;
 }
 
-.menu-container,
-.question-container {
+.menu-container {
   width: 80vw;
   height: 100%;
   padding-top: 5vh;
@@ -54,15 +45,6 @@ main {
   flex-direction: column;
   align-content: space-around;
   justify-content: space-around;
-  position: relative;
-}
-
-.question-container {
-  margin-left: 20vw;
-}
-
-.question-container > * {
-  width: 60vw;
 }
 
 .choose-game > button#guess-song {
@@ -116,6 +98,71 @@ main {
   visibility: hidden;
 }
 
+/*Game page first section*/
+
+.game-choice-name {
+  margin-top: 0;
+}
+
+.game-info {
+  min-height: 100vh;
+  height: 100%;
+  width: 100%;
+  padding-bottom: 2vh;
+  margin-bottom: 3vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.game-info > a {
+  width: 50%;
+}
+
+.instructions {
+  width: 50%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  line-height: normal;
+  color: #212529;
+  background-color: #f8f9fa;
+}
+
+/*Countdown*/
+.countdown {
+  width: 10vw;
+  height: 2.5rem;
+  position: fixed;
+  background-color: white;
+  box-shadow: 0px 8px 24px rgba(149, 157, 165, 0.2);
+  margin: 5vh 5vw;
+  text-align: center;
+  padding-top: 0.5rem;
+  border-radius: 10px;
+}
+
+.master-question-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5vh;
+}
+
+.question-container {
+  position: relative;
+  top: -5vh;
+  height: 75vh;
+  width: 60vw;
+}
+
 .question {
   font-size: 2rem;
   font-family: franklin-gothic-urw, sans-serif;
@@ -123,18 +170,46 @@ main {
   text-align: center;
 }
 
+.question-button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  width: 4.5rem;
+  height: 2rem;
+}
+
+.question-button-container > * {
+  margin-left: 2px;
+  padding: 0;
+  width: 2rem;
+  height: 2rem;
+  padding-top: 0.1rem;
+}
+
+.next-question {
+  transform: rotate(90deg);
+}
+
+.previous-question {
+  transform: rotate(-90deg);
+}
+
 .audio-container {
   position: relative;
+  height: 30vh;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.audio-container > * {
   height: 30vh;
   width: 30vh;
   display: flex;
   flex-direction: row;
   align-self: center;
-}
-
-.audio-container > img {
-  height: 30vh;
-  width: 30vh;
 }
 
 .audio {
@@ -147,30 +222,18 @@ main {
   cursor: pointer;
 }
 
-.master-hint-and-qn-container {
-  align-self: flex-end;
-  position: relative;
-  top: -5vh;
-  width: 100vw;
-  height: 2rem;
-  display: flex;
-  flex-direction: row;
-  z-index: 2;
-  padding: 10px;
-}
-
 .hint-and-qn-container {
   display: flex;
   flex-direction: row;
-  justify-content: flex-end;
+  width: 8rem;
+  height: 2rem;
   position: relative;
-  z-index: 3;
+  left: 60vw;
 }
 
 .hint {
-  position: relative;
-  bottom: 5px;
-  padding-left: 5px;
+  width: 2rem;
+  height: 2rem;
 }
 
 .hint-button {
@@ -181,79 +244,82 @@ main {
 }
 
 .hint-button > img {
-  width: 3rem;
-  height: 3rem;
+  width: 2rem;
+  height: 2rem;
   border-radius: 50%;
 }
 
 .hint-content {
-  width: 100vw;
-  height: 100vh;
-  background: rgba(255, 255, 255, 0.3);
-  backdrop-filter: blur(20px);
+  min-width: 100vw;
+  min-height: 100vh;
+  background-color: rgba(255, 249, 249, 0.1);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
   z-index: 2;
-  margin-top: -80vh;
-  margin-right: -10vw;
 }
 
 .hint-content > div {
-  height: 70vh;
-  width: 50vw;
-  margin: 0;
-  padding: 0;
-  background-color: black;
-  color: white;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
+  height: 50vh;
+  width: 50vh;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 0 0 100vw rgba(243, 243, 243, 0.4);
+  border-radius: 10px;
   position: relative;
-  top: 10vh;
-  left: 25vw;
+  top: 20vh;
 }
 
-.hint-content > div > p#title {
-  font-family: franklin-gothic-urw, sans-serif;
-  font-weight: 700;
-  font-size: 3rem;
-}
-
-.hint-content > div > p#content {
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 1.5rem;
-}
-
-.next-question {
-  transform: rotate(90deg);
-}
-
-.previous-question {
-  transform: rotate(-90deg);
-}
-
-.game-choice-name {
-  margin-top: 0;
-}
-
-.game-info {
-  min-height: 100vh;
-  height: 100%;
+.hint-content > div > * {
   width: 100%;
-  padding-bottom: 2vh;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  padding-top: 5vh;
 }
 
-.game-info > a {
-  margin-left: 25%;
-  width: 50%;
+p#note {
+  font-size: 10px;
+  color: red;
+  position: relative;
+  z-index: 3;
+  top: 10vh;
 }
 
 #game-submit {
-  width: 40%;
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+#game-submit-btn {
+  width: 10rem;
+  height: 3rem;
+  margin-right: 10px;
+}
+
+#game-submit > .question-button-container,
+#game-submit > .question-button-container > .previous-question {
+  width: 10rem;
+  height: 3rem;
+  transform: rotate(0deg);
+}
+
+#game-submit > .question-button-container > .previous-question {
+  padding-top: 0.7rem;
+}
+
+#results-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40vh;
 }
 
 /* Loading */
