@@ -73,7 +73,7 @@ In this section, you should mention all of the languages, frameworks, libraries,
     - This project uses lottie for simple loading animation pages
 
 - [FontAwesome](https://fontawesome.com)
-    - THis project uses fonts for some buttons
+    - This project uses fonts for some buttons
 
 ## Testing
 - Tested game idea
@@ -91,6 +91,70 @@ In this section, you should mention all of the languages, frameworks, libraries,
   - Twitter logo (https://www.iconfinder.com/iconsets/social-media-rounded-corners)
   - Facebook logo (https://www.iconfinder.com/iconsets/social-media-rounded-corners)
   
+- Game
+  - Hint for hard mode
+    -Electronic/Dance
+      - Faded (https://stock.adobe.com/sg/search?k=fade+away&search_type=recentsearch&asset_id=335242603)
+    
+      - Play (https://stock.adobe.com/sg/contributor/202811106/oksana-kuzmina?load_type=author&prev_url=detail&asset_id=76035644)
+
+      - Bad Habits - MEDUZA Remix (https://stock.adobe.com/sk/search?creator_id=202134576&filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bis_editorial%5D=all&filters%5Bfetch_excluded_assets%5D=1&filters%5Bcontent_type%3Aimage%5D=1&order=relevance&safe_search=1&k=bad+habit&search_page=1&search_type=usertyped&acp=&aco=bad+habit&get_facets=0&asset_id=253086661)
+
+      - Lose Control (https://stock.adobe.com/sg/search?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bcontent_type%3Aimage%5D=1&order=relevance&safe_search=1&k=puppet+string&limit=100&search_page=1&search_type=usertyped&acp=&aco=puppet+string&get_facets=0&asset_id=410581457)
+
+      - Down (https://stock.adobe.com/sk/search?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bcontent_type%3Aimage%5D=1&order=relevance&safe_search=1&k=control+loss&limit=100&search_page=1&search_type=usertyped&acp=&aco=control+loss&get_facets=0&asset_id=466392082)
+
+      - On My Way (https://stock.adobe.com/sg/search?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bcontent_type%3Aimage%5D=1&order=relevance&safe_search=1&k=puppet+string&limit=100&search_page=1&search_type=usertyped&acp=&aco=puppet+string&get_facets=0&asset_id=410581457)
+    
+      - Takeaway (https://stock.adobe.com/sg/search?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=takeaway&order=relevance&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=takeaway&get_facets=0&asset_id=308463311)
+
+      - Lily (https://stock.adobe.com/sg/search/images?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&filters%5Bfree_collection%5D=0&filters%5Bcontent_type%3Aimage%5D=1&k=lily+flower&order=relevance&price%5B%24%5D=1&safe_search=1&native_visual_search=620b378452d08&similar_content_id=&model_id=&serie_id=&find_similar_by=all&search_page=1&search_type=visual-search-browse&get_facets=0&asset_id=425716349)
+
+      - Darkside (https://stock.adobe.com/sk/search?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=moon+dark+side&order=relevance&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=moon+dark+side&get_facets=0)
+    
+      - Alone (https://stock.adobe.com/sg/search?creator_id=201376482&filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bis_editorial%5D=all&filters%5Bfetch_excluded_assets%5D=1&filters%5Bcontent_type%3Aimage%5D=1&native_visual_search=620b289e43908&order=relevance&safe_search=1&k=alone&search_page=1&search_type=usertyped&acp=&aco=alone&get_facets=0&asset_id=164078089)
+
+    - Pop
+      - Freedom! '90 (https://stock.adobe.com/sg/search?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=statue+of+liberty&order=relevance&safe_search=1&search_page=1&search_type=autosuggest&acp=1&aco=statue+of+li&get_facets=0&asset_id=125868270)
+
+      - La Da Dee (https://i.scdn.co/image/ab67616d0000b273095d94a0dde45671c5bdfb45)
+
+      - Snowman (https://stock.adobe.com/search?k=snowman&asset_id=297205900)
+
+      - STAY (with Justin Bieber) (https://i.scdn.co/image/ab67616d0000b2738e6551a2944764bc8e33a960)
+
+      - Happier Than Ever (https://stock.adobe.com/search?filters%5Bcontent_type%3Aphoto%5D=0&filters%5Bcontent_type%3Aillustration%5D=0&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&filters%5Bfree_collection%5D=0&filters%5Bcontent_type%3Aimage%5D=1&k=smile&order=relevance&safe_search=1&limit=100&search_type=usertyped&search_page=1&acp=&aco=smile&get_facets=1&asset_id=211100111)
+
+      - Maps (https://stock.adobe.com/search?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=maps&order=relevance&safe_search=1&limit=100&search_type=usertyped&search_page=1&acp=&aco=maps&get_facets=1&asset_id=265425493)
+
+      - How A Heart Unbreak (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=break&order=relevance&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=break&get_facets=1&asset_id=462159678)
+
+      - Love Myself (https://stock.adobe.com/search?creator_id=208361269&filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=1&filters%5Bcontent_type%3Atemplate%5D=1&filters%5Bcontent_type%3A3d%5D=1&filters%5Bis_editorial%5D=all&filters%5Bfetch_excluded_assets%5D=1&filters%5Bcontent_type%3Aimage%5D=1&order=relevance&safe_search=1&k=self&search_page=1&search_type=usertyped&acp=&aco=self&get_facets=0&asset_id=422114018)
+
+      - Unstoppable (https://stock.adobe.com/search?filters%5Bcontent_type%3Aphoto%5D=0&filters%5Bcontent_type%3Aillustration%5D=0&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&filters%5Bfree_collection%5D=0&filters%5Bcontent_type%3Aimage%5D=1&k=unstoppable&order=relevance&safe_search=1&search_type=filter-select&get_facets=1&asset_id=141252877)
+
+      - Cheap Thrills (https://stock.adobe.com/search?filters%5Bcontent_type%3Aphoto%5D=0&filters%5Bcontent_type%3Aillustration%5D=0&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aimage%5D=1&k=cash+&order=relevance&safe_search=1&search_type=filter-select&get_facets=1&asset_id=311318926)
+
+    - Hip Hop/Rap
+      - Venom - Music From The Motion Picture (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&k=venom&order=relevance&safe_search=1&limit=100&search_page=1&search_type=filter-select&acp=&aco=venom&get_facets=1&asset_id=203272541)
+
+      - Face Off (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=compete&order=relevance&price%5B%24%5D=1&safe_search=1&limit=100&search_type=usertyped&search_page=1&acp=&aco=compete&get_facets=1&asset_id=408968134)
+
+      - Ultimate (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&filters%5Bfree_collection%5D=0&k=ultimate&order=relevance&safe_search=1&limit=100&search_page=1&search_type=remove-breadcrumb&acp=&aco=ultimate&get_facets=0&asset_id=248134575)
+
+      - INDUSTRY BABY (feat. Jack Harlow) (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&filters%5Bfree_collection%5D=0&filters%5Bcontent_type%3Aimage%5D=1&k=baby&order=relevance&price%5B%24%5D=1&safe_search=1&limit=100&search_type=filter-select&search_page=1&get_facets=1&asset_id=261865802)
+  
+      - RAPSTAR (https://stock.adobe.com/search?k=starry+sky&safe_search=1&filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Aimage%5D=1&filters%5Bcontent_type%3Aphoto%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&order=relevance&limit=100&search_type=usertyped&search_page=1&acp=&aco=starry+sky&get_facets=0&asset_id=335002255)
+      
+      - XO Tour Llif3 (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Aphoto%5D=0&filters%5Bcontent_type%3Aillustration%5D=0&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&k=tour+guide&order=relevance&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=tour+guide&get_facets=1&asset_id=229326191)
+      
+      - Spiral (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=spiral+&order=relevance&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=spiral+&get_facets=1&asset_id=66050932)
+      
+      - Me Vs Me (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Aphoto%5D=0&filters%5Bcontent_type%3Aillustration%5D=0&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&filters%5Bcontent_type%3Avideo%5D=0&filters%5Bcontent_type%3Atemplate%5D=0&filters%5Bcontent_type%3A3d%5D=0&filters%5Bcontent_type%3Aaudio%5D=0&filters%5Binclude_stock_enterprise%5D=0&filters%5Bis_editorial%5D=0&filters%5Bfree_collection%5D=0&k=fight+with+yourself&order=relevance&price%5B%24%5D=1&safe_search=1&limit=100&search_page=1&search_type=filter-select&acp=&aco=fight+with+yourself&get_facets=1&asset_id=396760147)
+
+      - Godzilla (feat. Juice WRLD) (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=godzilla&order=relevance&price%5B%24%5D=1&safe_search=1&search_page=1&search_type=usertyped&acp=&aco=godzilla&get_facets=1&asset_id=218541726)
+  
+      - Rap God (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=rap+god&order=relevance&price%5B%24%5D=1&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=rap+god&get_facets=1&asset_id=130699124)
 ### Content
 -TBC
 
