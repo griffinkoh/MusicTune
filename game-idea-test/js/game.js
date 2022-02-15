@@ -170,7 +170,7 @@ $(document).ready(function () {
 
     // lists of songs in their respective genres
     let popList = []; // pop songs
-    let rockList = []; // rock songs
+    let hrList = []; // hip hop/rap songs
     let edList = []; // electronic/dance songs
 
     let questionList = [];
@@ -906,7 +906,7 @@ $(document).ready(function () {
         });
     }
 
-    function getQuestions(genre, dataList){
+    function getQuestions(gameChoice, difficultyChoice, genreChoice, dataList, popList, hrList, edList, questionList){
         var settings = {
             "async": true,
             "crossDomain": true,
@@ -924,41 +924,85 @@ $(document).ready(function () {
             dataList = response;
             
             popList = [];
-            rockList = [];
+            hrList = [];
             edList = [];
 
             for (let i = 0; i < songList.length; i++) {
                 if(response[i].genre == "Pop"){
                     popList.push(response[i]);
-                }else if(response[i].genre == "Rock"){
-                    rockList.push(response[i]);
+                }else if(response[i].genre == "Hip Hop/Rap"){
+                    hrList.push(response[i]);
                 }else if(response[i].genre == "Electronic/Dance"){
                     edList.push(response[i]);
                 }
 
                 if(i == songList.length - 1){
-                    chooseQuestions(genre, dataList, questionList);
+                    chooseQuestions(genreChoice, dataList, questionList, popList, hrList, edList);
                 }
             }
 
             var answerList = [];
             for (let i = 0; i < questionList.length; i++) {
-                
-                answerList.push([questionList[i].answer]);
-                var q = i + 1;
-                $("#q" + q + "-music").attr("src", questionList[i].link);
-                $("#q" + q + "-question").text(questionList[i].question);
+                if(gameChoice == "Guess Song"){
+                    answerList.push(questionList[i]['songs-answer']);
+                    var q = i + 1; // for question and option number
+                    $("#q" + q + "-music").attr("src", questionList[i].link);
+                    $("#q" + q + "-question").text(questionList[i]['songs-question']);
 
-                for (let j = 0; j < 4; j++) {
-                    var id = "";
-                    var o = j + 1;
-                    id = id.concat("#", "q", q ,"-opt", o); 
-                    var option = "";
-                    option = option.concat("opt", o);
-                    $(id).html(questionList[i][option]);
+                    for (let j = 0; j < 4; j++) {
+                        var id = "";
+                        var o = j + 1;
+                        id = id.concat("#", "q", q ,"-opt", o); 
+                        var option = "";
+                        option = option.concat("songs-opt", o);
+                        $(id).html(questionList[i][option]);
+                    }
+                }else{
+                    answerList.push(questionList[i]['lyrics-answer']);
+                    var q = i + 1;
+                    $("#q" + q + "-music").attr("src", questionList[i].link);
+                    $("#q" + q + "-question").text(questionList[i]['lyrics-question']);
+
+                    for (let j = 0; j < 4; j++) {
+                        var id = "";
+                        var o = j + 1;
+                        id = id.concat("#", "q", q ,"-opt", o); 
+                        var option = "";
+                        option = option.concat("lyrics-opt", o);
+                        $(id).html(questionList[i][option]);
+                    }
+                }
+                var hintImgId = "hint-img";
+                hintImgId = hintImgId.concat(q);
+
+                var hintContentId = "content"
+                hintContentId = hintContentId.concat(q);
+
+                if(difficultyChoice == "Easy" || difficultyChoice == "Medium"){
+                    $(".hint-content div img#" + hintImgId).attr("src", questionList[i]['album-cover']);
+ 
+                    if(difficultyChoice == "Easy"){
+                        $(".hint-content div p#" + hintContentId).html(questionList[i]['easy-hint']);
+                    }
+                    else{
+                        var mediumHint = "Artist(s): ";
+                        mediumHint = mediumHint.concat(questionList[i]['medium-hint']);
+                        $(".hint-content div p#" + hintContentId).html(mediumHint);
+                    }
+                }else{
+                    var source = "";
+                    source = source.concat("../assets/photos/hints for hard mode/")
+                    if(genreChoice == "Electronic/Dance"){
+                        source = source.concat("electronic-dance/", questionList[i]["hard-hint"]);
+                    }else if(genreChoice == "Hip Hop/Rap"){
+                        source = source.concat("hiphop-rap/", questionList[i]["hard-hint"])
+                    }else{
+                        source = source.concat("pop/", questionList[i]["hard-hint"])
+                    }
+
+                    $(".hint-content div img#" + hintImgId).attr("src", questionList[i][source]);
                 }
                 
-                $(".hint-content p#content").html(questionList[i].hint);
             }
             $('#bg').hide();
             $('#website').show(); 
@@ -966,24 +1010,24 @@ $(document).ready(function () {
         
     }
 
-    function chooseQuestions(genre, dataList, questionList){
+    function chooseQuestions(genre, dataList, questionList, popList, hrList, edList){
 
         // to clone list and prevent original list from being modified when clone list is modified
         let popListClone = JSON.parse(JSON.stringify(popList)); 
-        let rockListClone = JSON.parse(JSON.stringify(rockList));
+        let hrListClone = JSON.parse(JSON.stringify(hrList));
         let edListClone = JSON.parse(JSON.stringify(edList));
 
         while(questionList.length != 3) {
             var random = Math.floor(Math.random() * dataList.length);
-            
+
             if(genre == "Pop"){
                 random = Math.floor(Math.random() * popListClone.length);
                 questionList.push(popListClone[random]);
                 popListClone.splice(random, 1);
-            }else if(genre == "Rock"){
-                random = Math.floor(Math.random() * rockListClone.length);
-                questionList.push(rockListClone[random]);
-                rockListClone.splice(random, 1);
+            }else if(genre == "Hip Hop/Rap"){
+                random = Math.floor(Math.random() * hrListClone.length);
+                questionList.push(hrListClone[random]);
+                hrListClone.splice(random, 1);
             }else if(genre == "Electronic/Dance"){
                 random = Math.floor(Math.random() * edListClone.length);
                 questionList.push(edListClone[random]);
@@ -994,12 +1038,24 @@ $(document).ready(function () {
     }
 
 
-    function calculateScore(){
+    function calculateScore(gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption){
         let totalScore = 0;
+        let correctOption = "";
         const selectedOptions = [q1SelectedOption, q2SelectedOption, q3SelectedOption];
         for(let i = 0; i < 3; i++){
-            var option = questionList[i][selectedOptions[i].slice(-4)];
-            var correctOption = questionList[i].answer;
+            var opt = ""
+            if(gameChoice == "Guess Song"){
+                opt = opt.concat("songs-", selectedOptions[i].slice(-4))
+            }else{
+                opt = opt.concat("lyrics-", selectedOptions[i].slice(-4))
+            }
+            
+            var option = questionList[i][opt];
+            if(gameChoice == "Guess Song"){
+                correctOption = questionList[i]['songs-answer'];
+            }else{
+                correctOption = questionList[i]['lyrics-answer'];
+            }
             if(option == correctOption){
                 totalScore += 1;
             }
@@ -1007,7 +1063,7 @@ $(document).ready(function () {
         localStorage.setItem("score", totalScore);
     }
     
-    function countdown(seconds){
+    function countdown(seconds, gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption){
         var mins = Math.floor(seconds/60);
         var s = seconds - (mins * 60); 
         var timer = "";
@@ -1018,9 +1074,7 @@ $(document).ready(function () {
             timer = timer.concat("0",mins, " : ", s);
         }
 
-        var timeLeft = "Time left: ";
-        timeLeft = timeLeft.concat(timer);
-        $("#countdown p").text(timeLeft);
+        $("#countdown span#time").text(timer);
         
         if(s == 0){
             s = 59;
@@ -1035,7 +1089,7 @@ $(document).ready(function () {
         }
 
         if(seconds == 0){
-            calculateScore();
+            calculateScore(gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption);
             setTimeout(function(){
                 window.location.href = "results.html";
             },500)
@@ -1095,7 +1149,7 @@ $(document).ready(function () {
         var questionId = this.id.slice(0,2);
         $("#" + this.id).hide();
         $("#" + questionId).show();
-    })
+    });
 
     $('audio').on('play', function(){
         const selectedId = this.id; 
@@ -1108,7 +1162,11 @@ $(document).ready(function () {
                 $('#' + id).trigger("pause");
             }
         }
-    })
+    });
+
+    $('.question-button-container *').on("click", function(){
+        $('audio').trigger("pause");
+    });
     
     // Format data from local storage and add to relevant parts
     let gameChoice = localStorage.getItem("game-choice");
@@ -1127,7 +1185,10 @@ $(document).ready(function () {
     
     if(genreChoice == "ed"){
         genreChoice = "Electronic/Dance";
-    }else{
+    }else if(genreChoice == "hr"){
+        genreChoice = "Hip Hop/Rap"
+    }
+    else{
         genreChoice = genreChoice.charAt(0).toUpperCase() + genreChoice.slice(1);
     }
 
@@ -1141,7 +1202,7 @@ $(document).ready(function () {
     /*Calculate Score*/
     $("#game-submit-btn").on("click", function(e){
         e.preventDefault()
-        calculateScore();
+        calculateScore(gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption);
 
         setTimeout(function(){
             window.location.href = "results.html";
@@ -1152,14 +1213,14 @@ $(document).ready(function () {
     //getLink('all', 0, songList);
     $('#website').hide();
     $(".hint-content").hide();
-    //getQuestions(genreChoice, dataList, popList, rockList, edList);
+    getQuestions(gameChoice, difficultyChoice, genreChoice, dataList, popList, hrList, edList, questionList);
 
-    // if(difficultyChoice == "Easy"){
-    //     countdown(180);
-    // }else if(difficultyChoice == "Medium"){
-    //     countdown(120);
-    // }else{
-    //     countdown(60);
-    // }   
+    if(difficultyChoice == "Easy"){
+        countdown(180);
+    }else if(difficultyChoice == "Medium"){
+        countdown(120);
+    }else{
+        countdown(60);
+    }   
     
 });
