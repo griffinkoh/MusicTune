@@ -37,12 +37,99 @@ $(document).ready(function(){
     }   
     menuScrolling();
 
-    $('textarea').each(function () {
-        this.setAttribute('style', 'height:' + ('60') + 'px;overflow-y:hidden;');
-      }).on('input', function () {
-        this.style.height = "0px";
-        this.style.height = (this.scrollHeight) + 'px';
-      });
+    function textareaAuto(){
+        $('textarea').each(function () {
+            this.setAttribute('style', 'height:' + ('200') + 'px;overflow-y:hidden;');
+          }).on('input', function () {
+            this.style.height = '202px';
+            this.style.height = (this.scrollHeight) + 'px';
+          });
+    }
+    
+    textareaAuto();
+
+    function captcha(){
+        const captcha = document.querySelector(".code"),
+        reload = document.querySelector(".reload"),
+        inputField = document.getElementById('text'),
+        check = document.querySelector(".check"),
+        statusText = document.querySelector(".status");
+
+        //characters possible combinations
+        let characters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O',
+                    'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd',
+                    'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's',
+                    't', 'u', 'v', 'w', 'x', 'y', 'z', 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, '!' , '@', '#',
+                    '$' , '%', '^', '&' , '*', '(', ')' , '[', ']'];
+
+        //getting random generated captcha through formula
+        function getCaptcha(){
+            for (let i = 0; i < 6; i++){
+                let random = characters[Math.floor(Math.random() * characters.length)];
+                captcha.innerText += `${random}`;
+            }
+        }
+
+        getCaptcha();
+
+        // changing captcha every click
+        reload.addEventListener("click", e  =>{
+            captcha.innerText = "";
+            e.preventDefault();
+            getCaptcha();
+        });
+
+
+        //display text for corrent and incorrect captcha
+        check.addEventListener("click", e =>{
+            e.preventDefault();
+            statusText.style.display = "block";
+            let finalCaptcha = inputField.value;
+            if (finalCaptcha == captcha.innerText){
+                console.log("good");
+                statusText.style.color = "green";
+                statusText.innerText = "You are not a robot!";
+            }
+            else if (finalCaptcha.length == 0){
+                statusText.style.color = "#ff0000";
+                statusText.innerText = "Please fill up the captcha";
+            }
+            else{
+                statusText.style.color = "#ff0000";
+                statusText.innerText = "Captcha not matched. Please try again!";
+            }    
+        })
+    }
+    
+    captcha();
+
+    
+    function checkValid() {
+    
+        //to get bootstrap class to change for form valid
+        var forms = document.querySelectorAll('.needs-validation')
+    
+        //to add new properties and add the new class 'was-validated' for showing of errors/correct inputs
+        Array.prototype.slice.call(forms)
+        //to loop over the forms for checking
+        .forEach(function (form) {
+            form.addEventListener('submit', function (event) {
+            if (!form.checkValidity()) {
+                //prevent page from refreshing and moving about
+                event.preventDefault()
+
+                //prevent propagation of the current event
+                event.stopPropagation()
+            }
+            
+            //adding in the new class
+            form.classList.add('was-validated')
+            }, false)
+        })
+    }
+
+    checkValid();
+   
 })
 
 const slideshowImages = document.querySelectorAll(".slideshowContainer .animate");
