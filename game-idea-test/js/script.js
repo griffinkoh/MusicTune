@@ -19,60 +19,9 @@ $(document).ready(function () {
             "title": "Play",
             "genre": "Electronic/Dance",
             "id": "4jp4Z02kzzg8gK0NmDGgml"
-        }, 
-        {   
-            "title": "Shivers",
-            "genre": "Pop",
-            "id": "75MNhvTCCKsST3YqqUiU9r"
-        },
-        {   
-            "title": "One Last Time",
-            "genre": "Pop",
-            "id": "2OlWBmSjf1aUPGLNf0UI5A"
-        },
-        
-        {
-            "title": "Alone",
-            "genre": "Electronic/Dance",
-            "id": "0JiVRyTJcJnmlwCZ854K4p"
         },
         {
-            "title": "Darkside",
-            "genre": "Electronic/Dance",
-            "id": "6SRWhUJcD2YKahCwHavz3X"
-        },
-        {
-            "title": "Thinking Out Loud",
-            "genre": "Pop",
-            "id": "34gCuhDGsG4bRPIf9bb02f"
-        },
-        {
-            "title": "Believer",
-            "genre": "Rock",
-            "id": "0pqnGHJpmpxLKifKRmU6WP"
-        },
-        {
-            "title": "Heathens",
-            "genre": "Rock",
-            "id": "6i0V12jOa3mr6uu4WYhUBr"
-        },
-        {
-            "title": "Pressure",
-            "genre": "Rock",
-            "id": "3eSyMBd7ERw68NVB3jlRmW"
-        },
-        {
-            "title": "Easy On Me",
-            "genre": "Pop",
-            "id": "0gplL1WMoJ6iYaPgMCL0gX"
-        },
-        {
-            "title": "My Life",
-            "genre": "Rock",
-            "id": "6xSIsFET1hxpaYFQuHux4P"
-        },
-        {
-            "title": "Bad Habits",
+            "title": "Bad Habits - MEDUZA Remix",
             "genre": "Electronic/Dance",
             "id": "12N23tQKmfGcEO0z8ObwtM"
         },
@@ -100,69 +49,119 @@ $(document).ready(function () {
             "title": "Lily",
             "genre": "Electronic/Dance",
             "id": "0lks2Kt9veMOFEAPN0fsqN"
+        }, 
+        {
+            "title": "Darkside",
+            "genre": "Electronic/Dance",
+            "id": "6SRWhUJcD2YKahCwHavz3X"
         },
         {
-            "title": "Counting Stars",
+            "title": "Alone",
+            "genre": "Electronic/Dance",
+            "id": "0JiVRyTJcJnmlwCZ854K4p"
+        },
+        {
+            "title": "Freedom! '90",
             "genre": "Pop",
-            "id": "1fh2TfUOtOoXEE8qQynYEC"
+            "id": "14QrhcQmNMpq1RkpewApWb"
         },
         {
-            "title": "Bite Me",
+            "title": "La Da Dee",
             "genre": "Pop",
-            "id": "2JuvYSGPsB3iEA9jdRT8Ey"
+            "id": "0ccwMrlZONy5yXrirq7lTe"
         },
         {
-            "title": "See You Again",
+            "title": "Snowman",
             "genre": "Pop",
-            "id": "2JzZzZUQj3Qff7wapcbKjc"
+            "id": "7uoFMmxln0GPXQ0AcCBXRq"
         },
         {
-            "title": "Marvin Gaye",
+            "title": "STAY (with Justin Bieber)",
             "genre": "Pop",
             "id": "3rKYiySCDMUKTw5kGVVhaa"
         },
-        {
-            "title": "Attention",
+        {   
+            "title": "Happier Than Ever",
             "genre": "Pop",
-            "id": "5cF0dROlMOK5uNZtivgu50"
+            "id": "4RVwu0g32PAqgUiJoXsdF8"
         },
-        {
-            "title": "changes",
+        {   
+            "title": "Maps",
             "genre": "Pop",
-            "id": "7AFASza1mXqntmGtbxXprO"
+            "id": "4gbVRS8gloEluzf0GzDOFc"
         },
         {
-            "title": "Demons",
-            "genre": "Rock",
-            "id": "5qaEfEh1AtSdrdrByCP7qR"
+            "title": "How A Heart Unbreaks",
+            "genre": "Pop",
+            "id": "6JMOLYqYFrxeq46k0OYfWX"
         },
         {
-            "title": "In the End",
-            "genre": "Rock",
-            "id": "60a0Rd6pjrkxjPbaKzXjfq"
+            "title": "Love Myself",
+            "genre": "Pop",
+            "id": "36phXHOKx8rO7CMp2vNX4x"
         },
         {
-            "title": "Wrecked",
-            "genre": "Rock",
-            "id": "2d1MywHy6FwKdzxFuSJnwl"
+            "title": "Unstoppable",
+            "genre": "Pop",
+            "id": "4W7uMjg5a9ZqgNZzpY6ekk"
         },
         {
-            "title": "Love It When You Hate Me",
-            "genre": "Rock",
-            "id": "6h5bPpjS8HunDFWGY03LXl"
+            "title": "Cheap Thrills",
+            "genre": "Pop",
+            "id": "5KM3PHkYS0H4RKVI0zBShC"
         },
         {
-            "title": "Don't Let Me Down - Rock Version",
-            "genre": "Rock",
-            "id": "3n5N8BG3DF7IDHPUUz6Y9x"
+            "title": "Venom - Music From The Motion Picture",
+            "genre": "Hip Hop/Rap",
+            "id": "3kpYJjvM8Ja6btr5hEJLWc"
         },
         {
-            "title": "Bite Me",
-            "genre": "Rock",
-            "id": "2JuvYSGPsB3iEA9jdRT8Ey"
+            "title": "Face Off",
+            "genre": "Hip Hop/Rap",
+            "id": "0M5igzLuVkGfr76ezrAZI3"
+        },
+        {
+            "title": "Ultimate",
+            "genre": "Hip Hop/Rap",
+            "id": "6R0GRYk2vs2XuBVemYK5YZ"
+        },
+        {
+            "title": "INDUSTRY BABY (feat. Jack Harlow)",
+            "genre": "Hip Hop/Rap",
+            "id": "27NovPIUIRrOZoCHxABJwK"
+        },
+        {
+            "title": "RAPSTAR",
+            "genre": "Hip Hop/Rap",
+            "id": "43PGPuHIlVOc04jrZVh9L6"
+        },
+        {
+            "title": "XO Tour Llif3",
+            "genre": "Hip Hop/Rap",
+            "id": "7GX5flRQZVHRAGd6B4TmDO"
+        },
+        {
+            "title": "Spiral",
+            "genre": "Hip Hop/Rap",
+            "id": "2YMCSqTmBTtcYA8dyUCvbT"
+        },
+        {
+            "title": "Me Vs Me",
+            "genre": "Hip Hop/Rap",
+            "id": "1lUTmmPMAsxZBR2iK9CKDF"
+        },
+        {
+            "title": "Godzilla (feat. Juice WRLD)",
+            "genre": "Hip Hop/Rap",
+            "id": "7FIWs0pqAYbP91WWM0vlTQ"
+        },
+        {
+            "title": "Rap God",
+            "genre": "Hip Hop/Rap",
+            "id": "6r027Faonff84hxFMjMbIH"
         }
         
-    ]; // id, title (exclude feat.) and genre of songs to be use, id to be use to search for more data of songs using spotify api
+    ]; // id, title and genre of songs to be use, id to be use to search for more data of songs using spotify api
 
     let titleList = [];
     let linkList = [];
@@ -174,153 +173,161 @@ $(document).ready(function () {
 
     let questionList = [];
     
-    var dataList = [
-        {
-            "song-title": titleList[0], 
-            "link": linkList[0], 
-            "genre": songList[0].genre, 
-            "question": "What song is this?",  
-            "opt1": "Faded",
-            "opt2": "Alone",
-            "opt3": "Darkside",
-            "opt4": "Play",
-            "answer": "Faded",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[1], 
-            "link": linkList[1], 
-            "genre": songList[1].genre, 
-            "question": "What song is this?",  
-            "opt1": "Sing me to sleep",
-            "opt2": "Alone",
-            "opt3": "Diamond Heart",
-            "opt4": "Play",
-            "answer": "Play",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[2], 
-            "link": linkList[2], 
-            "genre": songList[2].genre, 
-            "question": "What song is this?",  
-            "opt1": "Bad Habits",
-            "opt2": "Alone",
-            "opt3": "Diamond Heart",
-            "opt4": "Shivers",
-            "answer": "Shivers",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[3], 
-            "link": linkList[3], 
-            "genre": songList[3].genre, 
-            "question": "What song is this?",  
-            "opt1": "Darkside",
-            "opt2": "Believer",
-            "opt3": "One Last Time",
-            "opt4": "Shivers",
-            "answer": "One Last Time",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[4], 
-            "link": linkList[4], 
-            "genre": songList[4].genre, 
-            "question": "What song is this?",  
-            "opt1": "Alone",
-            "opt2": "Diamond Heart",
-            "opt3": "One Last Time",
-            "opt4": "Shivers",
-            "answer": "Alone",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[5], 
-            "link": linkList[5], 
-            "genre": songList[5].genre, 
-            "question": "What song is this?",  
-            "opt1": "Thinking Out Loud",
-            "opt2": "Believer",
-            "opt3": "Darkside",
-            "opt4": "Heathens",
-            "answer": "Darkside",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[6], 
-            "link": linkList[6], 
-            "genre": songList[6].genre, 
-            "question": "What song is this?",  
-            "opt1": "Believer",
-            "opt2": "Pressure",
-            "opt3": "Thinking Out Loud",
-            "opt4": "Heathens",
-            "answer": "Thinking Out Loud",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[7], 
-            "link": linkList[7], 
-            "genre": songList[7].genre, 
-            "question": "What song is this?",  
-            "opt1": "Shivers",
-            "opt2": "Pressure",
-            "opt3": "One Last Time",
-            "opt4": "Believer",
-            "answer": "Believer",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[8], 
-            "link": linkList[8], 
-            "genre": songList[8].genre, 
-            "question": "What song is this?",  
-            "opt1": "Faded",
-            "opt2": "Heathens",
-            "opt3": "Play",
-            "opt4": "Believer",
-            "answer": "Heathens",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[9], 
-            "link": linkList[9], 
-            "genre": songList[9].genre, 
-            "question": "What song is this?",  
-            "opt1": "Shivers",
-            "opt2": "Pressure",
-            "opt3": "One Last Time",
-            "opt4": "Believer",
-            "answer": "Pressure",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[10], 
-            "link": linkList[10], 
-            "genre": songList[10].genre, 
-            "question": "What song is this?",  
-            "opt1": "Darkside",
-            "opt2": "Believer",
-            "opt3": "Easy On Me",
-            "opt4": "Shivers",
-            "answer": "Easy On Me",
-            "hint": "No Hint"
-        },
-        {
-            "song-title": titleList[11], 
-            "link": linkList[11], 
-            "genre": songList[11].genre, 
-            "question": "What song is this?",  
-            "opt1": "Thinking Out Loud",
-            "opt2": "My Life",
-            "opt3": "Darkside",
-            "opt4": "Heathens",
-            "answer": "My Life",
-            "hint": "No Hint"
-        }
+    // var dataList = [
+    //     {
+    //         "song-title": titleList[0],
+    //         "link": linkList[0],
+    //         "genre": songList[0].genre,
+    //         "songs-question": "What song is this?",
+    //         "songs-opt1": "Faded",
+    //         "songs-opt2": "Alone",
+    //         "songs-opt3": "Darkside" ,
+    //         "songs-opt4": "Play",
+    //         "songs-answer": "Faded",
+    //         "lyrics-question": ,
+    //         "lyrics-opt1": ,
+    //         "lyrics-opt2" : ,
+    //         "lyrics-opt3" ,
+    //         "lyrics-opt4": ,
+    //         "lyrics-answer": ,
+    //         "easy-hint": ,
+    //         "medium-hint": ,
+    //         "hard-hint": 
+    //     },
+    //     {
+    //         "song-title": titleList[1], 
+    //         "link": linkList[1], 
+    //         "genre": songList[1].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Sing me to sleep",
+    //         "opt2": "Alone",
+    //         "opt3": "Diamond Heart",
+    //         "opt4": "Play",
+    //         "answer": "Play",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[2], 
+    //         "link": linkList[2], 
+    //         "genre": songList[2].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Bad Habits",
+    //         "opt2": "Alone",
+    //         "opt3": "Diamond Heart",
+    //         "opt4": "Shivers",
+    //         "answer": "Shivers",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[3], 
+    //         "link": linkList[3], 
+    //         "genre": songList[3].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Darkside",
+    //         "opt2": "Believer",
+    //         "opt3": "One Last Time",
+    //         "opt4": "Shivers",
+    //         "answer": "One Last Time",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[4], 
+    //         "link": linkList[4], 
+    //         "genre": songList[4].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Alone",
+    //         "opt2": "Diamond Heart",
+    //         "opt3": "One Last Time",
+    //         "opt4": "Shivers",
+    //         "answer": "Alone",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[5], 
+    //         "link": linkList[5], 
+    //         "genre": songList[5].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Thinking Out Loud",
+    //         "opt2": "Believer",
+    //         "opt3": "Darkside",
+    //         "opt4": "Heathens",
+    //         "answer": "Darkside",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[6], 
+    //         "link": linkList[6], 
+    //         "genre": songList[6].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Believer",
+    //         "opt2": "Pressure",
+    //         "opt3": "Thinking Out Loud",
+    //         "opt4": "Heathens",
+    //         "answer": "Thinking Out Loud",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[7], 
+    //         "link": linkList[7], 
+    //         "genre": songList[7].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Shivers",
+    //         "opt2": "Pressure",
+    //         "opt3": "One Last Time",
+    //         "opt4": "Believer",
+    //         "answer": "Believer",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[8], 
+    //         "link": linkList[8], 
+    //         "genre": songList[8].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Faded",
+    //         "opt2": "Heathens",
+    //         "opt3": "Play",
+    //         "opt4": "Believer",
+    //         "answer": "Heathens",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[9], 
+    //         "link": linkList[9], 
+    //         "genre": songList[9].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Shivers",
+    //         "opt2": "Pressure",
+    //         "opt3": "One Last Time",
+    //         "opt4": "Believer",
+    //         "answer": "Pressure",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[10], 
+    //         "link": linkList[10], 
+    //         "genre": songList[10].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Darkside",
+    //         "opt2": "Believer",
+    //         "opt3": "Easy On Me",
+    //         "opt4": "Shivers",
+    //         "answer": "Easy On Me",
+    //         "hint": "No Hint"
+    //     },
+    //     {
+    //         "song-title": titleList[11], 
+    //         "link": linkList[11], 
+    //         "genre": songList[11].genre, 
+    //         "question": "What song is this?",  
+    //         "opt1": "Thinking Out Loud",
+    //         "opt2": "My Life",
+    //         "opt3": "Darkside",
+    //         "opt4": "Heathens",
+    //         "answer": "My Life",
+    //         "hint": "No Hint"
+    //     }
 
-    ];
+    // ];
     
     function refreshdataList(dataList, titleList, linkList){
         for (let i = 0; i < dataList.length; i++) {
@@ -353,7 +360,7 @@ $(document).ready(function () {
         });
     }
 
-    // to create links for use in GET requests, parameter 'count' is index of id of songs in songList, 
+    // to create links for use in GET requests, parameter 'index' is index of id of songs in songList, 
     // parameter 'number' is songs to retrieve only accept inputs either an index or 'all'
     function getLink(number, index, songList){
 
@@ -377,7 +384,7 @@ $(document).ready(function () {
         }
         getSong(url);
     }
-    
+
     function addQuestion(data){
   
         var jsondata = data;
@@ -643,17 +650,17 @@ $(document).ready(function () {
         
     });
     
-    //getLink('all', 0, songList);
+    getLink('all', 0, songList);
     $('#website').hide();
     $(".hint-content").hide();
-    getQuestions(genreChoice, dataList, popList, rockList, edList);
+    //getQuestions(genreChoice, dataList, popList, rockList, edList);
 
-    if(difficultyChoice == "Easy"){
-        countdown(180);
-    }else if(difficultyChoice == "Medium"){
-        countdown(120);
-    }else{
-        countdown(60);
-    }   
+    // if(difficultyChoice == "Easy"){
+    //     countdown(180);
+    // }else if(difficultyChoice == "Medium"){
+    //     countdown(120);
+    // }else{
+    //     countdown(60);
+    // }   
     
 });
