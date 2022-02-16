@@ -311,8 +311,8 @@ label{
 }
  
 .needs-validation{
-  padding: 5%;
-  width: 70%;
+  padding: 5vw;
+  width: 80%;
   box-shadow: 0 6px 13px 1px #72727233;
 } 
 
@@ -388,6 +388,7 @@ textarea{
 
 .wrapper header{
   text-align: center;   
+  font-size: 2vw;
 }
 
 .wrapper .captcha-area{
@@ -398,7 +399,7 @@ textarea{
 }
 
 .captcha-img{
-  width: 17.8vw;
+  width: 17vw;
   height: 4.8vw;
   border-radius: 5px;
 }
@@ -632,6 +633,57 @@ button {
     right: 12px;
     font-size: 10px;
   }
+
+  .needs-validation{
+    padding: 10vw;
+    width: 70%;
+  }
+
+  .rating label::before{
+    font-size: 18px;
+  }
+  
+  .rating label{
+    margin-right: 25px;
+  }
+
+  .captcha-img{
+    width: 15.8vw;
+  }
+
+  .fas{
+    font-size: 1rem;
+  }
+
+  .code{
+    font-size: 1.7vw;
+    top: 22%;
+    letter-spacing: 8px;
+  }
+
+  .wrapper .captcha-area{
+    margin-top: 10px;
+  }
+}
+
+@media screen and (max-width: 700px){
+  .wrapper header{
+    font-size: 1.5vw;
+  }
+
+  .reload{
+    width: 5vw;
+  }
+
+  .captcha-img{
+    width: 15.1vw;
+  }
+
+  .code{
+    font-size: 1.5vw;
+    letter-spacing: 5px;
+    top: 25%;
+  }
 }
 
 @media screen and (min-width: 769px) and (max-width: 992px){
@@ -646,6 +698,23 @@ button {
 
   .footerButtons{
     font-size: 8px;
+  }
+
+  .needs-validation{
+    padding: 7vw; 
+    width: 70%
+  }
+
+  .captcha-img{
+    width: 16.8vw;
+  }
+
+  .fas{
+    font-size: 1rem;
+  }
+
+  .code{
+    font-size: 2.2vw;
   }
 }
 
@@ -672,6 +741,13 @@ button {
     font-size: 1rem;
   }
   
+  .rating label:before{
+    font-size: 13px;
+  }
+
+  .rating label{
+    margin-right: 12px;
+  }
 }
 
 @media screen and (max-width: 450px){
