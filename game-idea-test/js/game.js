@@ -1,3 +1,7 @@
+/*This file was originally named script.js, to view previous commits to this file, please click on Blame or 
+view the repository before 16 Feb 2022 and before commit message "Renamed script.js to game.js".
+I apologise for any inconvenience caused. Thank you.*/
+
 $(document).ready(function () {
 
     /* RapidAPI spotify API 
@@ -200,7 +204,8 @@ $(document).ready(function () {
             "lyrics-opt3": "sour water",
             "lyrics-opt4": "alkaline water",
             "lyrics-answer": "shallow waters",
-            "easy-hint": "s_____ waters",
+            "songs-easy-hint": "F_____",
+            "lyrics-easy-hint": "s_____ waters",
             "medium-hint": getArtists(0),
             "hard-hint": "faded.jpg"
         },
@@ -221,7 +226,8 @@ $(document).ready(function () {
             "lyrics-opt3": "played for",
             "lyrics-opt4": "play with",
             "lyrics-answer": "played for",
-            "easy-hint": "p_____ for",
+            "songs-easy-hint": "P_____",
+            "lyrics-easy-hint": "p_____ for",
             "medium-hint": getArtists(1),
             "hard-hint": "play.jpg"
         },
@@ -242,7 +248,8 @@ $(document).ready(function () {
             "lyrics-opt3": "under the night",
             "lyrics-opt4": "under neon lights",
             "lyrics-answer": "under neon lights",
-            "easy-hint": "under _____ lights",
+            "songs-easy-hint": "B_____",
+            "lyrics-easy-hint": "under _____ lights",
             "medium-hint": getArtists(2),
             "hard-hint": "bad-habits.jpg"
         },
@@ -263,7 +270,8 @@ $(document).ready(function () {
             "lyrics-opt3": "luck",
             "lyrics-opt4": "love",
             "lyrics-answer": "love",
-            "easy-hint": "l_____",
+            "songs-easy-hint": "L_____",
+            "lyrics-easy-hint": "l_____",
             "medium-hint": getArtists(3),
             "hard-hint": "lose-control.jpg"
         },
@@ -284,7 +292,8 @@ $(document).ready(function () {
             "lyrics-opt3": "You be my only",
             "lyrics-opt4": "Come on",
             "lyrics-answer": "You'll be my only",
-            "easy-hint": "_____ be my only",
+            "songs-easy-hint": "__o___",
+            "lyrics-easy-hint": "_____ be my only",
             "medium-hint": getArtists(4),
             "hard-hint": "down.jpg"
         },
@@ -305,7 +314,8 @@ $(document).ready(function () {
             "lyrics-opt3": "wide awake",
             "lyrics-opt4": "fine awake",
             "lyrics-answer": "wide awake",
-            "easy-hint": "_____ awake",
+            "songs-easy-hint": "_____y",
+            "lyrics-easy-hint": "_____ awake",
             "medium-hint": getArtists(5),
             "hard-hint": "on-my-way.jpg"
         },
@@ -326,7 +336,8 @@ $(document).ready(function () {
             "lyrics-opt3": "here to stay",
             "lyrics-opt4": "leaving",
             "lyrics-answer": "not here to stay",
-            "easy-hint": "not here to _____",
+            "songs-easy-hint": "_____way",
+            "lyrics-easy-hint": "not here to _____",
             "medium-hint": getArtists(6),
             "hard-hint": "takeaway.jpg"
         },
@@ -347,7 +358,8 @@ $(document).ready(function () {
             "lyrics-opt3": "you want in gold",
             "lyrics-opt4": "you've been thinking of",
             "lyrics-answer": "you want in gold",
-            "easy-hint": "gold",
+            "songs-easy-hint": "_____ly",
+            "lyrics-easy-hint": "gold",
             "medium-hint": getArtists(7),
             "hard-hint": "lily.png"
         },
@@ -368,7 +380,8 @@ $(document).ready(function () {
             "lyrics-opt3": "Fall into the",
             "lyrics-opt4": "Join the",
             "lyrics-answer": "Fall into the",
-            "easy-hint": "F_____",
+            "songs-easy-hint": "__s___",
+            "lyrics-easy-hint": "F_____",
             "medium-hint": getArtists(8),
             "hard-hint": "darkside.png"
         },
@@ -389,7 +402,8 @@ $(document).ready(function () {
             "lyrics-opt3": "Apart, still together",
             "lyrics-opt4": "Apart, but still together",
             "lyrics-answer": "Apart, but still together",
-            "easy-hint": "Apart _____",
+            "songs-easy-hint": "___e__",
+            "lyrics-easy-hint": "Apart _____",
             "medium-hint": getArtists(9),
             "hard-hint": "alone.jpg"
         },
@@ -410,7 +424,8 @@ $(document).ready(function () {
             "lyrics-opt3": "something that you",
             "lyrics-opt4": "something you could",
             "lyrics-answer": "something you should",
-            "easy-hint": "something you _____",
+            "songs-easy-hint": "F_____",
+            "lyrics-easy-hint": "something you _____",
             "medium-hint": getArtists(10),
             "hard-hint": "freedom.jpg"
         },
@@ -431,7 +446,8 @@ $(document).ready(function () {
             "lyrics-opt3": "I'll guess the night",
             "lyrics-opt4": "I'll pretend the night",
             "lyrics-answer": "I'll pretend the night",
-            "easy-hint": "_____ pretend the night",
+            "songs-easy-hint": "L_____",
+            "lyrics-easy-hint": "_____ pretend the night",
             "medium-hint": getArtists(11),
             "hard-hint": "la-da-dee.jpg"
         },
@@ -452,7 +468,8 @@ $(document).ready(function () {
             "lyrics-opt3": "South Pole and live",
             "lyrics-opt4": "North Pole and live happily",
             "lyrics-answer": "North Pole and live happily",
-            "easy-hint": "North Pole _____",
+            "songs-easy-hint": "S_____",
+            "lyrics-easy-hint": "North Pole _____",
             "medium-hint": getArtists(12),
             "hard-hint": "snowman.jpg"
         },
@@ -473,7 +490,8 @@ $(document).ready(function () {
             "lyrics-opt3": "find someone as nice as you",
             "lyrics-opt4": "find nobody as good as you",
             "lyrics-answer": "find nobody else as good as you",
-            "easy-hint": "find _____ else as good as you",
+            "songs-easy-hint": "S_____",
+            "lyrics-easy-hint": "find _____ else as good as you",
             "medium-hint": getArtists(13),
             "hard-hint": "stay.jpg"
         },
@@ -494,7 +512,8 @@ $(document).ready(function () {
             "lyrics-opt3": "waste the effort that",
             "lyrics-opt4": "waste the time",
             "lyrics-answer": "waste the time",
-            "easy-hint": "waste the _____",
+            "songs-easy-hint": "___T__",
+            "lyrics-easy-hint": "waste the _____",
             "medium-hint": getArtists(14),
             "hard-hint": "happier-than-ever.jpg"
         },
@@ -515,7 +534,8 @@ $(document).ready(function () {
             "lyrics-opt3": "back to him",
             "lyrics-opt4": "back to me",
             "lyrics-answer": "back to me",
-            "easy-hint": "back to _____",
+            "songs-easy-hint": "_a____",
+            "lyrics-easy-hint": "back to _____",
             "medium-hint": getArtists(15),
             "hard-hint": "maps.jpg"
         },
@@ -536,7 +556,8 @@ $(document).ready(function () {
             "lyrics-opt3": "till the Sunday night cracks",
             "lyrics-opt4": "till the night cracks",
             "lyrics-answer": "'til the sunlight cracks",
-            "easy-hint": "sunlight",
+            "songs-easy-hint": "S_____",
+            "lyrics-easy-hint": "sunlight",
             "medium-hint": getArtists(16),
             "hard-hint": "shivers.jpg"
         },
@@ -557,7 +578,8 @@ $(document).ready(function () {
             "lyrics-opt3": "Gonna love myself",
             "lyrics-opt4": "Gonna like myself",
             "lyrics-answer": "Gonna love myself",
-            "easy-hint": "Gonna _____ myself",
+            "songs-easy-hint": "L_____",
+            "lyrics-easy-hint": "Gonna _____ myself",
             "medium-hint": getArtists(17),
             "hard-hint": "love-myself.jpg"
         },
@@ -578,7 +600,8 @@ $(document).ready(function () {
             "lyrics-opt3": "my arm around, I'll show you",
             "lyrics-opt4": "my arm around, show you",
             "lyrics-answer": "my arm around, I'll show you",
-            "easy-hint": "my arm around, _____",
+            "songs-easy-hint": "_____e",
+            "lyrics-easy-hint": "my arm around, _____",
             "medium-hint": getArtists(18),
             "hard-hint": "unstoppable.jpg"
         },
@@ -599,7 +622,8 @@ $(document).ready(function () {
             "lyrics-opt3": "no money",
             "lyrics-opt4": "no honey",
             "lyrics-answer": "no money",
-            "easy-hint": "no _____",
+            "songs-easy-hint": "C_____",
+            "lyrics-easy-hint": "no _____",
             "medium-hint": getArtists(19),
             "hard-hint": "cheap-thrills.jpg"
         },
@@ -620,7 +644,8 @@ $(document).ready(function () {
             "lyrics-opt3": "Ready to snap any moment",
             "lyrics-opt4": "Ready to snap anytime",
             "lyrics-answer": "Ready to snap any moment",
-            "easy-hint": "Ready to snap _____",
+            "songs-easy-hint": "_____e",
+            "lyrics-easy-hint": "Ready to snap _____",
             "medium-hint": getArtists(20),
             "hard-hint": "venom.jpg"
         },
@@ -641,7 +666,8 @@ $(document).ready(function () {
             "lyrics-opt3": "the audience",
             "lyrics-opt4": "adults",
             "lyrics-answer": "the audience",
-            "easy-hint": "Represents a crowd that watches a show",
+            "songs-easy-hint": "F_____",
+            "lyrics-easy-hint": "Represents a crowd that watches a show",
             "medium-hint": getArtists(21),
             "hard-hint": "face-off.jpg"
         },
@@ -662,7 +688,8 @@ $(document).ready(function () {
             "lyrics-opt3": "cosmic",
             "lyrics-opt4": "crater",
             "lyrics-answer": "cosmic",
-            "easy-hint": "c_____",
+            "songs-easy-hint": "_____)",
+            "lyrics-easy-hint": "c_____",
             "medium-hint": getArtists(22),
             "hard-hint": "ultimate.jpg"
         },
@@ -683,7 +710,8 @@ $(document).ready(function () {
             "lyrics-opt3": "battle",
             "lyrics-opt4": "bath",
             "lyrics-answer": "break",
-            "easy-hint": "Represents rest time",
+            "songs-easy-hint": "_____)",
+            "lyrics-easy-hint": "Represents rest time",
             "medium-hint": getArtists(23),
             "hard-hint": "industry-baby.jpg"
         },
@@ -704,7 +732,8 @@ $(document).ready(function () {
             "lyrics-opt3": "burgundy T-shirts",
             "lyrics-opt4": "wet tees",
             "lyrics-answer": "burgundy T-shirts",
-            "easy-hint": "_____ T-shirts",
+            "songs-easy-hint": "R_____",
+            "lyrics-easy-hint": "_____ T-shirts",
             "medium-hint": getArtists(24),
             "hard-hint": "rapstar.jpg"
         },
@@ -725,7 +754,8 @@ $(document).ready(function () {
             "lyrics-opt3": "you should never lie",
             "lyrics-opt4": "you should've never lied",
             "lyrics-answer": "you should've never lied",
-            "easy-hint": "_____ should've __________",
+            "songs-easy-hint": "X_____",
+            "lyrics-easy-hint": "_____ should've __________",
             "medium-hint": getArtists(25),
             "hard-hint": "xo-tour-llif3.jpg"
         },
@@ -746,7 +776,8 @@ $(document).ready(function () {
             "lyrics-opt3": "Stones made me",
             "lyrics-opt4": "Stones got my ears ",
             "lyrics-answer": "Stones got my ears",
-            "easy-hint": "_________ my ears",
+            "songs-easy-hint": "S_____",
+            "lyrics-easy-hint": "_________ my ears",
             "medium-hint": getArtists(26),
             "hard-hint": "spiral.jpg"
         },
@@ -767,7 +798,8 @@ $(document).ready(function () {
             "lyrics-opt3": "thermostat",
             "lyrics-opt4": "fan",
             "lyrics-answer": "thermostat",
-            "easy-hint": "A device that controls the temperature",
+            "songs-easy-hint": "M_____",
+            "lyrics-easy-hint": "A device that controls the temperature",
             "medium-hint": getArtists(27),
             "hard-hint": "me-vs-me.jpg"
         },
@@ -788,7 +820,8 @@ $(document).ready(function () {
             "lyrics-opt3": "plan trips for vacation",
             "lyrics-opt4": "set trip, vacation plans",
             "lyrics-answer": "set trip, vacation plans",
-            "easy-hint": "_________ vacation plans",
+            "songs-easy-hint": "G_____",
+            "lyrics-easy-hint": "_________ vacation plans",
             "medium-hint": getArtists(28),
             "hard-hint": "godzilla.jpg"
         },
@@ -809,7 +842,8 @@ $(document).ready(function () {
             "lyrics-opt3": "take six kids from Capital",
             "lyrics-opt4": "take seven kids from Columbine",
             "lyrics-answer": "take seven kids from Columbine",
-            "easy-hint": "seven kids",
+            "songs-easy-hint": "R_____",
+            "lyrics-easy-hint": "seven kids",
             "medium-hint": getArtists(29),
             "hard-hint": "rap-god.jpg"
         }
@@ -940,7 +974,6 @@ $(document).ready(function () {
                     chooseQuestions(genreChoice, dataList, questionList, popList, hrList, edList);
                 }
             }
-
             var answerList = [];
             for (let i = 0; i < questionList.length; i++) {
                 if(gameChoice == "Guess Song"){
@@ -982,7 +1015,14 @@ $(document).ready(function () {
                     $(".hint-content div img#" + hintImgId).attr("src", questionList[i]['album-cover']);
  
                     if(difficultyChoice == "Easy"){
-                        $(".hint-content div p#" + hintContentId).html(questionList[i]['easy-hint']);
+                        var easyHint = "Hint: "
+                        if(gameChoice == "Guess Song"){
+                            easyHint = easyHint.concat(questionList[i]['songs-easy-hint']);
+                        }else{
+                            easyHint = easyHint.concat(questionList[i]['lyrics-easy-hint']);
+                        }
+                        
+                        $(".hint-content div p#" + hintContentId).html(easyHint);
                     }
                     else{
                         var mediumHint = "Artist(s): ";
@@ -1006,6 +1046,17 @@ $(document).ready(function () {
             }
             $('#bg').hide();
             $('#website').show(); 
+            $('#start-game-btn').on("click", function(){
+                if(difficultyChoice == "Easy"){
+                    countdown(180, gameChoice, questionList);
+                }else if(difficultyChoice == "Medium"){
+                    countdown(120,  gameChoice, questionList);
+                }else{
+                    countdown(60,  gameChoice, questionList);
+                }  
+            })
+        
+            
         });
         
     }
@@ -1034,23 +1085,22 @@ $(document).ready(function () {
                 edListClone.splice(random, 1);
             }
         };
-        console.log(questionList);
     }
 
 
-    function calculateScore(gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption){
+    function calculateScore(gameChoice, questionList){
         let totalScore = 0;
         let correctOption = "";
-        const selectedOptions = [q1SelectedOption, q2SelectedOption, q3SelectedOption];
+        var selectedOptionsList = refreshSelectedOptionsList();
         for(let i = 0; i < 3; i++){
-            var opt = ""
+            var opt = "";
             if(gameChoice == "Guess Song"){
-                opt = opt.concat("songs-", selectedOptions[i].slice(-4))
+                opt = opt.concat("songs-", selectedOptionsList[i].slice(-4))
             }else{
-                opt = opt.concat("lyrics-", selectedOptions[i].slice(-4))
+                opt = opt.concat("lyrics-", selectedOptionsList[i].slice(-4))
             }
-            
             var option = questionList[i][opt];
+
             if(gameChoice == "Guess Song"){
                 correctOption = questionList[i]['songs-answer'];
             }else{
@@ -1063,7 +1113,7 @@ $(document).ready(function () {
         localStorage.setItem("score", totalScore);
     }
     
-    function countdown(seconds, gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption){
+    function countdown(seconds, gameChoice, questionList){
         var mins = Math.floor(seconds/60);
         var s = seconds - (mins * 60); 
         var timer = "";
@@ -1071,7 +1121,7 @@ $(document).ready(function () {
             timer = timer.concat("0",mins, " : 0", s);
         }
         else{
-            timer = timer.concat("0",mins, " : ", s);
+            timer = timer.concat("0",mins, ":", s);
         }
 
         $("#countdown span#time").text(timer);
@@ -1080,21 +1130,19 @@ $(document).ready(function () {
             s = 59;
         }
 
-        if(seconds > 0){
-            seconds -= 1;
-            setTimeout(function(){
-                console.log(timer);
-                countdown(seconds);
-            },1000)
-        }
-
         if(seconds == 0){
-            calculateScore(gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption);
+            calculateScore(gameChoice, questionList);
             setTimeout(function(){
                 window.location.href = "results.html";
             },500)
         }
-        
+
+        if(seconds > 0){
+            seconds -= 1;
+            setTimeout(function(){
+                countdown(seconds, gameChoice, questionList);
+            },1000)
+        }
     }
 
 
@@ -1104,6 +1152,7 @@ $(document).ready(function () {
     let q1SelectedOption = "";
     let q2SelectedOption = "";
     let q3SelectedOption = "";  
+    var selectedOptionsList = ["", "", ""];
 
     $('.options.q1').on('click', function() {
         $(".options.q1").css("background-color", "white");
@@ -1111,6 +1160,7 @@ $(document).ready(function () {
         $("#" + this.id).css("background-color", "#b8f0c5");
         $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
         q1SelectedOption = this.id;
+        selectedOptionsList[0] = this.id;
     });
     $('.options.q2').on('click', function() {
         $(".options.q2").css("background-color", "white");
@@ -1118,6 +1168,7 @@ $(document).ready(function () {
         $("#" + this.id).css("background-color", "#b8f0c5");
         $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
         q2SelectedOption = this.id;
+        selectedOptionsList[1] = this.id;
     });
     $('.options.q3').on('click', function() {
         $(".options.q3").css("background-color", "white");
@@ -1125,7 +1176,12 @@ $(document).ready(function () {
         $("#" + this.id).css("background-color", "#b8f0c5");
         $("#" + this.id).css("box-shadow", "2px 2px #b8f0c5");
         q3SelectedOption = this.id;
+        selectedOptionsList[2] = this.id;
     });
+
+    function refreshSelectedOptionsList(){
+        return selectedOptionsList;
+    }
 
     var click = 0;
     $(".hint-button").on('click', function() {
@@ -1198,29 +1254,21 @@ $(document).ready(function () {
     $("#difficulty-choice-name").text(difficultyChoice);
     $("#genre-choice-name").text(genreChoice);
     
-
     /*Calculate Score*/
     $("#game-submit-btn").on("click", function(e){
         e.preventDefault()
-        calculateScore(gameChoice, questionList, q1SelectedOption, q2SelectedOption, q3SelectedOption);
+        
+        calculateScore(gameChoice, questionList);
 
         setTimeout(function(){
             window.location.href = "results.html";
         },500)
         
     });
-    
+
     //getLink('all', 0, songList);
     $('#website').hide();
     $(".hint-content").hide();
     getQuestions(gameChoice, difficultyChoice, genreChoice, dataList, popList, hrList, edList, questionList);
 
-    if(difficultyChoice == "Easy"){
-        countdown(180);
-    }else if(difficultyChoice == "Medium"){
-        countdown(120);
-    }else{
-        countdown(60);
-    }   
-    
 });
