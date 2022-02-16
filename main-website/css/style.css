@@ -316,16 +316,35 @@ label{
   box-shadow: 0 6px 13px 1px #72727233;
 } 
 
+.needs-validation h2{
+  font-size: 2.5vw;
+}
+
+
 .form-header{
   display: flex;
   justify-content: center;
   align-items: center;
-  padding-bottom: 30px;
+  padding-bottom: 2vw;
 }
 
 .form-floating{
   padding-bottom: 5%;
 }
+
+.form-floating > label{
+  font-size: 1.5vw;
+}
+
+.form-floating .reply{
+  padding: 1rem 1rem;
+}
+
+.form-floating > .form-control{
+  height: 0%;
+  padding: 1.1rem 0.75rem;
+}
+
 
 .rating{
   display: flex;
@@ -395,20 +414,18 @@ textarea{
   margin-top: 15px;
   margin-bottom: 10px;
   display: flex;
-  height: 5vw;
 }
 
 .captcha-img{
-  width: 17vw;
+  width: 18vw;
   height: 4.8vw;
-  border-radius: 5px;
+  border-radius: 0.5vw;
 }
 
 .code{
   position: absolute;
   opacity: 0.7;
   top: 10%;
-  color: wheat;
   font-style: italic;
   text-align: center;
   letter-spacing: 10px;
@@ -428,9 +445,13 @@ textarea{
   color: #fff;
   cursor: pointer;
   background: #282936;
-  border-radius: 8%;
+  border-radius: 0.5vw;
   width: 10vw;
   height: 4.8vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
 }
 
 .fas{
@@ -442,7 +463,7 @@ textarea{
   width: 100%;
   position: relative;
   outline: none;
-  font-size: 15px;
+  font-size: 1.2vw;
   border: 1px solid #bfbfbf;
   padding-left: 10px
 }
@@ -464,7 +485,7 @@ textarea{
   position: absolute;   
   opacity: 0;
   pointer-events: none;
-  transform: translate(-116%, 3%);
+  font-size: 1.5vw;
 }
 
 .captcha input:valid + .check{
@@ -483,6 +504,12 @@ textarea{
   width: 100%;
   display: flex;
   justify-content: center;
+}
+
+.answer{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
 }
 
 button {
@@ -635,7 +662,7 @@ button {
   }
 
   .needs-validation{
-    padding: 10vw;
+    padding: 6vw;
     width: 70%;
   }
 
@@ -648,7 +675,7 @@ button {
   }
 
   .captcha-img{
-    width: 15.8vw;
+    width: 14.8vw;
   }
 
   .fas{
@@ -664,25 +691,44 @@ button {
   .wrapper .captcha-area{
     margin-top: 10px;
   }
+
+  .form-floating > .form-control, select{
+    height: calc(1.5rem + 6px);
+    padding: 0;
+  }
+
+  .form-floating .reply{
+    padding: 0.5rem 0.5rem;
+  }
+
+  .form-floating > label{
+    padding: 0.5rem 0.55rem;
+    font-size: 1.4vw;
+  }
+
+  .captcha{
+    margin-top: 0;
+  }
 }
 
 @media screen and (max-width: 700px){
   .wrapper header{
-    font-size: 1.5vw;
+    font-size: 1.3vw;
   }
 
   .reload{
     width: 5vw;
   }
 
-  .captcha-img{
-    width: 15.1vw;
-  }
 
   .code{
     font-size: 1.5vw;
     letter-spacing: 5px;
     top: 25%;
+  }
+
+  .fas{
+    font-size: 0.7rem;
   }
 }
 
@@ -701,8 +747,7 @@ button {
   }
 
   .needs-validation{
-    padding: 7vw; 
-    width: 70%
+    padding: 6.5vw; 
   }
 
   .captcha-img{
@@ -710,11 +755,21 @@ button {
   }
 
   .fas{
-    font-size: 1rem;
+    font-size: 1.3rem;
   }
 
   .code{
     font-size: 2.2vw;
+    letter-spacing: 7px;
+  }
+
+  .captcha input{
+    font-size: 1.2vw;
+  }
+
+  .form-floating > .form-control{
+    height: calc(3.1rem + 2px);
+    padding: 1.0rem 0.75rem;
   }
 }
 
@@ -746,7 +801,44 @@ button {
   }
 
   .rating label{
-    margin-right: 12px;
+    margin-right: 8px;
+  }
+
+  
+  .form-floating > .form-control, select{
+    height: 0%;
+  }
+
+  .form-floating > label{
+    font-size: 1.4vw;
+    padding: 0.4rem 0.55rem;
+  }
+
+  .captchaCode{
+    width: 75%;
+  }
+  
+
+  .reload{
+    width: 25%;
+  }
+
+  .fas{
+    font-size: 0.5rem;
+  }
+
+  .captcha-img{
+    width: 100%;
+  }
+
+  .captcha input{
+    font-size: 1vw;
+    padding-left: 5px;
+  }
+
+  .code{
+    letter-spacing: 3px;
+    top: 30%;
   }
 }
 

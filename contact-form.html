@@ -62,7 +62,9 @@
                     <label for="email">Enter your email:</label>
                 </div>
                 
-                <label for="rating">Rating:</label>               
+                <label for="rating">
+                    <h2>Rating:</h2>
+                </label>               
                 <span class="rating">
                     <input type="radio" name="star" id="star5" value="5">
                     <label for="star5"></label>
@@ -80,7 +82,7 @@
                 <div class="form-floating">
                     <textarea id="message" class="form-control" placeholder="Message to us" 
                     required></textarea>
-                    <label for="message">Message to us</label>
+                    <label for="message" class="reply">Message to us</label>
                     <div class="valid-feedback">Thank you!</div>
                     <div class="invalid-feedback">Please put NIL if you have no feedback 😊</div>
                 </div>  
@@ -95,7 +97,7 @@
                             <button class = "reload"><i class = "fas fa-redo-alt"></i></button>
                         </div>
                         
-                        <div>
+                        <div class="answer">
                             <input id = "text" maxlength = "6" type = "text" placeholder = "Enter code above" required >
                             <button class = "check">Check</button>
                         </div>                        

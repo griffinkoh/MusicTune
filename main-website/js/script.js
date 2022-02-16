@@ -39,9 +39,9 @@ $(document).ready(function(){
 
     function textareaAuto(){
         $('textarea').each(function () {
-            this.setAttribute('style', 'height:' + ('200') + 'px;overflow-y:hidden;');
+            this.setAttribute('style', 'height:' + ('15vw;') + 'overflow-y:hidden;');
           }).on('input', function () {
-            this.style.height = '202px';
+            this.style.height = '15.1vw';
             this.style.height = (this.scrollHeight) + 'px';
           });
     }
