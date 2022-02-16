@@ -1031,7 +1031,7 @@ $(document).ready(function () {
                     }
                 }else{
                     var source = "";
-                    source = source.concat(".../assets/photos/hints-for-hard-mode/")
+                    source = source.concat("assets/photos/hints-for-hard-mode/")
                     if(genreChoice == "Electronic/Dance"){
                         source = source.concat("electronic-dance/", questionList[i]["hard-hint"]);
                     }else if(genreChoice == "Hip Hop/Rap"){
@@ -1039,8 +1039,8 @@ $(document).ready(function () {
                     }else{
                         source = source.concat("pop/", questionList[i]["hard-hint"])
                     }
-                    console.log(source)
-                    $(".hint-content div img#" + hintImgId).attr("src", questionList[i][source]);
+
+                    $(".hint-content div img#" + hintImgId).attr("src", source);
                 }
                 
             }
