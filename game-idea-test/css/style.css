@@ -20,7 +20,6 @@ body#game-page {
   justify-content: center;
   align-content: center;
   padding-bottom: 10vh;
-  margin-top: 10vh;
 }
 
 .title {
@@ -45,6 +44,7 @@ body#game-page {
 .menu-container {
   width: 80vw;
   height: 100%;
+  margin-top: 10vh;
   padding-top: 5vh;
   padding-bottom: 10vh;
   display: flex;
@@ -110,6 +110,10 @@ body#game-page {
 @media screen and (max-width: 576px) {
   .title {
     font-size: 1.5rem;
+  }
+
+  .menu-container {
+    margin-top: 12rem;
   }
 
   .menu-container > div > p {
