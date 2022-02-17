@@ -616,9 +616,8 @@ button:hover .button-text {
   color: #fff;
 }
 
-
-@media screen and (max-width: 768px){
-  .checkbtn{
+@media screen and (max-width: 768px) {
+  .checkbtn {
     display: block;
   }
   nav ul {
@@ -872,9 +871,7 @@ button:hover .button-text {
   #toggle {
     display: none;
   }
-
 }
-
 
 /*Spotify api*/ /*
 #music1 {
@@ -987,5 +984,63 @@ footer a:hover {
 @media screen and (min-width: 1173px) {
   .finalNavBar {
     height: 80vh;
+  }
+}
+
+.top-10-songs {
+  margin: 10vh 5vw;
+  width: 90vw;
+  text-align: left;
+  box-shadow: 0px 8px 24px #f2f2f2;
+  padding: 10px;
+}
+
+#listen-on-spotify,
+th,
+td {
+  font-size: 8px;
+}
+
+td > img {
+  width: 20px;
+  height: 20px;
+}
+
+.top-10-title {
+  border-radius: 10px 10px 0px 0px;
+  font-size: 10px;
+  margin-bottom: 0;
+  text-align: center;
+  font-weight: 500;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 10px 0px;
+}
+
+@media screen and (min-width: 992px) {
+  .top-10-title {
+    font-size: 12px;
+  }
+
+  #listen-on-spotify,
+  th,
+  td {
+    font-size: 14px;
+  }
+
+  td > img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .top-10-title {
+    font-size: 14px;
+  }
+
+  #listen-on-spotify,
+  th,
+  td {
+    font-size: 16px;
   }
 }
