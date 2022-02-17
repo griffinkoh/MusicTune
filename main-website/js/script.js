@@ -16,10 +16,10 @@ $(document).ready(function(){
     timer();
 
     function menuButton(){
-        const toggle = document.getElementById('toggle');
+        var toggle = document.getElementById('toggle');
         toggle.onclick = function(){
             toggle.classList.toggle('active');
-        }
+        };
 
     }
      
@@ -28,12 +28,12 @@ $(document).ready(function(){
     function menuScrolling(){
         $('#check').click(function(){
             if ($(this).prop("checked") == true){
-                $('body').css("overflow", "hidden")
+                $('body').css("overflow", "hidden");
             }
             else{
-                $('body').css("overflow", "auto")
+                $('body').css("overflow", "auto");
             }
-        })
+        });
     }   
     menuScrolling();
 
@@ -49,14 +49,14 @@ $(document).ready(function(){
     textareaAuto();
 
     function captcha(){
-        const captcha = document.querySelector(".code"),
+        var captcha = document.querySelector(".code"),
         reload = document.querySelector(".reload"),
         inputField = document.getElementById('text'),
         check = document.querySelector(".check"),
         statusText = document.querySelector(".status");
 
         //characters possible combinations
-        let characters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O',
+        var characters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O',
                     'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd',
                     'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's',
                     't', 'u', 'v', 'w', 'x', 'y', 'z', 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, '!' , '@', '#',
@@ -65,7 +65,7 @@ $(document).ready(function(){
         //getting random generated captcha through formula
         function getCaptcha(){
             for (let i = 0; i < 6; i++){
-                let random = characters[Math.floor(Math.random() * characters.length)];
+                var random = characters[Math.floor(Math.random() * characters.length)];
                 captcha.innerText += `${random}`;
             }
         }
@@ -98,7 +98,7 @@ $(document).ready(function(){
                 statusText.style.color = "#ff0000";
                 statusText.innerText = "Captcha not matched. Please try again!";
             }    
-        })
+        });
     }
     
     captcha();
@@ -107,8 +107,8 @@ $(document).ready(function(){
     function checkValid() {
     
         //to get bootstrap class to change for form valid
-        var forms = document.querySelectorAll('.needs-validation')
-    
+        var forms = document.querySelectorAll('.needs-validation');
+          
         //to add new properties and add the new class 'was-validated' for showing of errors/correct inputs
         Array.prototype.slice.call(forms)
         //to loop over the forms for checking
@@ -116,21 +116,21 @@ $(document).ready(function(){
             form.addEventListener('submit', function (event) {
             if (!form.checkValidity()) {
                 //prevent page from refreshing and moving about
-                event.preventDefault()
+                event.preventDefault();
 
                 //prevent propagation of the current event
-                event.stopPropagation()
+                event.stopPropagation();
             }
             
             //adding in the new class
-            form.classList.add('was-validated')
-            }, false)
-        })
+            form.classList.add('was-validated');
+            }, false);
+        });
     }
 
     checkValid();
    
-})
+});
 
 const slideshowImages = document.querySelectorAll(".slideshowContainer .animate");
 

@@ -616,49 +616,6 @@ button:hover .button-text {
   color: #fff;
 }
 
-.perks{
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  background-color: #bfbfbf;
-  height: 500px;
-}
-
-.offers{
-  display: flex;
-  justify-content: center;
-  text-align: center;
-  align-items: center;
-  flex-wrap: wrap;
-  width: 14vw;
-  height: 20vw;
-  margin: 2vw;
-}
-
-.circleIcon{
-  background-color: #71E02C;
-  border-radius: 50%;
-  height: 14vw;
-  width: 14vw;
-}
-
-.offerText{
-  font-size: 1vw;
-  font-weight: 500;
-  position: relative;
-  top: 2vw;
-}
-
-.offers:nth-child(3) .offerText{
-  position: relative;
-  top: 1vw;
-}
-
-.offers:nth-child(5) .offerText{
-  position: relative;
-  top: 1vw;
-}
 
 @media screen and (max-width: 768px){
   .checkbtn{
