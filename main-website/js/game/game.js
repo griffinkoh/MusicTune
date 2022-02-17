@@ -1139,7 +1139,7 @@ $(document).ready(function () {
         if(seconds == 0){
             calculateScore(gameChoice, questionList);
             setTimeout(function(){
-                window.location.href = "results.html";
+                window.location.href = "../../../results.html";
             },500)
         }
 
