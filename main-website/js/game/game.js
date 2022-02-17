@@ -1033,13 +1033,13 @@ $(document).ready(function () {
                     }
                 }else{
                     var source = "";
-                    source = source.concat("assets/photos/hints-for-hard-mode/")
+                    source = source.concat("main-website/assets/game/photos/hints-for-hard-mode")
                     if(genreChoice == "Electronic/Dance"){
-                        source = source.concat("electronic-dance/", questionList[i]["hard-hint"]);
+                        source = source.concat("/electronic-dance/", questionList[i]["hard-hint"]);
                     }else if(genreChoice == "Hip Hop/Rap"){
-                        source = source.concat("hiphop-rap/", questionList[i]["hard-hint"])
+                        source = source.concat("/hiphop-rap/", questionList[i]["hard-hint"])
                     }else{
-                        source = source.concat("pop/", questionList[i]["hard-hint"])
+                        source = source.concat("/pop/", questionList[i]["hard-hint"])
                     }
 
                     $(".hint-content div img#" + hintImgId).attr("src", source);
