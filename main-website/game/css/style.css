@@ -11,9 +11,9 @@ span {
   display: inline-block;
 }
 
-body#game-page {
+/* body#game-page {
   overflow-y: hidden;
-}
+} */
 
 .menu {
   width: 100%;
