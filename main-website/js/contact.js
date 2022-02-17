@@ -1,22 +1,24 @@
 $(document).ready(function () {
 
-    let name = $('#name').val();
-    let email = $('#email').val()
-
+    let rating = "";
     $('.rating input').on('click', function(){
-        let rating = $('#' + this.id).val();
+        rating = $('#' + this.id).val();
     })
+    
 
-    $('.submit button').on('click', function(){
-        let message = $('#message').val();
+    $('.submit button').on('click', function(e){
         if($('.status').html() == 'You are not a robot!'){
-            var jsondata = 
+            let name = $('#name').val();
+            let email = $('#email').val();
+            let message = $('#message').val();
+
+            let jsondata = 
             {"name": name,
-             "email": email,
-             "rating": rating,
-             "message": message
+            "email": email,
+            "rating": rating,
+            "message": message
             };
-            console.log(jsondata);
+            
             var settings = {
             "async": true,
             "crossDomain": true,
@@ -32,7 +34,7 @@ $(document).ready(function () {
             }
 
             $.ajax(settings).done(function (response) {
-            console.log(response);
+                console.log(response);
             });
         }
     });
