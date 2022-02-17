@@ -6,6 +6,10 @@
   list-style: none;
 }
 
+.scrolling{
+  overflow: hidden;
+  position: relative;
+}
 #bg {
   position: fixed;
   width: 100%;
