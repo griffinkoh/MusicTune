@@ -1044,25 +1044,20 @@ $(document).ready(function () {
 
                     $(".hint-content div img#" + hintImgId).attr("src", source);
                 }
+
+                if(difficultyChoice == "Easy"){
+                    countdown(180, gameChoice, questionList);
+                }else if(difficultyChoice == "Medium"){
+                    countdown(120,  gameChoice, questionList);
+                }else{
+                    countdown(60,  gameChoice, questionList);
+                }  
+                
+                
                 
             }
             $('#bg').hide();
             $('#website').show(); 
-            let startGameCount = 0;
-            $('#start-game-btn').on("click", function(){
-                if(startGameCount == 0){
-                    if(difficultyChoice == "Easy"){
-                        countdown(180, gameChoice, questionList);
-                    }else if(difficultyChoice == "Medium"){
-                        countdown(120,  gameChoice, questionList);
-                    }else{
-                        countdown(60,  gameChoice, questionList);
-                    }  
-                    startGameCount = 1;
-                }
-            })
-        
-            
         });
         
     }
@@ -1139,7 +1134,7 @@ $(document).ready(function () {
         if(seconds == 0){
             calculateScore(gameChoice, questionList);
             setTimeout(function(){
-                window.location.href = "../../../results.html";
+                window.location.href = "results.html";
             },500)
         }
 
