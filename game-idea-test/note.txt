@@ -1,0 +1,2 @@
+All files in this folder, game-idea-test are duplicated into folder main-website. 
+Files will continue to be edited in folder main-website. Thank you.
