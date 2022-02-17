@@ -1,6 +1,6 @@
 body {
   /* scroll-behavior: smooth; */
-  /* overflow-x: hidden; */
+  overflow-x: hidden;
   overflow: hidden;
   color: white;
   background-color: #303136;
@@ -15,9 +15,9 @@ span {
   display: inline-block;
 }
 
-/* body#game-page {
+body#game-page {
   overflow-y: hidden;
-} */
+} 
 
 .menu {
   width: 100%;
