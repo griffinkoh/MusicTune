@@ -6,10 +6,6 @@
   list-style: none;
 }
 
-.scrolling{
-  overflow: hidden;
-  position: relative;
-}
 #bg {
   position: fixed;
   width: 100%;
@@ -107,6 +103,7 @@ nav ul {
   position: relative;
   right: 34px;
   z-index: 1;
+  overflow: hidden;
 }
 
 nav ul li {
