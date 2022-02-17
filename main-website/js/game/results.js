@@ -7,7 +7,7 @@ $(document).ready(function () {
 
     $("#exit-game").on("click", function(e){
         setTimeout(function(){
-            window.location.href = "../../index.html";
+            window.location.href = "index.html";
         },500
         )
     });
