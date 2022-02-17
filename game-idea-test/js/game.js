@@ -1046,14 +1046,18 @@ $(document).ready(function () {
             }
             $('#bg').hide();
             $('#website').show(); 
+            let startGameCount = 0;
             $('#start-game-btn').on("click", function(){
-                if(difficultyChoice == "Easy"){
-                    countdown(180, gameChoice, questionList);
-                }else if(difficultyChoice == "Medium"){
-                    countdown(120,  gameChoice, questionList);
-                }else{
-                    countdown(60,  gameChoice, questionList);
-                }  
+                if(startGameCount == 0){
+                    if(difficultyChoice == "Easy"){
+                        countdown(180, gameChoice, questionList);
+                    }else if(difficultyChoice == "Medium"){
+                        countdown(120,  gameChoice, questionList);
+                    }else{
+                        countdown(60,  gameChoice, questionList);
+                    }  
+                    startGameCount = 1;
+                }
             })
         
             
