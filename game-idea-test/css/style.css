@@ -80,6 +80,7 @@ body#game-page {
 
 .choice > button {
   width: 30%;
+  min-width: 10rem;
   padding: 10px 20px;
 }
 
@@ -97,12 +98,34 @@ body#game-page {
 .start-game > button {
   margin-top: 2rem;
   width: 50%;
+  min-width: 8rem;
   background-color: #1aa7ec;
 }
 
 .prompt {
   color: red;
   visibility: hidden;
+}
+
+@media screen and (max-width: 576px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .menu-container > div > p {
+    font-size: 18px;
+  }
+
+  .choose-game > button#guess-song,
+  .choose-game > button#lyrics,
+  .choose-genre > button:nth-child(2),
+  .choose-difficulty > button:nth-child(2) {
+    margin: 1rem 0 0 0;
+  }
+
+  .choice > button {
+    width: 50%;
+  }
 }
 
 /*Game page first section*/
@@ -123,6 +146,7 @@ body#game-page {
   justify-content: center;
   align-items: center;
   background-color: #fdfffc;
+  color: black;
 }
 
 .game-info > a {
