@@ -616,7 +616,6 @@ button:hover .button-text {
   color: #fff;
 }
 
-<<<<<<< HEAD
 .perks{
   width: 100%;
   display: flex;
@@ -663,10 +662,6 @@ button:hover .button-text {
 
 @media screen and (max-width: 768px){
   .checkbtn{
-=======
-@media screen and (max-width: 768px) {
-  .checkbtn {
->>>>>>> 1fdddbe0c1bff166a1aa2ada56d9c4b2f3cddd24
     display: block;
   }
   nav ul {
@@ -921,12 +916,9 @@ button:hover .button-text {
     display: none;
   }
 
-<<<<<<< HEAD
 }
 
 
-=======
->>>>>>> 1fdddbe0c1bff166a1aa2ada56d9c4b2f3cddd24
 /*Spotify api*/ /*
 #music1 {
   background-color: white;
