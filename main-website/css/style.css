@@ -98,9 +98,9 @@ nav a {
   left: 38%;
 }
 
-nav ul{
+nav ul {
   position: relative;
-  right: 34px; 
+  right: 34px;
   z-index: 1;
 }
 
@@ -133,10 +133,10 @@ nav ul li a:hover {
   display: none;
 }
 
-.nav-photo{
+.nav-photo {
   width: 118px;
   height: 39px;
-} 
+}
 
 #website {
   display: none;
@@ -188,7 +188,7 @@ nav ul li a:hover {
   transform: translateY(0px) rotate(-45deg);
 }
 
-.hide{
+.hide {
   position: absolute;
   left: -100vh;
 }
@@ -208,7 +208,7 @@ nav ul li a:hover {
   justify-content: center;
 }
 
-.bouncing{
+.bouncing {
   animation: bouncing 2s infinite;
   color: #00efff;
   font-size: 2rem;
@@ -217,7 +217,11 @@ nav ul li a:hover {
 }
 
 @keyframes bouncing {
-  0%, 20%, 50%, 80%, 100% {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
     transform: translateY(0);
   }
   40% {
@@ -228,7 +232,7 @@ nav ul li a:hover {
   }
 }
 
-.header{
+.header {
   background-color: #00efff;
   height: 14vw;
   width: 100%;
@@ -238,12 +242,12 @@ nav ul li a:hover {
   padding: 63px 0 36px 0;
 }
 
-h3{
+h3 {
   margin: 0;
 }
 
-.about{
-  background-color:#00efff;
+.about {
+  background-color: #00efff;
   width: 100%;
   height: 100%;
   display: flex;
@@ -254,9 +258,9 @@ h3{
   padding-bottom: 10vw;
 }
 
-.container{
+.container {
   width: 35%;
-  height: 17vw;;
+  height: 17vw;
   background-color: black;
   color: white;
   border-radius: 3vw;
@@ -267,12 +271,12 @@ h3{
   box-shadow: 0.5vw 0.5vw #ededed;
 }
 
-.about-photo{
+.about-photo {
   width: 25vw;
   height: 65vh;
 }
 
-.aboutText{
+.aboutText {
   text-align: center;
   margin: 0px;
   position: relative;
@@ -281,91 +285,89 @@ h3{
   font-size: 1rem;
 }
 
-.videoContainer{
+.videoContainer {
   width: 100%;
   background-color: #00efff;
 }
 
-.videoSection{
+.videoSection {
   height: 322px;
   background-color: #00efff;
 }
 
-video{
+video {
   display: block;
 }
 
 video::-webkit-media-controls {
-  display:none !important;
+  display: none !important;
 }
 
-label{
+label {
   display: inline-block;
 }
 
-.form-container{
+.form-container {
   display: flex;
   justify-content: center;
   padding-top: 10%;
   padding-bottom: 10%;
 }
- 
-.needs-validation{
+
+.needs-validation {
   padding: 5vw;
   width: 80%;
   box-shadow: 0 6px 13px 1px #72727233;
-} 
+}
 
-.needs-validation h2{
+.needs-validation h2 {
   font-size: 2.5vw;
 }
 
-
-.form-header{
+.form-header {
   display: flex;
   justify-content: center;
   align-items: center;
   padding-bottom: 2vw;
 }
 
-.form-floating{
+.form-floating {
   padding-bottom: 5%;
 }
 
-.form-floating > label{
+.form-floating > label {
   font-size: 1.5vw;
 }
 
-.form-floating .reply{
+.form-floating .reply {
   padding: 1rem 1rem;
 }
 
-.form-floating > .form-control{
+.form-floating > .form-control {
   height: 0%;
   padding: 1.1rem 0.75rem;
 }
 
-
-.rating{
+.rating {
   display: flex;
   width: 100%;
   flex-direction: row-reverse;
   justify-content: flex-end;
   padding-bottom: 5%;
 }
-.rating input{
+.rating input {
   display: none;
 }
 
-.rating label{
+.rating label {
   display: block;
   cursor: pointer;
   margin-right: 32px;
   color: rgba(248, 220, 42, 0.8);
 }
 
-.rating label:before{
-  content: '\f005';
+.rating label:before {
+  content: "\f005";
   font-family: "Font Awesome 5 Free";
   position: relative;
   font-size: 30px;
@@ -374,18 +376,17 @@ label{
 
 .rating label:hover,
 .rating label:hover ~ label,
-.rating input:checked ~ label
-{
-  font-weight: 900; 
-  content: '\f005';
+.rating input:checked ~ label {
+  font-weight: 900;
+  content: "\f005";
   text-shadow: 0 2px 5px rgba(252, 227, 67, 0.8);
 }
 
-textarea{
+textarea {
   height: 20px;
 }
 
-.captcha{
+.captcha {
   width: 100%;
   display: flex;
   justify-content: center;
@@ -393,36 +394,36 @@ textarea{
   margin-top: 20px;
 }
 
-.captchaCode{
+.captchaCode {
   position: relative;
   display: flex;
   justify-content: center;
 }
 
-.wrapper{
+.wrapper {
   width: 26vw;
   background-color: #fff;
   padding: 20px;
 }
 
-.wrapper header{
-  text-align: center;   
+.wrapper header {
+  text-align: center;
   font-size: 2vw;
 }
 
-.wrapper .captcha-area{
+.wrapper .captcha-area {
   margin-top: 15px;
   margin-bottom: 10px;
   display: flex;
 }
 
-.captcha-img{
+.captcha-img {
   width: 18vw;
   height: 4.8vw;
   border-radius: 0.5vw;
 }
 
-.code{
+.code {
   position: absolute;
   opacity: 0.7;
   top: 10%;
@@ -434,12 +435,12 @@ textarea{
   font-size: 2.5vw;
 }
 
-.code::selection{
+.code::selection {
   color: none;
   background: none;
 }
 
-.reload{
+.reload {
   border: none;
   outline: none;
   color: #fff;
@@ -451,29 +452,28 @@ textarea{
   display: flex;
   justify-content: center;
   align-items: center;
-
 }
 
-.fas{
+.fas {
   font-size: 1.5em;
 }
 
-.captcha input{
+.captcha input {
   height: 3vw;
   width: 100%;
   position: relative;
   outline: none;
   font-size: 1.2vw;
   border: 1px solid #bfbfbf;
-  padding-left: 10px
+  padding-left: 10px;
 }
 
-.captcha input:is(:focus, :valid){
+.captcha input:is(:focus, :valid) {
   padding-left: 19px;
   border: 2px solid #282936;
 }
 
-.check{
+.check {
   border: none;
   color: #fff;
   cursor: pointer;
@@ -482,31 +482,31 @@ textarea{
   width: 6vw;
   height: 2vw;
   margin: 5px;
-  position: absolute;   
+  position: absolute;
   opacity: 0;
   pointer-events: none;
   font-size: 1.5vw;
 }
 
-.captcha input:valid + .check{
+.captcha input:valid + .check {
   opacity: 1;
   pointer-events: auto;
 }
 
-.status{
+.status {
   display: none;
   font-size: 10px;
   text-align: center;
-  margin: 14px 0 -5px 0;   
+  margin: 14px 0 -5px 0;
 }
 
-.submit{
+.submit {
   width: 100%;
   display: flex;
   justify-content: center;
 }
 
-.answer{
+.answer {
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -525,14 +525,14 @@ button {
   font-size: inherit;
   font-family: inherit;
   border: #282936;
- }
- 
- button.submitButton {
+}
+
+button.submitButton {
   width: 12rem;
   height: auto;
- }
- 
- button.submitButton .circle {
+}
+
+button.submitButton .circle {
   -webkit-transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   position: relative;
@@ -542,9 +542,9 @@ button {
   height: 3rem;
   background: #282936;
   border-radius: 1.625rem;
- }
- 
- button.submitButton .circle .icon {
+}
+
+button.submitButton .circle .icon {
   -webkit-transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   position: absolute;
@@ -552,18 +552,18 @@ button {
   bottom: 0;
   margin: auto;
   background: #fff;
- }
- 
- button.submitButton .circle .icon.arrow {
+}
+
+button.submitButton .circle .icon.arrow {
   -webkit-transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   left: 0.625rem;
   width: 1.125rem;
   height: 0.125rem;
   background: none;
- }
- 
- button.submitButton .circle .icon.arrow::before {
+}
+
+button.submitButton .circle .icon.arrow::before {
   position: absolute;
   content: "";
   top: -0.29rem;
@@ -573,11 +573,11 @@ button {
   border-top: 0.125rem solid #fff;
   border-right: 0.125rem solid #fff;
   -webkit-transform: rotate(45deg);
-      -ms-transform: rotate(45deg);
-          transform: rotate(45deg);
- }
- 
- button.submitButton .button-text {
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+button.submitButton .button-text {
   -webkit-transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
   position: absolute;
@@ -598,28 +598,28 @@ button {
   border-radius: 0 1.625rem 1.625rem 0;
   border-width: 2px;
   border-left: none;
- }
- 
- button:hover .circle {
+}
+
+button:hover .circle {
   width: 100%;
- }
- 
- button:hover .circle .icon.arrow {
+}
+
+button:hover .circle .icon.arrow {
   background: #fff;
   -webkit-transform: translate(1rem, 0);
-      -ms-transform: translate(1rem, 0);
-          transform: translate(1rem, 0);
- }
- 
- button:hover .button-text {
-  color: #fff;
- }
+  -ms-transform: translate(1rem, 0);
+  transform: translate(1rem, 0);
+}
 
-@media screen and (max-width: 768px){
-  .checkbtn{
+button:hover .button-text {
+  color: #fff;
+}
+
+@media screen and (max-width: 768px) {
+  .checkbtn {
     display: block;
   }
-  nav ul{
+  nav ul {
     width: 100%;
     height: 100vh;
     background: #001f25;
@@ -630,250 +630,247 @@ button {
     top: 40px;
   }
 
-  nav ul li{
+  nav ul li {
     display: block;
     line-height: 50px;
   }
 
-  a:hover, a.active{
+  a:hover,
+  a.active {
     background-color: none;
     color: aliceblue;
   }
-  #check:checked ~ ul{
+  #check:checked ~ ul {
     left: 0;
   }
 
-  .header{
+  .header {
     padding: 10px 0 0 0;
   }
 
-  h3{
+  h3 {
     font-size: 1.5rem;
   }
 
-  .about-photo{
+  .about-photo {
     height: 135px;
     width: 135px;
   }
 
-  .aboutText{
+  .aboutText {
     right: 12px;
     font-size: 10px;
   }
 
-  .needs-validation{
+  .needs-validation {
     padding: 6vw;
     width: 70%;
   }
 
-  .rating label::before{
+  .rating label::before {
     font-size: 18px;
   }
-  
-  .rating label{
+
+  .rating label {
     margin-right: 25px;
   }
 
-  .captcha-img{
+  .captcha-img {
     width: 14.8vw;
   }
 
-  .fas{
+  .fas {
     font-size: 1rem;
   }
 
-  .code{
+  .code {
     font-size: 1.7vw;
     top: 22%;
     letter-spacing: 8px;
   }
 
-  .wrapper .captcha-area{
+  .wrapper .captcha-area {
     margin-top: 10px;
   }
 
-  .form-floating > .form-control, select{
+  .form-floating > .form-control,
+  select {
     height: calc(1.5rem + 6px);
     padding: 0;
   }
 
-  .form-floating .reply{
+  .form-floating .reply {
     padding: 0.5rem 0.5rem;
   }
 
-  .form-floating > label{
+  .form-floating > label {
     padding: 0.5rem 0.55rem;
     font-size: 1.4vw;
   }
 
-  .captcha{
+  .captcha {
     margin-top: 0;
   }
 }
 
-@media screen and (max-width: 700px){
-  .wrapper header{
+@media screen and (max-width: 700px) {
+  .wrapper header {
     font-size: 1.3vw;
   }
 
-  .reload{
+  .reload {
     width: 5vw;
   }
 
-
-  .code{
+  .code {
     font-size: 1.5vw;
     letter-spacing: 5px;
     top: 25%;
   }
 
-  .fas{
+  .fas {
     font-size: 0.7rem;
   }
 }
 
-@media screen and (min-width: 769px) and (max-width: 992px){
-  nav ul{
+@media screen and (min-width: 769px) and (max-width: 992px) {
+  nav ul {
     font-size: 13px;
   }
 
-  .aboutText{
+  .aboutText {
     right: 10px;
     font-size: 11px;
   }
 
-  .footerButtons{
+  .footerButtons {
     font-size: 8px;
   }
 
-  .needs-validation{
-    padding: 6.5vw; 
+  .needs-validation {
+    padding: 6.5vw;
   }
 
-  .captcha-img{
+  .captcha-img {
     width: 16.8vw;
   }
 
-  .fas{
+  .fas {
     font-size: 1.3rem;
   }
 
-  .code{
+  .code {
     font-size: 2.2vw;
     letter-spacing: 7px;
   }
 
-  .captcha input{
+  .captcha input {
     font-size: 1.2vw;
   }
 
-  .form-floating > .form-control{
+  .form-floating > .form-control {
     height: calc(3.1rem + 2px);
-    padding: 1.0rem 0.75rem;
+    padding: 1rem 0.75rem;
   }
 }
 
-@media screen and (max-width: 576px){
-
-  .slideshowContainer{
+@media screen and (max-width: 576px) {
+  .slideshowContainer {
     height: 240px;
   }
 
-  .animate{
+  .animate {
     height: 240px;
   }
 
-  .about{
+  .about {
     column-gap: 3vw;
   }
 
-  .aboutText{
+  .aboutText {
     font-size: 8px;
     right: 5px;
   }
 
-  h3{
+  h3 {
     font-size: 1rem;
   }
-  
-  .rating label:before{
+
+  .rating label:before {
     font-size: 13px;
   }
 
-  .rating label{
+  .rating label {
     margin-right: 8px;
   }
 
-  
-  .form-floating > .form-control, select{
+  .form-floating > .form-control,
+  select {
     height: 0%;
   }
 
-  .form-floating > label{
+  .form-floating > label {
     font-size: 1.4vw;
     padding: 0.4rem 0.55rem;
   }
 
-  .captchaCode{
+  .captchaCode {
     width: 75%;
   }
-  
 
-  .reload{
+  .reload {
     width: 25%;
   }
 
-  .fas{
+  .fas {
     font-size: 0.5rem;
   }
 
-  .captcha-img{
+  .captcha-img {
     width: 100%;
   }
 
-  .captcha input{
+  .captcha input {
     font-size: 1vw;
     padding-left: 5px;
   }
 
-  .code{
+  .code {
     letter-spacing: 3px;
     top: 30%;
   }
 }
 
-@media screen and (max-width: 450px){
-  nav a{
+@media screen and (max-width: 450px) {
+  nav a {
     left: 30%;
   }
 }
 
-@media screen and (min-width: 769px){
-  .nav-photo{
+@media screen and (min-width: 769px) {
+  .nav-photo {
     width: 118px;
     height: 39px;
   }
 
-  nav a{
+  nav a {
     position: relative;
     top: 21px;
     left: 5%;
   }
 
-  nav ul{
+  nav ul {
     float: right;
   }
 
-  nav ul li a{
+  nav ul li a {
     top: 30px;
   }
 
-  #toggle{
-    display: none ;
+  #toggle {
+    display: none;
   }
 }
-
-
 
 /*Spotify api*/ /*
 #music1 {
@@ -915,7 +912,7 @@ button {
 */
 
 /*Footer*/
-.finalNavBar{
+.finalNavBar {
   background-color: #231f20;
   display: flex;
   flex-wrap: wrap;
@@ -923,13 +920,13 @@ button {
   height: 166vh;
 }
 
-footer h2{
+footer h2 {
   font-size: 1.5em;
   letter-spacing: 0em;
   margin-bottom: 20px;
 }
 
-.footerButtons{
+.footerButtons {
   font-size: 12px;
   color: white;
   display: flex;
@@ -938,53 +935,53 @@ footer h2{
   margin-bottom: 0px;
 }
 
-div > a{
+div > a {
   margin-bottom: 8px;
 }
 
-footer a{
+footer a {
   text-decoration: none;
-  color:white;
+  color: white;
 }
 
-footer a:hover{
+footer a:hover {
   text-decoration: underline;
   color: white;
 }
 
-.downloadButton{
-  width: 9vw;
-  height: 7vh;
+.downloadButton {
+  width: 8rem;
+  height: 3rem;
 }
 
-.follow{
+.follow {
   width: 100%;
   background-color: #231f20;
   color: white;
 }
 
-.footerHeader{
+.footerHeader {
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.followButtons{
+.followButtons {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
 }
 
-.logo{
+.logo {
   width: 22px;
   height: 22px;
   margin: 20px 50px 50px;
 }
 
-@media screen and (min-width: 1173px){
-  .finalNavBar{
+@media screen and (min-width: 1173px) {
+  .finalNavBar {
     height: 80vh;
   }
 }
