@@ -13,18 +13,13 @@ span {
 
 .menu {
   width: 100%;
-  height: 100vh;
+  height: 98vh;
   display: flex;
   justify-content: center;
   align-content: center;
   padding-bottom: 10vh;
 }
 
-.game-title {
-  font-size: 2.5rem;
-  font-family: franklin-gothic-urw, sans-serif;
-  font-weight: 700;
-}
 
 .menu-container > * {
   margin-top: 2rem;
@@ -336,7 +331,7 @@ span {
 }
 
 p#note {
-  font-size: 10px;
+  font-size: 1.4vw;
   color: red;
   position: relative;
   z-index: 3;
