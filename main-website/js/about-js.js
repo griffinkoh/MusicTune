@@ -504,7 +504,11 @@ function getData(){
                 albumList.push(response[i])
             }     
         }
+        // load all charts when data are all loaded
         loadCharts();
+
+        // hide loading annimation when data are all loaded
+        $('#bg').hide();
       });
 }
 
