@@ -12,7 +12,7 @@
         <link href="main-website/css/normalize.css" rel="stylesheet">
         <link href="main-website/css/style.css" rel="stylesheet">
 
-        <title>Testing Spotfiy Charts API</title>
+        <title>Top 10 Charts</title>
     </head>
     <body>
         <nav>   
@@ -30,20 +30,56 @@
             </ul>                
         </nav>
         <div id = "about-first-section">
-            <img>
+            <video controls autoplay loop muted class = "videoContainer">
+                <source src = "main-website/assets/videos/listening-is-everything.mp4" type = "video/mp4"
+                alt="listening is everything video" class="video">
+            </video>
         </div>
         <div class = "top-10-songs">
-            <div class = "top-10-title">
-                <p>Weekly Top 10 Songs</p>
+            <div class = "top-10-title" id = "top-10-song-title">
+                <p>Top 10 Songs of 2021</p>
             </div>
         
-            <table class = "table" id = "ranking">
+            <table class = "table" id = "songRanking">
                 <thead>
                     <th class = "pos">Position</th>
-                    <th class = "song-cover">Song</th>
-                    <th class = "song-title"></th>
-                    <th class = "stream">Streams</th>
+                    <th class = "chartsImage"></th>
+                    <th class = "song-title">Song</th>
                     <th class = "listen"></th>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+        <div>
+            <div class = "top-10-title" id = "top-10-artists-title">
+                <p>Top 10 Artists of 2021</p>
+            </div>
+              
+            <table class = "table" id = "artistsRanking">
+                <thead>
+                    <th class = "pos">Position</th>
+                    <th class = "chartsImage"></th>
+                    <th class = "artists-name">Artist</th>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+        <div>
+            <div class = "top-10-title" id = "top-10-album-title">
+                <p>Top 10 Albums of 2021</p>
+            </div>
+            <table class = "table" id = "albumRanking">
+                <thead>
+                    <th class = "pos">Position</th>
+                    <th class = "chartsImage"></th>
+                    <th class = "album-name">Album</th>
+                    <th class = "artists-name">Artist(s)</th>
                 </thead>
 
                 <tbody>
