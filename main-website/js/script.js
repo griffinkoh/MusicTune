@@ -41,7 +41,7 @@ $(document).ready(function(){
         $('textarea').each(function () {
             this.setAttribute('style', 'height:' + ('15vw;') + 'overflow-y:hidden;');
           }).on('input', function () {
-            this.style.height = '15.1vw';
+            this.style.height = '15.2vw';
             this.style.height = (this.scrollHeight) + 'px';
           });
     }

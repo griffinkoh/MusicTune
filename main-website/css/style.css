@@ -316,9 +316,46 @@ label {
   padding-bottom: 10%;
 }
 
+.form-control{
+  font-size: 1.3vw;
+}
+
+.form-floating > label{
+  font-size: 1.3vw;
+}
+
+.form-floating>.form-control:focus, .form-floating>.form-control:not(:placeholder-shown){
+  padding-top: 2.5vw;
+  padding-bottom: 0.625vw;
+}
+
+.form-floating>.form-control:focus~label, 
+.form-floating>.form-control:not(:placeholder-shown)~label, 
+.form-floating>.form-select~label{
+  transform: scale(0.85) translateY(-.7vw) translateX(.15vw)
+
+}
+
+.form-floating .form-control {
+  padding: 1.4vw 1vw;
+  height: 4.8vw;
+}
+
+.form-floating > label{
+  padding: 1.4vw 1vw;
+}
+
+.form-floating>.form-control, .form-floating>.form-select {
+  height: 4.8vw;
+}
+
+.form-floating input{
+  height: 4.8vw;
+}
+
 .needs-validation {
   padding: 5vw;
-  width: 80%;
+  width: 70%;
   box-shadow: 0 6px 13px 1px #72727233;
 }
 
@@ -337,18 +374,6 @@ label {
   padding-bottom: 5%;
 }
 
-.form-floating > label {
-  font-size: 1.5vw;
-}
-
-.form-floating .reply {
-  padding: 1rem 1rem;
-}
-
-.form-floating > .form-control {
-  height: 0%;
-  padding: 1.1rem 0.75rem;
-}
 
 .rating {
   display: flex;
@@ -384,10 +409,6 @@ label {
   text-shadow: 0 2px 5px rgba(252, 227, 67, 0.8);
 }
 
-textarea {
-  height: 20px;
-}
-
 .captcha {
   width: 100%;
   display: flex;
@@ -417,6 +438,7 @@ textarea {
   margin-top: 15px;
   margin-bottom: 10px;
   display: flex;
+  width: 10vw;
 }
 
 .captcha-img {
@@ -694,20 +716,6 @@ button:hover .button-text {
     margin-top: 10px;
   }
 
-  .form-floating > .form-control,
-  select {
-    height: calc(1.5rem + 6px);
-    padding: 0;
-  }
-
-  .form-floating .reply {
-    padding: 0.5rem 0.5rem;
-  }
-
-  .form-floating > label {
-    padding: 0.5rem 0.55rem;
-    font-size: 1.4vw;
-  }
 
   .captcha {
     margin-top: 0;
@@ -769,10 +777,6 @@ button:hover .button-text {
     font-size: 1.2vw;
   }
 
-  .form-floating > .form-control {
-    height: calc(3.1rem + 2px);
-    padding: 1rem 0.75rem;
-  }
 }
 
 @media screen and (max-width: 576px) {
@@ -795,16 +799,6 @@ button:hover .button-text {
 
   .rating label {
     margin-right: 8px;
-  }
-
-  .form-floating > .form-control,
-  select {
-    height: 0%;
-  }
-
-  .form-floating > label {
-    font-size: 1.4vw;
-    padding: 0.4rem 0.55rem;
   }
 
   .captchaCode {
