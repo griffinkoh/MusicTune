@@ -8,12 +8,25 @@ Project Name: MusicTune
 Project idea: Music guessing game
 
 Overview: 
-This app provides a snippet of a song to allow the user to fill in the missing blanks of different songs which consists of different levels and many songs to choose from. The website also allow users to find out more about each genre. Users can easily navigate through the different pages with the navigations tab. Users would be able to test their music knowledge by playing the music quiz with varying difficulties. There will also be a page to promote Spotify and links for users to download the application. Users could also check the top charts of music.
+The goal of this website is to allow people to understand spotify better and what are the beenfits of using it. The game provided uses the songs provided by spotify so that users could experience what spotify offers. Based on the differnt genres available, users will be able to have a broader experience as they can try out different music to see if it suits them.
 
-There will be a contact form to allow users to provide us feedback or any queries if they have. They can also rate our website.
+This website provides a snippet of a song to allow the user to fill in the missing blanks of different songs which consists of different levels and many songs to choose from. The website also allow users to find out more about each genre. Users can easily navigate through the different pages with the navigations tab. Users would be able to test their music knowledge by playing the music quiz with varying difficulties. There will also be a page to promote Spotify and links for users to download the application. Users could also check the top charts of music. There will be a contact form to allow users to provide us feedback or any queries if they have. They can also rate our website.
 
 ## Design Process
--TBC
+Our color theme for this website is mainly white, black and green. The color theme is decided to match spotify's color theme as this is a spotify made website. A loading screen is designed for simple loading animations to different parts of the webpages. Since a first good impression is needed for all websites, a visually appealing would be the right choice. Next, for the responsive navigation bar, we used a hamburger menu followed by an 'X' if pressed to give the impression that the menu could be closed. We also used a neon theme to make the menu bar more attractive. The footer is to allow users to navigate to other pages easily and follow or download spotify after looking through the website.
+
+Index.html:
+For the home page, we decided to use a slideshow to showcase the different features of spotify. For the about MusicTune section, we used lottie icons to provide animations to get the user to feel more involved and would scroll through the page. The about spotify section uses the same concept as well. The design process of the boxes is to use a simple yet attractive design and make it 3D as it would look as if it is protruding out. We did a 2 coloumn design to as we feel it would give users the best view of the information.
+Finally, there is a video which is played in a loop and autoplay to tell users more of what spotify is about.
+
+About.html:
+This webpage features the top charts of spotify.
+
+Menu.html:
+This webpage is made of buttons to allow users to navigate to the choices of their games. The game modes, guess a song and fill in lyrics is provided for users to play different styles and have for fun. They can also choose their genre followed by the difficulty of their choice. To reduce the creation of mulitple html sites, based on the choices the users choose, we would design a single html site to fit their choices.
+
+Game.html:
+This page is the main game. We added instructions to allow users to understand how to play the game. For the different difficulties, they will have different times and different type of answers or hints.
  
 ## Feature ideas
 - Feature 1 - Responsive navigation bar at the home page for easy navigation around the website

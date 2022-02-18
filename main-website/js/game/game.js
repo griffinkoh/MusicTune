@@ -1196,7 +1196,7 @@ $(document).ready(function () {
     // hint button
     var click = 0;
     $(".hint-button").on('click', function() {
-        var id = this.id.slice(0,3);
+        var id = this.id.slice(0,3);    
         id = id.concat("hint-content")
         var questionId = this.id.slice(0,2);
         if(click == 0){
