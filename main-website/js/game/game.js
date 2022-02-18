@@ -15,6 +15,7 @@ $(document).ready(function () {
     // restDB songs x-apikey = "6205ab791b941c73ff397a5c" 
 
     
+    // data of songs to use
     let songList = [
         {   
             "title": "Faded",
@@ -187,6 +188,7 @@ $(document).ready(function () {
             return artists;
     }
 
+    // data for questions
     // hard hint will contain the name of the photo that will be use
     var dataList = [
         {
@@ -851,6 +853,7 @@ $(document).ready(function () {
         }
     ];
     
+    // refresh dataList to update it
     function refreshdataList(dataList, titleList, linkList, albumList, artistsList){
         for (let i = 0; i < dataList.length; i++) {
             dataList[i]['song-title'] =  titleList[i];
@@ -860,6 +863,7 @@ $(document).ready(function () {
         }
     }
 
+    // get data of songs using Spotify API
     function getSong(url){
 
         const settings = {
@@ -920,6 +924,7 @@ $(document).ready(function () {
         getSong(url);
     }
 
+    // add questions to restDB
     function addQuestion(data){
   
         var jsondata = data;
@@ -942,6 +947,7 @@ $(document).ready(function () {
         });
     }
 
+    // get data of questions from restDB
     function getQuestions(gameChoice, difficultyChoice, genreChoice, dataList, popList, hrList, edList, questionList){
         var settings = {
             "async": true,
@@ -963,6 +969,7 @@ $(document).ready(function () {
             hrList = [];
             edList = [];
 
+            // sort data according to genre
             for (let i = 0; i < songList.length; i++) {
                 if(response[i].genre == "Pop"){
                     popList.push(response[i]);
@@ -973,18 +980,18 @@ $(document).ready(function () {
                 }
 
                 if(i == songList.length - 1){
-                    chooseQuestions(genreChoice, dataList, questionList, popList, hrList, edList);
+                    chooseQuestions(genreChoice, dataList, questionList, popList, hrList, edList); // genereate questions to be used
                 }
             }
-            var answerList = [];
+            var answerList = []; // contains answer for questions
             for (let i = 0; i < questionList.length; i++) {
-                if(gameChoice == "Guess Song"){
+                if(gameChoice == "Guess Song"){ // for guess song
                     answerList.push(questionList[i]['songs-answer']);
                     var q = i + 1; // for question and option number
-                    $("#q" + q + "-music").attr("src", questionList[i].link);
-                    $("#q" + q + "-question").text(questionList[i]['songs-question']);
+                    $("#q" + q + "-music").attr("src", questionList[i].link); // music
+                    $("#q" + q + "-question").text(questionList[i]['songs-question']); // question
 
-                    for (let j = 0; j < 4; j++) {
+                    for (let j = 0; j < 4; j++) { // options
                         var id = "";
                         var o = j + 1;
                         id = id.concat("#", "q", q ,"-opt", o); 
@@ -992,13 +999,13 @@ $(document).ready(function () {
                         option = option.concat("songs-opt", o);
                         $(id).html(questionList[i][option]);
                     }
-                }else{
+                }else{ // for fill in the lyrics
                     answerList.push(questionList[i]['lyrics-answer']);
                     var q = i + 1;
-                    $("#q" + q + "-music").attr("src", questionList[i].link);
-                    $("#q" + q + "-question").text(questionList[i]['lyrics-question']);
+                    $("#q" + q + "-music").attr("src", questionList[i].link); // music
+                    $("#q" + q + "-question").text(questionList[i]['lyrics-question']); // question
 
-                    for (let j = 0; j < 4; j++) {
+                    for (let j = 0; j < 4; j++) { //options
                         var id = "";
                         var o = j + 1;
                         id = id.concat("#", "q", q ,"-opt", o); 
@@ -1014,22 +1021,22 @@ $(document).ready(function () {
                 hintContentId = hintContentId.concat(q);
 
                 if(difficultyChoice == "Easy" || difficultyChoice == "Medium"){
-                    $(".hint-content div img#" + hintImgId).attr("src", questionList[i]['album-cover']);
+                    $(".hint-content div img#" + hintImgId).attr("src", questionList[i]['album-cover']); // add album cover
  
                     if(difficultyChoice == "Easy"){
                         var easyHint = "Hint: "
                         if(gameChoice == "Guess Song"){
-                            easyHint = easyHint.concat(questionList[i]['songs-easy-hint']);
+                            easyHint = easyHint.concat(questionList[i]['songs-easy-hint']); // easy hint for guess song
                         }else{
-                            easyHint = easyHint.concat(questionList[i]['lyrics-easy-hint']);
+                            easyHint = easyHint.concat(questionList[i]['lyrics-easy-hint']); // easy hint for fill in the lyrics
                         }
                         
-                        $(".hint-content div p#" + hintContentId).html(easyHint);
+                        $(".hint-content div p#" + hintContentId).html(easyHint); // add easy hint
                     }
                     else{
                         var mediumHint = "Artist(s): ";
                         mediumHint = mediumHint.concat(questionList[i]['medium-hint']);
-                        $(".hint-content div p#" + hintContentId).html(mediumHint);
+                        $(".hint-content div p#" + hintContentId).html(mediumHint); // add medium hint
                     }
                 }else{
                     var source = "";
@@ -1042,9 +1049,9 @@ $(document).ready(function () {
                         source = source.concat("/pop/", questionList[i]["hard-hint"])
                     }
 
-                    $(".hint-content div img#" + hintImgId).attr("src", source);
+                    $(".hint-content div img#" + hintImgId).attr("src", source); // add hard hint
                 }
-
+                // countdown timer depending on difficulty choice
                 if(difficultyChoice == "Easy"){
                     countdown(180, gameChoice, questionList);
                 }else if(difficultyChoice == "Medium"){
@@ -1062,6 +1069,7 @@ $(document).ready(function () {
         
     }
 
+    // choose questions to be use depending on genre
     function chooseQuestions(genre, dataList, questionList, popList, hrList, edList){
 
         // to clone list and prevent original list from being modified when clone list is modified
@@ -1088,7 +1096,7 @@ $(document).ready(function () {
         };
     }
 
-
+    // calculate score
     function calculateScore(gameChoice, questionList){
         let totalScore = 0;
         let correctOption = "";
@@ -1111,9 +1119,10 @@ $(document).ready(function () {
                 totalScore += 1;
             }
         }
-        localStorage.setItem("score", totalScore);
+        localStorage.setItem("score", totalScore); // add score to local storage to display on results.html
     }
     
+    // countdown timer
     function countdown(seconds, gameChoice, questionList){
         var mins = Math.floor(seconds/60);
         var s = seconds - (mins * 60); 
@@ -1130,9 +1139,9 @@ $(document).ready(function () {
         if(s == 0){
             s = 59;
         }
-
+        // automaticaly redirect player to results.html and calculate score when time is up
         if(seconds == 0){
-            calculateScore(gameChoice, questionList);
+            calculateScore(gameChoice, questionList);  
             setTimeout(function(){
                 window.location.href = "results.html";
             },500)
@@ -1184,6 +1193,7 @@ $(document).ready(function () {
         return selectedOptionsList;
     }
 
+    // hint button
     var click = 0;
     $(".hint-button").on('click', function() {
         var id = this.id.slice(0,3);
@@ -1201,6 +1211,7 @@ $(document).ready(function () {
         
     })
 
+    // hint content
     $(".hint-content").on('click', function() {
         var id = this.id.slice(0,3);
         var questionId = this.id.slice(0,2);
@@ -1208,6 +1219,7 @@ $(document).ready(function () {
         $("#" + questionId).show();
     });
 
+    // audio (to ensure only one audio is played at a time, other audios are paused when another audio is playing)
     $('audio').on('play', function(){
         const selectedId = this.id; 
 
@@ -1220,7 +1232,8 @@ $(document).ready(function () {
             }
         }
     });
-
+    
+    // audio paused when navigating to other questions
     $('.question-button-container *').on("click", function(){
         $('audio').trigger("pause");
     });
