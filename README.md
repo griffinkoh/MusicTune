@@ -15,19 +15,30 @@ This website provides a snippet of a song to allow the user to fill in the missi
 ## Design Process
 Our color theme for this website is mainly white, black and green. The color theme is decided to match spotify's color theme as this is a spotify made website. A loading screen is designed for simple loading animations to different parts of the webpages. Since a first good impression is needed for all websites, a visually appealing would be the right choice. Next, for the responsive navigation bar, we used a hamburger menu followed by an 'X' if pressed to give the impression that the menu could be closed. We also used a neon theme to make the menu bar more attractive. The footer is to allow users to navigate to other pages easily and follow or download spotify after looking through the website.
 
-Index.html:
+index.html:
 For the home page, we decided to use a slideshow to showcase the different features of spotify. For the about MusicTune section, we used lottie icons to provide animations to get the user to feel more involved and would scroll through the page. The about spotify section uses the same concept as well. The design process of the boxes is to use a simple yet attractive design and make it 3D as it would look as if it is protruding out. We did a 2 coloumn design to as we feel it would give users the best view of the information.
 Finally, there is a video which is played in a loop and autoplay to tell users more of what spotify is about.
 
-About.html:
-This webpage features the top charts of spotify.
+about.html:
+This webpage features the top charts of spotify, being top 10 songs, top 10 artists, top 10 albums of 2021. It also contains a video related to Spotify at the top of the page. 
 
-Menu.html:
-This webpage is made of buttons to allow users to navigate to the choices of their games. The game modes, guess a song and fill in lyrics is provided for users to play different styles and have for fun. They can also choose their genre followed by the difficulty of their choice. To reduce the creation of mulitple html sites, based on the choices the users choose, we would design a single html site to fit their choices.
+menu.html:
+This webpage is made of buttons to allow players to navigate to the choices of their games. The game modes, guess a song and fill in lyrics is provided for players to play different styles and have for fun. They can also choose their genre followed by the difficulty of their choice. To reduce the creation of mulitple html sites, based on the choices of player, we would customise a single html site to fit their choices.
+This customisation made use of local storage to pass the data of user choice to ensure that the data are retained when they are redirected to the game page. 
 
-Game.html:
-This page is the main game. We added instructions to allow users to understand how to play the game. For the different difficulties, they will have different times and different type of answers or hints.
+game.html:
+This page is the main game. We added instructions to allow users to understand how to play the game. For the different difficulties, they will have different timings and different type of answers or hints.
+Furthermore, 3 questions are given to user are randomised according to what the player chose for genre, from a set of 10 songs per genre. Players will be redirected to results.html automatically when the time
+is up and their score will be calculated. Players could also calculate their score by clicking on a calculate score button at the bottom of the page even if they still have time remaining.
+
+results.html:
+This page shows players the score they achieved from the game, and they could decide if they want to leave or continue playing the game. If they continue to play the game, they will be redirected to menu.html.
+If they decide to leave the game, they will be redirected to index.html.
  
+contact-form.html:
+This page allow users to give their feedback regarding the website and game. Users would need to provide their name and email address. They could give a rating, and give their feedbacks by filling in the textarea.
+Before submission, they will have to pass the captcha validation, and data from the form will be sent to restDB upon successful submission.
+
 ## Feature ideas
 - Feature 1 - Responsive navigation bar at the home page for easy navigation around the website
 - Feature 2 - Promote Spotify, with links to download Spotify App on different platforms
@@ -168,6 +179,14 @@ In this section, you should mention all of the languages, frameworks, libraries,
       - Godzilla (feat. Juice WRLD) (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=godzilla&order=relevance&price%5B%24%5D=1&safe_search=1&search_page=1&search_type=usertyped&acp=&aco=godzilla&get_facets=1&asset_id=218541726)
   
       - Rap God (https://stock.adobe.com/search/images?filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=rap+god&order=relevance&price%5B%24%5D=1&safe_search=1&limit=100&search_page=1&search_type=usertyped&acp=&aco=rap+god&get_facets=1&asset_id=130699124)
+
+- listening-is-everything.mp4 (https://vimeo.com/458777440?embedded=true&source=vimeo_logo&owner=2317729)
+
+- about.html
+  - Reference for chart ranking (From Spotify Charts Instagram)
+    - Songs(https://www.instagram.com/p/CW8gkxFF9vk/?utm_medium=share_sheet)
+    - Artists(https://www.instagram.com/p/CW8hIwVlp96/?utm_medium=share_sheet)
+    - Albums(https://www.instagram.com/p/CW8f_-_lBDE/?utm_medium=share_sheet)
 ### Content
 -TBC
 
