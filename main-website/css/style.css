@@ -831,8 +831,12 @@ button:hover .button-text {
     animation-delay: 0s;
   }
 
-  .footerButtons{
-    margin: 50px 41px 0 75px;
+  .footerButtons h2{
+    margin: 4vw 3.4vw 0 7vw;
+  }
+
+  .footerButtons a{
+    margin: 4vw 3.4vw 0 7vw;
   }
   
 
@@ -849,13 +853,6 @@ button:hover .button-text {
     font-size: 1rem;
   }
 
-  .rating label:before {
-    font-size: 13px;
-  }
-
-  .rating label {
-    margin-right: 8px;
-  }
 
   .captchaCode {
     width: 75%;
@@ -873,6 +870,7 @@ button:hover .button-text {
     font-size: 1vw;
     padding-left: 5px;
   }
+
 }
 
 @media screen and (max-width: 450px) {
@@ -966,7 +964,8 @@ footer h2 {
   color: white;
   display: flex;
   flex-direction: column;
-  margin: 50px 41px 0 84px;
+  margin: 4vw 3.4vw 0 7vw;
+  position: relative;
 }
 
 div > a {
