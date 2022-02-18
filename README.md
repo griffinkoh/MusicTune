@@ -56,12 +56,6 @@ Before submission, they will have to pass the captcha validation, and data from 
 - Feature 14 - Leaderboards for player showcases
 - Feature 15 - Hint button if user are unsure of how continue the game
 
-### Existing Features
-- TBC
-
-### Features Left to Implement
-- TBC
-
 ## Technologies Used
 
 In this section, you should mention all of the languages, frameworks, libraries, and any other tools that you have used to construct this project. For each, provide its name, a link to its official site and a short sentence of why it was used.
@@ -187,11 +181,21 @@ In this section, you should mention all of the languages, frameworks, libraries,
     - Songs(https://www.instagram.com/p/CW8gkxFF9vk/?utm_medium=share_sheet)
     - Artists(https://www.instagram.com/p/CW8hIwVlp96/?utm_medium=share_sheet)
     - Albums(https://www.instagram.com/p/CW8f_-_lBDE/?utm_medium=share_sheet)
-### Content
--TBC
 
-### Media
--TBC
+- photos
+  - https://www.google.com/url?sa=i&url=https%3A%2F%2F1000logos.net%2Fspotify-logo%2F&psig=AOvVaw1kInbSfG68sMs6ZSaMn652&ust=1645176676331000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMDx2e22hvYCFQAAAAAdAAAAABAj
 
-### Acknowledgements
--TBC
+  - https://www.google.com/url?sa=i&url=https%3A%2F%2Ftechcrunch.com%2F2019%2F12%2F05%2Fspotify-wrapped-expands-to-include-your-favorite-music-from-the-decade-plus-podcaster-metrics%2F&psig=AOvVaw00KC7WAHZfemhsqSJRezGO&ust=1645194180641000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCzm4j4hvYCFQAAAAAdAAAAABAD
+
+  - https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.liputan6.com%2Ftekno%2Fread%2F4725833%2Fcara-buat-spotify-wrapped-2021-dan-bagikan-ke-media-sosial&psig=AOvVaw2XKyXJ8Ms5C6ugy_NDPh54&ust=1645194375925000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOCckOX4hvYCFQAAAAAdAAAAABAK
+
+  - https://stock.adobe.com/search?filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=listening+music&order=relevance&safe_search=1&limit=100&search_page=2&search_type=pagination&acp=6&aco=music&get_facets=0&asset_id=327834479
+
+
+Contributions: 
+Koh Jun Hao Griffin 
+- Front end developer
+
+
+Goh Shan Lun
+- Backend developer
