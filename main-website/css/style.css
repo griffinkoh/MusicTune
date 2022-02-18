@@ -24,8 +24,8 @@
 
 .loader {
   position: relative;
-  width: 300px;
-  height: 300px;
+  width: 28vw;
+  height: 28vw;
   animation: circle 5s linear infinite;
 }
 
@@ -52,8 +52,8 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: 25px;
-  height: 25px;
+  width: 2vw;
+  height: 2vw;
   border-radius: 50%;
   background: transparent;
   border: 4px solid #00efff;
@@ -646,6 +646,16 @@ button:hover .button-text {
 }
 
 @media screen and (max-width: 768px) {
+  .loader{
+    height: 32vw;
+    width: 32vw;
+  }
+  .loader span::before{
+    box-shadow: 0 0 10px #00efff, -20px -20px 0 #00efff, -20px -20px 10px #00efff,
+    20px 20px 0 #00efff, 20px 20px 10px #00efff, -20px 20px 0 #00efff,
+    -20px 20px 20px #00efff, 20px -20px 0 #00efff, 20px -20px 10px #00efff;
+  }
+
   .checkbtn {
     display: block;
   }
@@ -767,6 +777,16 @@ button:hover .button-text {
 }
 
 @media screen and (min-width: 769px) and (max-width: 992px) {
+  .loader{
+    height: 30vw;
+    width: 30vw;
+  }
+  .loader span::before{
+    box-shadow: 0 0 12px #00efff, -22px -22px 0 #00efff, -22px -22px 12px #00efff,
+    22px 22px 0 #00efff, 22px 22px 12px #00efff, -22px 22px 0 #00efff,
+    -22px 22px 22px #00efff, 22px -22px 0 #00efff, 22px -22px 12px #00efff;
+  }
+
   nav ul {
     font-size: 13px;
   }
@@ -799,6 +819,20 @@ button:hover .button-text {
 }
 
 @media screen and (max-width: 576px) {
+  .loader{
+    height: 32vw;
+    width: 32vw;
+  }
+  .loader span::before{
+    box-shadow: 0 0 4px #00efff, -14px -14px 0 #00efff, -14px -14px 4px #00efff,
+    14px 14px 0 #00efff, 14px 14px 4px #00efff, -14px 14px 0 #00efff,
+    -14px 14px 4px #00efff, 14px -14px 0 #00efff, 14px -14px 4px #00efff;
+
+    animation-delay: 0s;
+  }
+
+  
+
   .about {
     column-gap: 3vw;
   }
