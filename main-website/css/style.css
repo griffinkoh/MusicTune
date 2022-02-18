@@ -424,7 +424,7 @@ label {
 }
 
 .wrapper {
-  width: 26vw;
+  width: 35vw;
   background-color: #fff;
   padding: 20px;
 }
@@ -687,7 +687,7 @@ button:hover .button-text {
 
   .needs-validation {
     padding: 6vw;
-    width: 70%;
+    width: 80%;
   }
 
   .rating label::before {
@@ -704,6 +704,25 @@ button:hover .button-text {
 
   .fas {
     font-size: 1rem;
+  }
+
+  .form-floating > .form-control{
+    height: 7vw;
+    padding: 1.4vw 1.5vw;
+  }
+
+  .form-floating > .form-control:focus, .form-floating > .form-control:not(:placeholder-shown) {
+  padding-top: 3vw;
+  }
+  
+
+  .form-floating label{
+    font-size: 2.3vw;
+    padding: 1.4vw 1.5vw;
+  }
+
+  .form-control{
+    font-size: 2vw;
   }
 
   .code {
