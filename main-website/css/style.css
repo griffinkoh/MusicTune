@@ -655,7 +655,6 @@ button:hover .button-text {
   }
 
   .about-photo {
-    height: 135px;
     width: 135px;
   }
 
@@ -783,7 +782,7 @@ button:hover .button-text {
 
   .aboutText {
     font-size: 8px;
-    right: 5px;
+    right: 0;
   }
 
   h3 {

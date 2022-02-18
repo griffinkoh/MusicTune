@@ -2,9 +2,9 @@ $(document).ready(function(){
 
     function timer(){
         var timer;
-        timer = setTimeout(showPage, 1000);
-        $('#loader').delay(1000).fadeOut(500);
-        $('#bg').delay(1000).fadeOut(500);
+        timer = setTimeout(showPage, 2000);
+        $('#loader').delay(1500).fadeOut(500);
+        $('#bg').delay(1500).fadeOut(500);
     }
 
     function showPage(){       
@@ -134,7 +134,7 @@ $(document).ready(function(){
 
 const slideshowImages = document.querySelectorAll(".slideshowContainer .animate");
 
-const nextImageTime = 3000;
+const nextImageTime = 5000;
 let imageCounter = 0;
 
 //to show an image by making it appear for a period of time
