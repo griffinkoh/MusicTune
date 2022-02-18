@@ -14,7 +14,21 @@
 
         <title>Top 10 Charts</title>
     </head>
-    <body>
+    <body id = "about">
+        <div id = "bg">
+            <div class = "loader" id = "loader">
+                <span style = "--i:1"></span>
+                <span style = "--i:2"></span>
+                <span style = "--i:3"></span>
+                <span style = "--i:4"></span>
+                <span style = "--i:5"></span>
+                <span style = "--i:6"></span>
+                <span style = "--i:7"></span>
+                <span style = "--i:8"></span>
+                <span style = "--i:9"></span>
+                <span style = "--i:10"></span>
+            </div>
+        </div>
         <nav>   
             <input type="checkbox" id = "check">
             <label for ="check" class = "checkbtn" id = "toggle"></label>             
@@ -29,65 +43,66 @@
                 <li><a href="contact-form.html">Contact us</a></li>
             </ul>                
         </nav>
-        <div id = "about-first-section">
-            <video controls autoplay loop muted class = "videoContainer">
-                <source src = "main-website/assets/videos/listening-is-everything.mp4" type = "video/mp4"
-                alt="listening is everything video" class="video">
-            </video>
-        </div>
-        <div class = "top-10-songs">
-            <div class = "top-10-title" id = "top-10-song-title">
-                <p>Top 10 Songs of 2021</p>
+        <main id = "top-charts">
+            <div id = "about-first-section">
+                <video controls autoplay loop muted class = "videoContainer">
+                    <source src = "main-website/assets/videos/listening-is-everything.mp4" type = "video/mp4"
+                    alt="listening is everything video" class="video">
+                </video>
             </div>
-        
-            <table class = "table" id = "songRanking">
-                <thead>
-                    <th class = "pos">Position</th>
-                    <th class = "chartsImage"></th>
-                    <th class = "song-title">Song</th>
-                    <th class = "listen"></th>
-                </thead>
+            <div class = "top-10-songs">
+                <div class = "top-10-title" id = "top-10-song-title">
+                    <p>Top 10 Songs of 2021</p>
+                </div>
+            
+                <table class = "table" id = "songRanking">
+                    <thead>
+                        <th class = "pos">Position</th>
+                        <th class = "chartsImage"></th>
+                        <th class = "song-title">Song</th>
+                        <th class = "listen"></th>
+                    </thead>
 
-                <tbody>
+                    <tbody>
 
-                </tbody>
-            </table>
-        </div>
-        <div>
-            <div class = "top-10-title" id = "top-10-artists-title">
-                <p>Top 10 Artists of 2021</p>
+                    </tbody>
+                </table>
             </div>
-              
-            <table class = "table" id = "artistsRanking">
-                <thead>
-                    <th class = "pos">Position</th>
-                    <th class = "chartsImage"></th>
-                    <th class = "artists-name">Artist</th>
-                </thead>
+            <div>
+                <div class = "top-10-title" id = "top-10-artists-title">
+                    <p>Top 10 Artists of 2021</p>
+                </div>
+                
+                <table class = "table" id = "artistsRanking">
+                    <thead>
+                        <th class = "pos">Position</th>
+                        <th class = "chartsImage"></th>
+                        <th class = "artists-name">Artist</th>
+                    </thead>
 
-                <tbody>
+                    <tbody>
 
-                </tbody>
-            </table>
-        </div>
-        <div>
-            <div class = "top-10-title" id = "top-10-album-title">
-                <p>Top 10 Albums of 2021</p>
+                    </tbody>
+                </table>
             </div>
-            <table class = "table" id = "albumRanking">
-                <thead>
-                    <th class = "pos">Position</th>
-                    <th class = "chartsImage"></th>
-                    <th class = "album-name">Album</th>
-                    <th class = "artists-name">Artist(s)</th>
-                </thead>
+            <div>
+                <div class = "top-10-title" id = "top-10-album-title">
+                    <p>Top 10 Albums of 2021</p>
+                </div>
+                <table class = "table" id = "albumRanking">
+                    <thead>
+                        <th class = "pos">Position</th>
+                        <th class = "chartsImage"></th>
+                        <th class = "album-name">Album</th>
+                        <th class = "artists-name">Artist(s)</th>
+                    </thead>
 
-                <tbody>
+                    <tbody>
 
-                </tbody>
-            </table>
-        </div>
-        
+                    </tbody>
+                </table>
+            </div>
+        </main>
 
         <footer class = "finalNavBar">
             <div  class="footerButtons">
