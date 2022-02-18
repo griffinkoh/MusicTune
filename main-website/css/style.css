@@ -831,6 +831,9 @@ button:hover .button-text {
     animation-delay: 0s;
   }
 
+  .footerButtons{
+    margin: 50px 41px 0 75px;
+  }
   
 
   .about {
