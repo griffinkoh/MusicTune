@@ -39,9 +39,9 @@ $(document).ready(function(){
 
     function textareaAuto(){
         $('textarea').each(function () {
-            this.setAttribute('style', 'height:' + ('15vw;') + 'overflow-y:hidden;');
+            this.setAttribute('style', 'height:' + ('21vw;') + 'overflow-y:hidden;');
           }).on('input', function () {
-            this.style.height = '15.2vw';
+            this.style.height = '21.2vw';
             this.style.height = (this.scrollHeight) + 'px';
           });
     }
@@ -53,7 +53,8 @@ $(document).ready(function(){
         reload = document.querySelector(".reload"),
         inputField = document.getElementById('text'),
         check = document.querySelector(".check"),
-        statusText = document.querySelector(".status");
+        statusText = document.querySelector(".status"),
+        submit = document.querySelector('.needs-validation');
 
         //characters possible combinations
         var characters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O',
@@ -79,31 +80,39 @@ $(document).ready(function(){
             getCaptcha();
         });
 
+        let finalCaptcha = inputField.value;
 
         //display text for corrent and incorrect captcha
         check.addEventListener("click", e =>{
             e.preventDefault();
             statusText.style.display = "block";
-            let finalCaptcha = inputField.value;
+            
             if (finalCaptcha == captcha.innerText){
                 console.log("good");
                 statusText.style.color = "green";
                 statusText.innerText = "You are not a robot!";
             }
-            else if (finalCaptcha.length == 0){
-                statusText.style.color = "#ff0000";
-                statusText.innerText = "Please fill up the captcha";
-            }
+            
             else{
                 statusText.style.color = "#ff0000";
                 statusText.innerText = "Captcha not matched. Please try again!";
             }    
         });
+
+        submit.addEventListener('submit', event =>{
+            if (finalCaptcha.length == 0){
+                event.preventDefault();
+                statusText.style.display = "block";
+                statusText.style.color = "#ff0000";
+                statusText.innerText = "Please fill up the captcha! 😡";
+            }
+        });
+        
     }
     
     captcha();
 
-    
+    //for normal forms input checking
     function checkValid() {
     
         //to get bootstrap class to change for form valid
