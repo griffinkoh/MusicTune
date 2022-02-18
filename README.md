@@ -194,11 +194,22 @@ In this section, you should mention all of the languages, frameworks, libraries,
 
   - https://stock.adobe.com/search?filters%5Bcontent_type%3Aillustration%5D=1&filters%5Bcontent_type%3Azip_vector%5D=1&filters%5Bcontent_type%3Aimage%5D=1&k=listening+music&order=relevance&safe_search=1&limit=100&search_page=2&search_type=pagination&acp=6&aco=music&get_facets=0&asset_id=327834479
 
+  -https://www.google.com/url?sa=i&url=https%3A%2F%2Flaunchberg.com%2Fhow-to-get-spotify-premium%2F&psig=AOvVaw2MqmJxMUM3VHLssG0jYHfW&ust=1644591724007000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIjqw-Cz9fUCFQAAAAAdAAAAABAK
+
 
 Contributions: 
 Koh Jun Hao Griffin 
 - Front end developer
+- Designed wireframe
+- Helped with game idea
+- Helped with game backend
+- Helped with suggestions of images
 
 
 Goh Shan Lun
 - Backend developer
+- Designed wireframe
+- Helped with game idea
+- Helped with game frontend
+- Helped with suggestions of images
+
