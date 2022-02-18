@@ -1013,12 +1013,238 @@ footer a:hover {
   margin: 20px 50px 50px;
 }
 
-.top-10-songs {
-  margin: 10vh 5vw;
+/* 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*/
+
+.table {
+  margin: 1rem 5vw 10vh 5vw;
   width: 90vw;
   text-align: left;
   box-shadow: 0px 8px 24px #f2f2f2;
-  padding: 10px;
+  padding: 1rem 10px;
 }
 
 #listen-on-spotify,
@@ -1039,7 +1265,7 @@ td > img {
   text-align: center;
   font-weight: 500;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  margin: 10px 0px;
+  margin: 50px 0px;
 }
 
 @media screen and (min-width: 992px) {
@@ -1050,7 +1276,7 @@ td > img {
   #listen-on-spotify,
   th,
   td {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   td > img {
@@ -1061,7 +1287,7 @@ td > img {
 
 @media screen and (min-width: 1200px) {
   .top-10-title {
-    font-size: 14px;
+    font-size: 20px;
   }
 
   #listen-on-spotify,
