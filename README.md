@@ -93,6 +93,9 @@ In this section, you should mention all of the languages, frameworks, libraries,
 - [FontAwesome](https://fontawesome.com)
     - This project uses fonts for some buttons
 
+-[Adobe Fonts](https://fonts.adobe.com)
+  - Adobe Fonts are used on certain parts of the page for fonts.
+
 ## Testing
 - Tested game idea
 - Tested Spotify API to retrieve data of songs needed

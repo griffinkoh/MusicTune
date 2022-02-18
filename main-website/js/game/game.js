@@ -980,7 +980,7 @@ $(document).ready(function () {
                 }
 
                 if(i == songList.length - 1){
-                    chooseQuestions(genreChoice, dataList, questionList, popList, hrList, edList); // genereate questions to be used
+                    chooseQuestions(genreChoice, dataList, questionList, popList, hrList, edList); // generate questions to be used
                 }
             }
             var answerList = []; // contains answer for questions

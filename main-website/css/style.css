@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Archivo+Narrow&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Playball&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Playball&display=swap");
 /*loading page*/
 * {
   margin: 0;
@@ -317,24 +317,24 @@ label {
   padding-bottom: 10%;
 }
 
-.form-control{
+.form-control {
   font-size: 1.3vw;
 }
 
-.form-floating > label{
+.form-floating > label {
   font-size: 1.3vw;
 }
 
-.form-floating>.form-control:focus, .form-floating>.form-control:not(:placeholder-shown){
+.form-floating > .form-control:focus,
+.form-floating > .form-control:not(:placeholder-shown) {
   padding-top: 2.5vw;
   padding-bottom: 0.625vw;
 }
 
-.form-floating>.form-control:focus~label, 
-.form-floating>.form-control:not(:placeholder-shown)~label, 
-.form-floating>.form-select~label{
-  transform: scale(0.85) translateY(-.7vw) translateX(.15vw)
-
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label,
+.form-floating > .form-select ~ label {
+  transform: scale(0.85) translateY(-0.7vw) translateX(0.15vw);
 }
 
 .form-floating .form-control {
@@ -342,15 +342,16 @@ label {
   height: 4.8vw;
 }
 
-.form-floating > label{
+.form-floating > label {
   padding: 1.4vw 1vw;
 }
 
-.form-floating>.form-control, .form-floating>.form-select {
+.form-floating > .form-control,
+.form-floating > .form-select {
   height: 4.8vw;
 }
 
-.form-floating input{
+.form-floating input {
   height: 4.8vw;
 }
 
@@ -364,11 +365,11 @@ label {
   font-size: 2.5vw;
 }
 
-.valid-feedback{
+.valid-feedback {
   font-size: 1.2vw;
 }
 
-.invalid-feedback{
+.invalid-feedback {
   font-size: 1.2vw;
 }
 
@@ -382,7 +383,6 @@ label {
 .form-floating {
   padding-bottom: 5%;
 }
-
 
 .rating {
   display: flex;
@@ -460,7 +460,7 @@ label {
   position: absolute;
   opacity: 0.6;
   top: 20%;
-  font-family: 'Playball', cursive;  
+  font-family: "Playball", cursive;
   letter-spacing: 1.2vw;
   text-indent: 10px;
   text-shadow: 0 0 5px #a9a9a9;
@@ -646,14 +646,15 @@ button:hover .button-text {
 }
 
 @media screen and (max-width: 768px) {
-  .loader{
+  .loader {
     height: 32vw;
     width: 32vw;
   }
-  .loader span::before{
-    box-shadow: 0 0 10px #00efff, -20px -20px 0 #00efff, -20px -20px 10px #00efff,
-    20px 20px 0 #00efff, 20px 20px 10px #00efff, -20px 20px 0 #00efff,
-    -20px 20px 20px #00efff, 20px -20px 0 #00efff, 20px -20px 10px #00efff;
+  .loader span::before {
+    box-shadow: 0 0 10px #00efff, -20px -20px 0 #00efff,
+      -20px -20px 10px #00efff, 20px 20px 0 #00efff, 20px 20px 10px #00efff,
+      -20px 20px 0 #00efff, -20px 20px 20px #00efff, 20px -20px 0 #00efff,
+      20px -20px 10px #00efff;
   }
 
   .checkbtn {
@@ -706,13 +707,13 @@ button:hover .button-text {
     width: 80%;
   }
 
-  .valid-feedback{
+  .valid-feedback {
     font-size: 2vw;
   }
-  
-  .invalid-feedback{
+
+  .invalid-feedback {
     font-size: 2vw;
-  }  
+  }
 
   .rating label::before {
     font-size: 18px;
@@ -726,31 +727,30 @@ button:hover .button-text {
     width: 22.8vw;
   }
 
-
-  .form-floating{
+  .form-floating {
     padding-bottom: 8%;
   }
 
-  .rating{
+  .rating {
     padding-bottom: 5%;
   }
 
-  .form-floating > .form-control{
+  .form-floating > .form-control {
     height: 7vw;
     padding: 1.4vw 1.5vw;
   }
 
-  .form-floating > .form-control:focus, .form-floating > .form-control:not(:placeholder-shown) {
-  padding-top: 3vw;
+  .form-floating > .form-control:focus,
+  .form-floating > .form-control:not(:placeholder-shown) {
+    padding-top: 3vw;
   }
-  
 
-  .form-floating label{
+  .form-floating label {
     font-size: 2.3vw;
     padding: 1.4vw 1.5vw;
   }
 
-  .form-control{
+  .form-control {
     font-size: 2vw;
   }
 
@@ -763,28 +763,27 @@ button:hover .button-text {
     margin-top: 10px;
   }
 
-
   .captcha {
     margin-top: 0;
   }
 }
 
 @media screen and (max-width: 700px) {
-
   .reload {
     width: 6vw;
   }
 }
 
 @media screen and (min-width: 769px) and (max-width: 992px) {
-  .loader{
+  .loader {
     height: 30vw;
     width: 30vw;
   }
-  .loader span::before{
-    box-shadow: 0 0 12px #00efff, -22px -22px 0 #00efff, -22px -22px 12px #00efff,
-    22px 22px 0 #00efff, 22px 22px 12px #00efff, -22px 22px 0 #00efff,
-    -22px 22px 22px #00efff, 22px -22px 0 #00efff, 22px -22px 12px #00efff;
+  .loader span::before {
+    box-shadow: 0 0 12px #00efff, -22px -22px 0 #00efff,
+      -22px -22px 12px #00efff, 22px 22px 0 #00efff, 22px 22px 12px #00efff,
+      -22px 22px 0 #00efff, -22px 22px 22px #00efff, 22px -22px 0 #00efff,
+      22px -22px 12px #00efff;
   }
 
   nav ul {
@@ -815,30 +814,28 @@ button:hover .button-text {
   .captcha input {
     font-size: 1.2vw;
   }
-
 }
 
 @media screen and (max-width: 576px) {
-  .loader{
+  .loader {
     height: 32vw;
     width: 32vw;
   }
-  .loader span::before{
+  .loader span::before {
     box-shadow: 0 0 4px #00efff, -14px -14px 0 #00efff, -14px -14px 4px #00efff,
-    14px 14px 0 #00efff, 14px 14px 4px #00efff, -14px 14px 0 #00efff,
-    -14px 14px 4px #00efff, 14px -14px 0 #00efff, 14px -14px 4px #00efff;
+      14px 14px 0 #00efff, 14px 14px 4px #00efff, -14px 14px 0 #00efff,
+      -14px 14px 4px #00efff, 14px -14px 0 #00efff, 14px -14px 4px #00efff;
 
     animation-delay: 0s;
   }
 
-  .footerButtons h2{
+  .footerButtons h2 {
     margin: 4vw 3.4vw 0 7vw;
   }
 
-  .footerButtons a{
+  .footerButtons a {
     margin: 4vw 3.4vw 0 7vw;
   }
-  
 
   .about {
     column-gap: 3vw;
@@ -852,7 +849,6 @@ button:hover .button-text {
   h3 {
     font-size: 1rem;
   }
-
 
   .captchaCode {
     width: 75%;
@@ -870,7 +866,6 @@ button:hover .button-text {
     font-size: 1vw;
     padding-left: 5px;
   }
-
 }
 
 @media screen and (max-width: 450px) {
@@ -1145,101 +1140,389 @@ footer a:hover {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 */
 
-.table {
+body {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  color: white;
+  background-color: #303136;
+}
+
+span {
+  display: inline-block;
+}
+
+.menu {
+  width: 100%;
+  height: 98vh;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  padding-bottom: 10vh;
+}
+
+.menu-container > * {
+  margin-top: 2rem;
+  text-align: center;
+  width: 100%;
+  color: white;
+}
+
+.menu-container > div > p {
+  font-family: franklin-gothic-urw, sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.menu-container {
+  width: 80vw;
+  height: 100%;
+  margin-top: 10vh;
+  padding-top: 5vh;
+  padding-bottom: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-content: space-around;
+  justify-content: space-around;
+}
+
+.choose-game > button#guess-song {
+  margin-right: 10px;
+}
+
+.choose-game > button#lyrics {
+  margin-left: 10px;
+}
+
+.choose-genre > button:nth-child(2),
+.choose-difficulty > button:nth-child(2) {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.choice > button,
+.options {
+  min-height: 3rem;
+  border: none;
+  border-radius: 5px;
+  color: black;
+  background-color: white;
+  box-shadow: 2px 2px #f8f8f8;
+  margin-top: 1rem;
+}
+
+.choice > button {
+  width: 30%;
+  min-width: 10rem;
+  padding: 10px 20px;
+}
+
+.options {
+  width: 100%;
+  text-align: left;
+  padding-left: 20px;
+}
+
+.choice > button:active,
+.options:active {
+  transform: translateY(2px);
+}
+
+.start-game > button {
+  margin-top: 2rem;
+  width: 50%;
+  min-width: 8rem;
+  background-color: #1aa7ec;
+}
+
+.prompt {
+  color: red;
+  visibility: hidden;
+}
+
+@media screen and (max-width: 576px) {
+  .game-title {
+    font-size: 1.5rem;
+  }
+
+  .menu-container {
+    margin-top: 12rem;
+  }
+
+  .menu-container > div > p {
+    font-size: 18px;
+  }
+
+  .choose-game > button#guess-song,
+  .choose-game > button#lyrics,
+  .choose-genre > button:nth-child(2),
+  .choose-difficulty > button:nth-child(2) {
+    margin: 1rem 0 0 0;
+  }
+
+  .choice > button {
+    width: 50%;
+  }
+}
+
+/*Game page first section*/
+
+.game-choice-name {
+  margin-top: 0;
+}
+
+.game-info {
+  min-height: 100vh;
+  height: 100%;
+  width: 100%;
+  padding-bottom: 2vh;
+  margin-bottom: 3vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fdfffc;
+  color: black;
+}
+
+.game-info > a {
+  width: 50%;
+}
+
+.instructions {
+  width: 50%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  line-height: normal;
+  color: #212529;
+  background-color: #f8f9fa;
+}
+
+@media screen and (max-width: 576px) {
+  #start-game-btn,
+  .instructions {
+    width: 80%;
+    font-size: 10px;
+  }
+}
+
+/*Countdown*/
+.countdown-container {
+  position: fixed;
+  background-color: white;
+  color: black;
+  box-shadow: 0px 8px 24px rgba(149, 157, 165, 0.2);
+  margin: 5px;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.master-question-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5vh;
+}
+
+.question-container {
+  position: relative;
+  top: -5vh;
+  height: 75vh;
+  width: 60vw;
+}
+
+.question {
+  font-size: 2rem;
+  font-family: franklin-gothic-urw, sans-serif;
+  font-weight: 500;
+  text-align: center;
+}
+
+.audio-container {
+  position: relative;
+  height: 30vh;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.audio-container > * {
+  height: 30vh;
+  width: 30vh;
+  display: flex;
+  flex-direction: row;
+  align-self: center;
+}
+
+.audio {
+  margin-left: -30vh;
+  z-index: 1;
+  visibility: hidden;
+}
+
+.audio:hover {
+  cursor: pointer;
+}
+
+.master-hint-and-qn-container {
+  position: relative;
+  top: 2rem;
+  right: 9rem;
+}
+
+.question-button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  width: 6rem;
+  height: 2.5rem;
+  margin-right: 5px;
+}
+
+.question-button-container > * {
+  margin-left: 2px;
+  padding: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding-top: 0.3rem;
+  margin-right: 0.5rem;
+}
+
+.next-question {
+  transform: rotate(90deg);
+}
+
+.previous-question {
+  transform: rotate(-90deg);
+}
+
+.hint-and-qn-container {
+  display: flex;
+  flex-direction: row;
+  width: 10rem;
+  height: 2rem;
+  position: relative;
+  left: 60vw;
+}
+
+.hint {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.hint-button {
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 50%;
+}
+
+.hint-button > img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+}
+
+.hint-content {
+  min-width: 100vw;
+  min-height: 100vh;
+  background-color: rgba(255, 249, 249, 0.1);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hint-content > div {
+  height: 75vh;
+  width: 75vh;
+  padding: 10px;
+  background-color: white;
+  border-radius: 10px;
+  position: relative;
+  top: 10vh;
+}
+
+.hint-content > div > * {
+  width: 100%;
+  padding-top: 5vh;
+}
+
+.hint-content > div > img {
+  height: 30vh;
+  width: 30vh;
+}
+
+p#note {
+  font-size: 1.4vw;
+  color: red;
+  position: relative;
+  z-index: 3;
+  padding-top: 10px;
+  top: 10vh;
+}
+
+#game-submit-container {
+  background-color: #333333;
+}
+
+#game-submit {
+  width: 60vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-left: 20vw;
+}
+
+#game-submit > * {
+  flex: 1;
+  height: 5rem;
+  padding: 1rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#game-submit-btn {
+  margin-right: 5px;
+}
+
+#game-submit > a {
+  margin-left: 5px;
+}
+
+#results-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40vh;
+}
+
+*/ .table {
   margin: 1rem 5vw 10vh 5vw;
   width: 90vw;
   text-align: left;
